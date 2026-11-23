@@ -1,0 +1,3 @@
+dataset,path,rows,columns,first_year,last_year,unique_years,duplicate_keys,missing_targets,target_sources
+kaggle_only,C:\AgriScope\data\processed\preseason_variants\kaggle_only_1997_2014_preseason_all_features.csv,885,49,1997,2014,18,0,0,Kaggle_crop_production
+kaggle_plus_des,C:\AgriScope\data\processed\preseason_variants\kaggle_plus_des_1997_2021_preseason_all_features.csv,1241,49,1997,2021,25,0,0,DES_APY|Kaggle_crop_production

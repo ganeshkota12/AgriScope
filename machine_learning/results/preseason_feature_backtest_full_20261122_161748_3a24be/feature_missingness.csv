@@ -1,0 +1,589 @@
+dataset,target_source,crop,season,feature,rows,missing,missing_fraction
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,district_key,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,crop,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,season,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,year_start,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,area_ha,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,production_tonnes,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,yield_t_ha,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,target_source,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,district_norm,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,season_norm,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,yield_lag1,201,28,0.13930348258706468
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,yield_lag2,201,39,0.19402985074626866
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,yield_roll3,201,13,0.06467661691542288
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_t2m_mean_c_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_t2m_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmax_mean_c_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmax_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmin_mean_c_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmin_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_valid_days_early,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_valid_days_vegetative,201,11,0.05472636815920398
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,clay_0_5cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,clay_15_30cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,clay_5_15cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,phh2o_0_5cm_ph,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,phh2o_15_30cm_ph,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,phh2o_5_15cm_ph,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,sand_0_5cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,sand_15_30cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,sand_5_15cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,silt_0_5cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,silt_15_30cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,silt_5_15cm_pct,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,soc_0_5cm_g_kg,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,soc_15_30cm_g_kg,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,soc_5_15cm_g_kg,201,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_early,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_ripening,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_vegetative,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_early,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_ripening,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_vegetative,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_early,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_ripening,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_vegetative,201,48,0.23880597014925373
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,district_key,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,crop,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,season,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,year_start,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,area_ha,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,production_tonnes,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,yield_t_ha,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,target_source,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,district_norm,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,season_norm,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,yield_lag1,216,28,0.12962962962962962
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,yield_lag2,216,42,0.19444444444444445
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,yield_roll3,216,14,0.06481481481481481
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_t2m_mean_c_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_t2m_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmax_mean_c_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmax_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmin_mean_c_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmin_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_valid_days_early,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_valid_days_vegetative,216,13,0.06018518518518518
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,clay_0_5cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,clay_15_30cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,clay_5_15cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,phh2o_0_5cm_ph,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,phh2o_15_30cm_ph,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,phh2o_5_15cm_ph,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,sand_0_5cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,sand_15_30cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,sand_5_15cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,silt_0_5cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,silt_15_30cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,silt_5_15cm_pct,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,soc_0_5cm_g_kg,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,soc_15_30cm_g_kg,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,soc_5_15cm_g_kg,216,0,0.0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_early,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_ripening,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_vegetative,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_early,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_ripening,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_vegetative,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_early,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_ripening,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_vegetative,216,52,0.24074074074074073
+kaggle_only,Kaggle_crop_production,Rice,Kharif,district_key,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,crop,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,season,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,year_start,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,area_ha,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,production_tonnes,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,yield_t_ha,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,target_source,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,district_norm,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,season_norm,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,yield_lag1,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,yield_lag2,234,26,0.1111111111111111
+kaggle_only,Kaggle_crop_production,Rice,Kharif,yield_roll3,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_rainfall_mm_sum_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_rainfall_mm_sum_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_solar_mj_m2_sum_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_solar_mj_m2_sum_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_t2m_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_t2m_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_tmax_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_tmax_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_tmin_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_tmin_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_valid_days_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_weather_valid_days_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Kharif,clay_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,clay_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,clay_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,phh2o_0_5cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,phh2o_15_30cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,phh2o_5_15cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,sand_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,sand_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,sand_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,silt_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,silt_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,silt_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,soc_0_5cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,soc_15_30cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,soc_5_15cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_vegetative,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_vegetative,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_vegetative,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,district_key,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,crop,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,season,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,year_start,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,area_ha,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,production_tonnes,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,yield_t_ha,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,target_source,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,district_norm,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,season_norm,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,yield_lag1,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,yield_lag2,234,26,0.1111111111111111
+kaggle_only,Kaggle_crop_production,Rice,Rabi,yield_roll3,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_rainfall_mm_sum_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_rainfall_mm_sum_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_solar_mj_m2_sum_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_solar_mj_m2_sum_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_t2m_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_t2m_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_tmax_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_tmax_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_tmin_mean_c_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_tmin_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_valid_days_early,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_weather_valid_days_vegetative,234,13,0.05555555555555555
+kaggle_only,Kaggle_crop_production,Rice,Rabi,clay_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,clay_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,clay_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,phh2o_0_5cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,phh2o_15_30cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,phh2o_5_15cm_ph,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,sand_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,sand_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,sand_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,silt_0_5cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,silt_15_30cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,silt_5_15cm_pct,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,soc_0_5cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,soc_15_30cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,soc_5_15cm_g_kg,234,0,0.0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_vegetative,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_vegetative,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_early,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_ripening,234,65,0.2777777777777778
+kaggle_only,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,district_key,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,crop,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,season,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,year_start,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,area_ha,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,production_tonnes,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,yield_t_ha,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,target_source,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,district_norm,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,season_norm,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,yield_lag1,83,5,0.060240963855421686
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,yield_lag2,83,6,0.07228915662650602
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,yield_roll3,83,3,0.03614457831325301
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_t2m_mean_c_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_t2m_mean_c_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_tmax_mean_c_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_tmax_mean_c_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_tmin_mean_c_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_tmin_mean_c_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_valid_days_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_weather_valid_days_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,clay_0_5cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,clay_15_30cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,clay_5_15cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,phh2o_0_5cm_ph,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,phh2o_15_30cm_ph,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,phh2o_5_15cm_ph,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,sand_0_5cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,sand_15_30cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,sand_5_15cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,silt_0_5cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,silt_15_30cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,silt_5_15cm_pct,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,soc_0_5cm_g_kg,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,soc_15_30cm_g_kg,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,soc_5_15cm_g_kg,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_evi_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_evi_ripening,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_evi_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_lswi_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_lswi_ripening,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_lswi_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_ndvi_early,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_ndvi_ripening,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,pre_sat_ndvi_vegetative,83,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,district_key,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,crop,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,season,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,year_start,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,area_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,production_tonnes,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,yield_t_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,target_source,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,district_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,season_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,yield_lag1,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,yield_lag2,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,yield_roll3,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_t2m_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_t2m_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_tmax_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_tmax_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_tmin_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_tmin_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_valid_days_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_weather_valid_days_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,clay_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,clay_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,clay_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,phh2o_0_5cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,phh2o_15_30cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,phh2o_5_15cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,sand_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,sand_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,sand_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,silt_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,silt_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,silt_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,soc_0_5cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,soc_15_30cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,soc_5_15cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_evi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_evi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_evi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_lswi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_lswi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_lswi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_ndvi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_ndvi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,pre_sat_ndvi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,district_key,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,crop,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,season,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,year_start,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,area_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,production_tonnes,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,yield_t_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,target_source,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,district_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,season_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,yield_lag1,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,yield_lag2,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,yield_roll3,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_rainfall_mm_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_rainfall_mm_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_solar_mj_m2_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_solar_mj_m2_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_t2m_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_t2m_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_tmax_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_tmax_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_tmin_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_tmin_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_valid_days_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_weather_valid_days_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,clay_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,clay_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,clay_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,phh2o_0_5cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,phh2o_15_30cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,phh2o_5_15cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,sand_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,sand_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,sand_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,silt_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,silt_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,silt_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,soc_0_5cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,soc_15_30cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,soc_5_15cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_evi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_evi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_evi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_lswi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_lswi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_lswi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_ndvi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_ndvi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Kharif,pre_sat_ndvi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,district_key,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,crop,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,season,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,year_start,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,area_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,production_tonnes,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,yield_t_ha,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,target_source,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,district_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,season_norm,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,yield_lag1,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,yield_lag2,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,yield_roll3,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_rainfall_mm_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_rainfall_mm_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_solar_mj_m2_sum_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_solar_mj_m2_sum_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_t2m_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_t2m_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_tmax_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_tmax_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_tmin_mean_c_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_tmin_mean_c_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_valid_days_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_weather_valid_days_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,clay_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,clay_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,clay_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,phh2o_0_5cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,phh2o_15_30cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,phh2o_5_15cm_ph,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,sand_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,sand_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,sand_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,silt_0_5cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,silt_15_30cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,silt_5_15cm_pct,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,soc_0_5cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,soc_15_30cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,soc_5_15cm_g_kg,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_evi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_evi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_evi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_lswi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_lswi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_lswi_vegetative,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_ndvi_early,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_ndvi_ripening,91,0,0.0
+kaggle_plus_des,DES_APY,Rice,Rabi,pre_sat_ndvi_vegetative,91,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,district_key,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,crop,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,season,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,year_start,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,area_ha,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,production_tonnes,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,yield_t_ha,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,target_source,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,district_norm,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,season_norm,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,yield_lag1,201,28,0.13930348258706468
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,yield_lag2,201,39,0.19402985074626866
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,yield_roll3,201,13,0.06467661691542288
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_rainfall_mm_sum_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_solar_mj_m2_sum_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_t2m_mean_c_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_t2m_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmax_mean_c_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmax_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmin_mean_c_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_tmin_mean_c_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_valid_days_early,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_weather_valid_days_vegetative,201,11,0.05472636815920398
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,clay_0_5cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,clay_15_30cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,clay_5_15cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,phh2o_0_5cm_ph,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,phh2o_15_30cm_ph,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,phh2o_5_15cm_ph,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,sand_0_5cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,sand_15_30cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,sand_5_15cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,silt_0_5cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,silt_15_30cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,silt_5_15cm_pct,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,soc_0_5cm_g_kg,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,soc_15_30cm_g_kg,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,soc_5_15cm_g_kg,201,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_early,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_ripening,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_evi_vegetative,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_early,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_ripening,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_lswi_vegetative,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_early,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_ripening,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,pre_sat_ndvi_vegetative,201,48,0.23880597014925373
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,district_key,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,crop,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,season,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,year_start,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,area_ha,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,production_tonnes,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,yield_t_ha,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,target_source,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,district_norm,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,season_norm,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,yield_lag1,216,28,0.12962962962962962
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,yield_lag2,216,42,0.19444444444444445
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,yield_roll3,216,14,0.06481481481481481
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_rainfall_mm_sum_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_solar_mj_m2_sum_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_t2m_mean_c_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_t2m_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmax_mean_c_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmax_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmin_mean_c_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_tmin_mean_c_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_valid_days_early,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_weather_valid_days_vegetative,216,13,0.06018518518518518
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,clay_0_5cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,clay_15_30cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,clay_5_15cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,phh2o_0_5cm_ph,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,phh2o_15_30cm_ph,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,phh2o_5_15cm_ph,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,sand_0_5cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,sand_15_30cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,sand_5_15cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,silt_0_5cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,silt_15_30cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,silt_5_15cm_pct,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,soc_0_5cm_g_kg,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,soc_15_30cm_g_kg,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,soc_5_15cm_g_kg,216,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_early,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_ripening,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_evi_vegetative,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_early,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_ripening,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_lswi_vegetative,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_early,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_ripening,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,pre_sat_ndvi_vegetative,216,52,0.24074074074074073
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,district_key,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,crop,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,season,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,year_start,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,area_ha,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,production_tonnes,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,yield_t_ha,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,target_source,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,district_norm,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,season_norm,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,yield_lag1,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,yield_lag2,234,26,0.1111111111111111
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,yield_roll3,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_rainfall_mm_sum_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_rainfall_mm_sum_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_solar_mj_m2_sum_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_solar_mj_m2_sum_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_t2m_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_t2m_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_tmax_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_tmax_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_tmin_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_tmin_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_valid_days_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_weather_valid_days_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,clay_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,clay_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,clay_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,phh2o_0_5cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,phh2o_15_30cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,phh2o_5_15cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,sand_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,sand_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,sand_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,silt_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,silt_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,silt_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,soc_0_5cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,soc_15_30cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,soc_5_15cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_evi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_lswi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,pre_sat_ndvi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,district_key,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,crop,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,season,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,year_start,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,area_ha,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,production_tonnes,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,yield_t_ha,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,target_source,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,district_norm,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,season_norm,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,yield_lag1,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,yield_lag2,234,26,0.1111111111111111
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,yield_roll3,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_rainfall_mm_sum_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_rainfall_mm_sum_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_solar_mj_m2_sum_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_solar_mj_m2_sum_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_t2m_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_t2m_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_tmax_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_tmax_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_tmin_mean_c_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_tmin_mean_c_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_valid_days_early,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_weather_valid_days_vegetative,234,13,0.05555555555555555
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,clay_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,clay_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,clay_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,phh2o_0_5cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,phh2o_15_30cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,phh2o_5_15cm_ph,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,sand_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,sand_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,sand_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,silt_0_5cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,silt_15_30cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,silt_5_15cm_pct,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,soc_0_5cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,soc_15_30cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,soc_5_15cm_g_kg,234,0,0.0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_evi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_lswi_vegetative,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_early,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_ripening,234,65,0.2777777777777778
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,pre_sat_ndvi_vegetative,234,65,0.2777777777777778

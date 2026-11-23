@@ -1,0 +1,7 @@
+dataset,feature,provided_nonmissing,source_nonmissing,compared,matches,mismatches,provided_without_source,missing_when_source_exists,definition,decision
+kaggle_only,yield_lag1,833,803,803,803,0,30,0,Same district/crop/season target from year_start - 1,discard supplied value; use recomputed exact lag
+kaggle_only,yield_lag2,781,752,752,726,26,29,0,Same district/crop/season target from year_start - 2,discard supplied value; use recomputed exact lag
+kaggle_only,yield_roll3,833,832,832,771,61,1,0,"Mean of available exact lags at t-1, t-2, and t-3",discard supplied value; use recomputed exact rolling mean
+kaggle_plus_des,yield_lag1,1189,1154,1154,1154,0,35,0,Same district/crop/season target from year_start - 1,discard supplied value; use recomputed exact lag
+kaggle_plus_des,yield_lag2,1137,1102,1102,1075,27,35,0,Same district/crop/season target from year_start - 2,discard supplied value; use recomputed exact lag
+kaggle_plus_des,yield_roll3,1189,1185,1185,1118,67,4,0,"Mean of available exact lags at t-1, t-2, and t-3",discard supplied value; use recomputed exact rolling mean

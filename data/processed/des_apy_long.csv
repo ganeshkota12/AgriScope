@@ -1,0 +1,1405 @@
+﻿state,district_source,district_key,geography_version,year_label,year_start,year_end,crop,season,area_ha,production_tonnes,yield_reported_t_ha,yield_calculated_t_ha,valid_yield_record
+1. Andhra Pradesh,Alluri sitharama raju,Alluri sitharama raju,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,71.0,299.0,4.21,4.211267605633803,True
+1. Andhra Pradesh,Anakapalli,Anakapalli,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,3700.0,7100.0,1.92,1.9189189189189189,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,4000.0,10000.0,2.5,2.5,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,3755.0,10146.0,2.7,2.7019973368841543,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,3765.0,7127.0,1.89,1.892961487383798,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,2737.0,6128.0,2.24,2.238947753014249,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,2920.0,10702.0,3.67,3.665068493150685,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,3402.0,11288.0,3.32,3.318048206937096,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,2178.0,6175.0,2.84,2.835169880624426,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,1754.0,5658.0,3.23,3.225769669327252,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,2000.0,9000.0,4.5,4.5,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,1574.0,5506.0,3.5,3.4980940279542567,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,1604.0,4031.0,2.51,2.5130922693266835,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,1968.0,7307.0,3.71,3.7129065040650406,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,4101.0,10425.0,2.54,2.5420629114850035,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,3000.0,6000.0,2.0,2.0,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,2647.0,3965.0,1.5,1.4979221760483565,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,2799.0,11848.0,4.23,4.232940335834226,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,3628.0,11080.0,3.05,3.0540242557883133,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,4903.0,13238.0,2.7,2.6999796043238833,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,5547.0,13873.0,2.5,2.5009915269515055,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,6514.0,5094.0,0.78,0.7820079828062634,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,3748.0,12271.0,3.27,3.2740128068303096,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,5045.0,11069.0,2.19,2.194053518334985,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,10598.0,4462.0,0.42,0.4210228344970749,True
+1. Andhra Pradesh,Anantapur,Anantapur,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,27904.0,128079.0,4.59,4.589987098623853,True
+1. Andhra Pradesh,Annamayya,Annamayya,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Bapatla,Bapatla,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,10742.0,83251.0,7.75,7.750046546266989,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,600.0,800.0,1.33,1.3333333333333333,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,600.0,900.0,1.5,1.5,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,522.0,770.0,1.48,1.475095785440613,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,443.0,641.0,1.45,1.4469525959367946,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,519.0,791.0,1.52,1.5240847784200386,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,412.0,1014.0,2.46,2.4611650485436893,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,537.0,1171.0,2.18,2.180633147113594,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,459.0,858.0,1.87,1.869281045751634,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,413.0,1104.0,2.67,2.6731234866828086,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,1000.0,1000.0,1.0,1.0,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,514.0,1276.0,2.48,2.482490272373541,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,591.0,1415.0,2.39,2.3942470389170896,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,3.0,12.0,4.0,4.0,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,45.0,109.0,2.42,2.422222222222222,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,38.0,171.0,4.5,4.5,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,34.0,108.0,3.18,3.176470588235294,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,19.0,46.0,2.42,2.4210526315789473,True
+1. Andhra Pradesh,Chittoor,Chittoor,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,52.0,260.0,5.0,5.0,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,700.0,2200.0,3.14,3.142857142857143,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,1100.0,3300.0,3.0,3.0,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,868.0,2396.0,2.76,2.76036866359447,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,628.0,2274.0,3.62,3.621019108280255,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,512.0,1011.0,1.97,1.974609375,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,1070.0,4714.0,4.41,4.405607476635514,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,599.0,2479.0,4.14,4.138564273789649,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,786.0,3296.0,4.19,4.193384223918575,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,978.0,4401.0,4.5,4.5,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,553.0,2469.0,4.46,4.464737793851718,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,281.0,1347.0,4.79,4.7935943060498225,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,285.0,945.0,3.32,3.3157894736842106,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,150.0,570.0,3.8,3.8,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,189.0,916.0,4.85,4.8465608465608465,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,374.0,2152.0,5.75,5.754010695187166,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,312.0,1458.0,4.67,4.673076923076923,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,316.0,1593.0,5.04,5.041139240506329,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,318.0,1781.0,5.6,5.60062893081761,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,377.0,1238.0,3.28,3.283819628647215,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,348.0,1634.0,4.7,4.695402298850575,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,445.0,2109.0,4.74,4.739325842696629,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,951.0,2541.0,2.67,2.67192429022082,True
+1. Andhra Pradesh,East godavari,East godavari,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,241.0,1476.0,6.12,6.124481327800829,True
+1. Andhra Pradesh,Eluru,Eluru,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,449.0,2200.0,4.9,4.8997772828507795,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,27100.0,97300.0,3.59,3.5904059040590406,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,36500.0,130500.0,3.58,3.5753424657534247,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,50294.0,147965.0,2.94,2.942001033920547,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,51052.0,203953.0,4.0,3.9950050928465095,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,58658.0,118606.0,2.02,2.0219918851648537,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,67122.0,338429.0,5.04,5.041998152617622,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,55534.0,272727.0,4.91,4.9109914646882995,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,41126.0,193539.0,4.71,4.706001069882799,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,58871.0,285819.0,4.86,4.855005010956158,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,63000.0,312000.0,4.95,4.9523809523809526,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,61236.0,305935.0,5.0,4.995999085505258,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,61837.0,341340.0,5.52,5.519996118828533,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,61394.0,205424.0,3.35,3.34599472261133,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,74418.0,319402.0,4.29,4.2919992474938855,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,58000.0,255000.0,4.4,4.396551724137931,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,63406.0,325717.0,5.14,5.137005961580923,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,61140.0,398021.0,6.51,6.509993457638207,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,64102.0,256985.0,4.01,4.009001279211257,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,79479.0,446672.0,5.62,5.620000251638798,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,58316.0,338408.0,5.8,5.803004321284039,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,80814.0,258766.0,3.2,3.2019947038879404,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,76197.0,452458.0,5.94,5.938002808509522,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,74081.0,378406.0,5.11,5.108003401681943,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,106650.0,162215.0,1.52,1.5210032817627754,True
+1. Andhra Pradesh,Guntur,Guntur,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,16754.0,141387.0,8.44,8.438999641876567,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,3300.0,4400.0,1.33,1.3333333333333333,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,4700.0,7200.0,1.53,1.5319148936170213,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,4753.0,7015.0,1.48,1.4759099516095098,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,5056.0,7316.0,1.45,1.446993670886076,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,3839.0,5854.0,1.52,1.5248762698619431,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,3422.0,8422.0,2.46,2.4611338398597313,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,3670.0,8001.0,2.18,2.180108991825613,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,2255.0,4217.0,1.87,1.8700665188470067,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,2385.0,6373.0,2.67,2.672117400419287,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,3000.0,5000.0,1.67,1.6666666666666667,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,1251.0,2219.0,1.77,1.7737809752198241,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,712.0,2185.0,3.07,3.068820224719101,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,753.0,2091.0,2.78,2.7768924302788847,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,624.0,2497.0,4.0,4.001602564102564,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,1000.0,3000.0,3.0,3.0,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,679.0,2463.0,3.63,3.6273932253313697,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,830.0,4150.0,5.0,5.0,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,1133.0,5155.0,4.55,4.549867608120035,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,1410.0,11690.0,8.29,8.290780141843971,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,701.0,4019.0,5.73,5.733238231098431,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,890.0,4078.0,4.58,4.582022471910112,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,719.0,5187.0,7.21,7.214186369958275,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,1297.0,1840.0,1.42,1.4186584425597533,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,1745.0,5450.0,3.12,3.1232091690544412,True
+1. Andhra Pradesh,Kadapa,Kadapa,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,1828.0,6829.0,3.74,3.7357768052516414,True
+1. Andhra Pradesh,Kakinada,Kakinada,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,161.0,986.0,6.12,6.124223602484472,True
+1. Andhra Pradesh,Konaseema,Konaseema,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,5100.0,14500.0,2.84,2.843137254901961,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,9500.0,34600.0,3.64,3.642105263157895,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,8952.0,30016.0,3.35,3.352993744414656,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,9791.0,34885.0,3.56,3.562965989173731,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,12584.0,31573.0,2.51,2.5089796567069294,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,11962.0,36939.0,3.09,3.0880287577328205,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,9629.0,39344.0,4.09,4.085990237823243,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,4951.0,17215.0,3.48,3.4770753383154918,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,6470.0,28682.0,4.43,4.433075734157651,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,8000.0,29000.0,3.63,3.625,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,7931.0,29186.0,3.68,3.6799899129996216,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,9512.0,27813.0,2.92,2.923990748528175,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,9375.0,30853.0,3.29,3.2909866666666665,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,12656.0,37462.0,2.96,2.9600189633375473,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,10000.0,33000.0,3.3,3.3,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,9752.0,48350.0,4.96,4.957957342083676,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,8456.0,49485.0,5.85,5.852057710501419,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,9588.0,58295.0,6.08,6.079995828118482,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,16355.0,107338.0,6.56,6.563008254356466,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,6661.0,46381.0,6.96,6.963068608317069,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,13130.0,71046.0,5.41,5.410967250571211,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,12943.0,96671.0,7.47,7.468979371088619,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,11737.0,88485.0,7.54,7.538979296242651,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,14903.0,41579.0,2.79,2.789975172784003,True
+1. Andhra Pradesh,Krishna,Krishna,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,21.0,129.0,6.14,6.142857142857143,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,8000.0,8500.0,1.06,1.0625,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,10300.0,12000.0,1.17,1.1650485436893203,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,13092.0,14715.0,1.12,1.123968835930339,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,14427.0,19202.0,1.33,1.3309766410203092,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,10201.0,13598.0,1.33,1.333006567983531,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,11597.0,25026.0,2.16,2.157971889281711,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,16951.0,33088.0,1.95,1.9519792342634652,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,8426.0,13659.0,1.62,1.6210538808450035,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,11290.0,29196.0,2.59,2.586005314437555,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,13000.0,42000.0,3.23,3.230769230769231,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,13742.0,33407.0,2.43,2.431014408383059,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,11187.0,26099.0,2.33,2.3329757754536518,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,10908.0,31546.0,2.89,2.892005867253392,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,19629.0,41535.0,2.12,2.116001834021091,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,12000.0,24000.0,2.0,2.0,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,15252.0,57775.0,3.79,3.788027799632835,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,13822.0,70022.0,5.07,5.0659817681956305,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,16626.0,50061.0,3.01,3.0110068567304222,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,26477.0,153752.0,5.81,5.807002303886392,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,13183.0,57135.0,4.33,4.333990745657286,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,16238.0,48081.0,2.96,2.9610173666707724,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,14772.0,69192.0,4.68,4.683996750609261,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,19112.0,67848.0,3.55,3.5500209292591043,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,28808.0,88757.0,3.08,3.080984448764232,True
+1. Andhra Pradesh,Kurnool,Kurnool,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,50772.0,257871.0,5.08,5.079000236350745,True
+1. Andhra Pradesh,Nandyal,Nandyal,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,17637.0,106616.0,6.05,6.045018994160005,True
+1. Andhra Pradesh,Ntr,Ntr,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,18353.0,133096.0,7.25,7.252002397428213,True
+1. Andhra Pradesh,Palnadu,Palnadu,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,57896.0,350966.0,6.06,6.062007738012989,True
+1. Andhra Pradesh,Parvathipuram manyam,Parvathipuram manyam,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,10.0,61.0,6.1,6.1,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,7100.0,7100.0,1.0,1.0,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,14400.0,24900.0,1.73,1.7291666666666667,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,16383.0,30751.0,1.88,1.8770066532381127,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,14347.0,33400.0,2.33,2.3280128249808323,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,11789.0,13805.0,1.17,1.1710068708117738,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,14050.0,35027.0,2.49,2.4930249110320286,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,16203.0,24742.0,1.53,1.5270011726223538,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,8329.0,17349.0,2.08,2.0829631408332334,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,13584.0,40643.0,2.99,2.9919758539458186,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,16000.0,44000.0,2.75,2.75,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,13404.0,33577.0,2.5,2.504998507908087,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,12285.0,31830.0,2.59,2.590964590964591,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,12605.0,40210.0,3.19,3.190003966679889,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,21257.0,55056.0,2.59,2.5900174060309546,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,17000.0,66000.0,3.88,3.8823529411764706,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,20316.0,79090.0,3.89,3.892990746209884,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,21371.0,75824.0,3.55,3.5479855879462825,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,34364.0,126219.0,3.67,3.6730008148061923,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,39648.0,130244.0,3.29,3.28500807102502,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,16663.0,73434.0,4.41,4.407009542099262,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,25264.0,61973.0,2.45,2.4530161494616847,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,27050.0,86966.0,3.22,3.2150092421441774,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,27133.0,101830.0,3.75,3.752994508532046,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,40804.0,61900.0,1.52,1.51700813645721,True
+1. Andhra Pradesh,Prakasam,Prakasam,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,27918.0,98188.0,3.52,3.5170141127587935,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,100.0,400.0,4.0,4.0,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,200.0,800.0,4.0,4.0,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,202.0,558.0,2.76,2.762376237623762,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,55.0,199.0,3.62,3.618181818181818,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,55.0,109.0,1.98,1.981818181818182,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,229.0,1009.0,4.41,4.406113537117904,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,82.0,339.0,4.13,4.134146341463414,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,282.0,1182.0,4.19,4.191489361702128,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,83.0,374.0,4.51,4.506024096385542,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,49.0,219.0,4.47,4.469387755102041,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,23.0,110.0,4.78,4.782608695652174,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,7.0,23.0,3.29,3.2857142857142856,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,24.0,91.0,3.79,3.7916666666666665,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,65.0,315.0,4.85,4.846153846153846,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,3.0,17.0,5.67,5.666666666666667,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,3.0,15.0,5.0,5.0,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Spsr nellore,Spsr nellore,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,27.0,165.0,6.11,6.111111111111111,True
+1. Andhra Pradesh,Sri sathya sai,Sri sathya sai,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,1788.0,1191.0,0.67,0.6661073825503355,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,17.0,47.0,2.76,2.764705882352941,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,12.0,43.0,3.58,3.5833333333333335,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,15.0,30.0,2.0,2.0,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,45.0,198.0,4.4,4.4,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,71.0,294.0,4.14,4.140845070422535,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,75.0,314.0,4.19,4.1866666666666665,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,64.0,288.0,4.5,4.5,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,45.0,201.0,4.47,4.466666666666667,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,53.0,254.0,4.79,4.7924528301886795,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,64.0,212.0,3.31,3.3125,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,55.0,209.0,3.8,3.8,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,48.0,233.0,4.85,4.854166666666667,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,43.0,247.0,5.74,5.744186046511628,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,25.0,102.0,4.08,4.08,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,17.0,86.0,5.06,5.0588235294117645,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,12.0,67.0,5.58,5.583333333333333,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,27.0,89.0,3.3,3.2962962962962963,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,9.0,49.0,5.44,5.444444444444445,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,1.0,5.0,5.0,5.0,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,3.0,5.0,1.67,1.6666666666666667,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,15.0,92.0,6.13,6.133333333333334,True
+1. Andhra Pradesh,Tirupati,Tirupati,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,1200.0,3600.0,3.0,3.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,1300.0,4100.0,3.15,3.1538461538461537,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,1186.0,3273.0,2.76,2.759696458684654,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,918.0,3324.0,3.62,3.6209150326797386,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,908.0,1793.0,1.97,1.974669603524229,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,871.0,3838.0,4.41,4.406429391504019,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,1061.0,4391.0,4.14,4.138548539114043,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,778.0,3262.0,4.19,4.19280205655527,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,762.0,3429.0,4.5,4.5,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,1000.0,3000.0,3.0,3.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,474.0,2116.0,4.46,4.4641350210970465,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,426.0,2042.0,4.79,4.793427230046948,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,587.0,1947.0,3.32,3.3168654173764907,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,445.0,1692.0,3.8,3.802247191011236,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,378.0,1833.0,4.85,4.849206349206349,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,394.0,2267.0,5.75,5.753807106598985,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,242.0,166.0,0.69,0.6859504132231405,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,302.0,423.0,1.4,1.400662251655629,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,185.0,177.0,0.96,0.9567567567567568,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,127.0,115.0,0.91,0.905511811023622,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,123.0,109.0,0.89,0.8861788617886179,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,54.0,36.0,0.67,0.6666666666666666,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,11.0,9.0,0.82,0.8181818181818182,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatanam,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,300.0,900.0,3.0,3.0,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,300.0,900.0,3.0,3.0,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,305.0,842.0,2.76,2.760655737704918,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,228.0,826.0,3.62,3.6228070175438596,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,300.0,593.0,1.98,1.9766666666666666,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,235.0,1035.0,4.4,4.404255319148936,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,254.0,1051.0,4.14,4.137795275590551,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,286.0,1199.0,4.19,4.1923076923076925,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,228.0,1026.0,4.5,4.5,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,296.0,1322.0,4.47,4.466216216216216,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,269.0,1290.0,4.8,4.795539033457249,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,210.0,697.0,3.32,3.3190476190476192,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,148.0,563.0,3.8,3.804054054054054,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,192.0,931.0,4.85,4.848958333333333,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,87.0,501.0,5.76,5.758620689655173,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,116.0,473.0,4.08,4.077586206896552,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,231.0,1165.0,5.04,5.043290043290043,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,146.0,818.0,5.6,5.602739726027397,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,68.0,223.0,3.28,3.2794117647058822,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,81.0,442.0,5.46,5.45679012345679,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,58.0,292.0,5.03,5.0344827586206895,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,32.0,76.0,2.38,2.375,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,39.0,239.0,6.13,6.128205128205129,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1997 - 1998,1997,1998,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1998 - 1999,1998,1999,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1999 - 2000,1999,2000,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2000 - 2001,2000,2001,Dry chillies,Kharif,50.0,138.0,2.76,2.76,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2001 - 2002,2001,2002,Dry chillies,Kharif,40.0,145.0,3.63,3.625,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2002 - 2003,2002,2003,Dry chillies,Kharif,22.0,43.0,1.95,1.9545454545454546,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2003 - 2004,2003,2004,Dry chillies,Kharif,40.0,176.0,4.4,4.4,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2004 - 2005,2004,2005,Dry chillies,Kharif,14.0,58.0,4.14,4.142857142857143,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2005 - 2006,2005,2006,Dry chillies,Kharif,23.0,96.0,4.17,4.173913043478261,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2006 - 2007,2006,2007,Dry chillies,Kharif,190.0,855.0,4.5,4.5,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2007 - 2008,2007,2008,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2008 - 2009,2008,2009,Dry chillies,Kharif,40.0,179.0,4.48,4.475,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2009 - 2010,2009,2010,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2010 - 2011,2010,2011,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2011 - 2012,2011,2012,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2012 - 2013,2012,2013,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2013 - 2014,2013,2014,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2014 - 2015,2014,2015,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2015 - 2016,2015,2016,Dry chillies,Kharif,1557.0,6353.0,4.08,4.080282594733462,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2016 - 2017,2016,2017,Dry chillies,Kharif,104.0,448.0,4.31,4.3076923076923075,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2017 - 2018,2017,2018,Dry chillies,Kharif,61.0,342.0,5.61,5.60655737704918,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2018 - 2019,2018,2019,Dry chillies,Kharif,3.0,10.0,3.33,3.3333333333333335,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2019 - 2020,2019,2020,Dry chillies,Kharif,155.0,238.0,1.54,1.5354838709677419,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2020 - 2021,2020,2021,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2021 - 2022,2021,2022,Dry chillies,Kharif,118.0,194.0,1.64,1.6440677966101696,True
+1. Andhra Pradesh,West godavari,West godavari,new_26,2022 - 2023,2022,2023,Dry chillies,Kharif,,,,,False
+1. Andhra Pradesh,Alluri sitharama raju,Alluri sitharama raju,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,989.0,3627.0,3.67,3.667340748230536,True
+1. Andhra Pradesh,Anakapalli,Anakapalli,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,63.0,394.0,6.25,6.253968253968254,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,100.0,100.0,1.0,1.0,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,200.0,200.0,1.0,1.0,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,71.0,81.0,1.14,1.1408450704225352,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,108.0,168.0,1.56,1.5555555555555556,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,83.0,161.0,1.94,1.9397590361445782,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,91.0,190.0,2.09,2.087912087912088,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,155.0,754.0,4.86,4.864516129032258,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,58.0,214.0,3.69,3.689655172413793,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,10.0,37.0,3.7,3.7,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,64.0,83.0,1.3,1.296875,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,27.0,54.0,2.0,2.0,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,124.0,387.0,3.12,3.120967741935484,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,165.0,455.0,2.76,2.757575757575758,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,63.0,142.0,2.25,2.253968253968254,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,269.0,776.0,2.88,2.8847583643122676,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,355.0,1052.0,2.96,2.963380281690141,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,125.0,400.0,3.2,3.2,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,578.0,538.0,0.93,0.9307958477508651,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,518.0,779.0,1.5,1.5038610038610039,True
+1. Andhra Pradesh,Anantapur,Anantapur,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,340.0,430.0,1.26,1.2647058823529411,True
+1. Andhra Pradesh,Annamayya,Annamayya,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,101.0,342.0,3.39,3.386138613861386,True
+1. Andhra Pradesh,Bapatla,Bapatla,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,6324.0,55721.0,8.81,8.811037318153067,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,3000.0,2100.0,0.7,0.7,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,3200.0,4100.0,1.28,1.28125,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,2676.0,3056.0,1.14,1.1420029895366217,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,2958.0,4609.0,1.56,1.5581473968897903,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,2199.0,4253.0,1.93,1.9340609367894497,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,2792.0,5832.0,2.09,2.0888252148997135,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2285.0,11110.0,4.86,4.862144420131291,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,2159.0,7967.0,3.69,3.6901343214451137,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,2405.0,8975.0,3.73,3.731808731808732,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,2000.0,7000.0,3.5,3.5,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,2500.0,5155.0,2.06,2.062,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,2297.0,7695.0,3.35,3.350021767522856,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,2034.0,4153.0,2.04,2.0417895771878074,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,1897.0,2474.0,1.3,1.3041644702161308,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,2000.0,4000.0,2.0,2.0,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1751.0,3488.0,1.99,1.9920045688178183,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,1693.0,5287.0,3.12,3.1228588304784406,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,1531.0,4218.0,2.76,2.7550620509470933,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,2208.0,4961.0,2.25,2.2468297101449277,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,2045.0,5900.0,2.89,2.8850855745721273,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,1603.0,4751.0,2.96,2.9638178415470993,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,1956.0,6255.0,3.2,3.1978527607361964,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,1713.0,1872.0,1.09,1.0928196147110332,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,1661.0,1306.0,0.79,0.786273329319687,True
+1. Andhra Pradesh,Chittoor,Chittoor,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,1236.0,454.0,0.37,0.3673139158576052,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,700.0,1200.0,1.71,1.7142857142857142,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,1100.0,2200.0,2.0,2.0,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,539.0,1112.0,2.06,2.0630797773654916,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,936.0,1882.0,2.01,2.0106837606837606,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,597.0,993.0,1.66,1.6633165829145728,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,1029.0,2172.0,2.11,2.110787172011662,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,613.0,1582.0,2.58,2.5807504078303425,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,470.0,1024.0,2.18,2.178723404255319,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,645.0,1927.0,2.99,2.987596899224806,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,702.0,2478.0,3.53,3.52991452991453,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,290.0,1141.0,3.93,3.93448275862069,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,446.0,1841.0,4.13,4.12780269058296,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,180.0,784.0,4.36,4.355555555555555,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,103.0,483.0,4.69,4.689320388349515,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,2632.0,3201.0,1.22,1.2161854103343466,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,2900.0,15889.0,5.48,5.478965517241379,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,3045.0,15414.0,5.06,5.062068965517241,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,2415.0,11643.0,4.82,4.82111801242236,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,2335.0,8917.0,3.82,3.8188436830835117,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,2218.0,7523.0,3.39,3.391794409377818,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,1814.0,6476.0,3.57,3.570011025358324,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,1262.0,3802.0,3.01,3.012678288431062,True
+1. Andhra Pradesh,East godavari,East godavari,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,51.0,319.0,6.25,6.254901960784314,True
+1. Andhra Pradesh,Eluru,Eluru,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,542.0,1829.0,3.37,3.374538745387454,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,700.0,1300.0,1.86,1.8571428571428572,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,400.0,900.0,2.25,2.25,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,664.0,1370.0,2.06,2.0632530120481927,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,515.0,1036.0,2.01,2.0116504854368933,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,658.0,1094.0,1.66,1.662613981762918,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,172.0,363.0,2.11,2.11046511627907,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,271.0,699.0,2.58,2.5793357933579335,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,327.0,712.0,2.18,2.1773700305810397,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,1045.0,3121.0,2.99,2.986602870813397,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,1000.0,3000.0,3.0,3.0,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,2392.0,8444.0,3.53,3.5301003344481607,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,5101.0,20067.0,3.93,3.9339345226426192,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,3314.0,13677.0,4.13,4.127036813518407,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,1706.0,7431.0,4.36,4.355803048065651,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,4000.0,13000.0,3.25,3.25,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1407.0,6592.0,4.69,4.6851457000710734,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,2078.0,10500.0,5.05,5.0529355149181905,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,2046.0,9723.0,4.75,4.752199413489736,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,8875.0,61158.0,6.89,6.891042253521126,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,1771.0,12689.0,7.16,7.1648785996612085,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,592.0,3804.0,6.43,6.425675675675675,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,470.0,3795.0,8.07,8.074468085106384,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,4088.0,33256.0,8.14,8.135029354207436,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,2189.0,2962.0,1.35,1.353129282777524,True
+1. Andhra Pradesh,Guntur,Guntur,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,2265.0,17497.0,7.72,7.724944812362031,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,200.0,200.0,1.0,1.0,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,300.0,500.0,1.67,1.6666666666666667,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,293.0,335.0,1.14,1.1433447098976108,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,409.0,637.0,1.56,1.5574572127139363,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,356.0,687.0,1.93,1.9297752808988764,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,314.0,656.0,2.09,2.089171974522293,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,197.0,958.0,4.86,4.862944162436548,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,234.0,863.0,3.69,3.6880341880341883,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,551.0,2056.0,3.73,3.731397459165154,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,55.0,113.0,2.05,2.0545454545454547,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,40.0,134.0,3.35,3.35,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,8.0,16.0,2.0,2.0,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,18.0,23.0,1.28,1.2777777777777777,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,78.0,155.0,1.99,1.9871794871794872,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,5.0,16.0,3.2,3.2,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,145.0,399.0,2.75,2.7517241379310344,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,146.0,328.0,2.25,2.2465753424657535,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,198.0,571.0,2.88,2.8838383838383836,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,132.0,391.0,2.96,2.962121212121212,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,10.0,32.0,3.2,3.2,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,667.0,2909.0,4.36,4.361319340329835,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,21.0,35.0,1.67,1.6666666666666667,True
+1. Andhra Pradesh,Kadapa,Kadapa,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,168.0,813.0,4.84,4.839285714285714,True
+1. Andhra Pradesh,Kakinada,Kakinada,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Konaseema,Konaseema,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,1800.0,3000.0,1.67,1.6666666666666667,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,2700.0,5700.0,2.11,2.111111111111111,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,1987.0,4099.0,2.06,2.0629089079013587,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,1417.0,2850.0,2.01,2.0112914608327452,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,1000.0,1663.0,1.66,1.663,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,1365.0,2882.0,2.11,2.1113553113553114,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,1702.0,4391.0,2.58,2.579905992949471,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,1184.0,2579.0,2.18,2.1782094594594597,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,698.0,2085.0,2.99,2.987106017191977,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,1000.0,3000.0,3.0,3.0,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,688.0,2429.0,3.53,3.5305232558139537,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,1023.0,4024.0,3.93,3.9335288367546433,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,1533.0,6327.0,4.13,4.12720156555773,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,1568.0,6830.0,4.36,4.355867346938775,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,1000.0,5000.0,5.0,5.0,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1001.0,4690.0,4.69,4.685314685314685,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,827.0,4179.0,5.05,5.0532043530834345,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,663.0,2596.0,3.92,3.9155354449472095,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,624.0,2638.0,4.23,4.227564102564102,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,497.0,2183.0,4.39,4.392354124748491,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,826.0,4338.0,5.25,5.25181598062954,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,663.0,4404.0,6.64,6.642533936651584,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,482.0,1941.0,4.03,4.026970954356846,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,476.0,840.0,1.76,1.7647058823529411,True
+1. Andhra Pradesh,Krishna,Krishna,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,62.0,388.0,6.26,6.258064516129032,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,300.0,300.0,1.0,1.0,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,500.0,600.0,1.2,1.2,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,249.0,284.0,1.14,1.140562248995984,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,557.0,868.0,1.56,1.5583482944344704,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,792.0,1532.0,1.93,1.9343434343434343,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,932.0,1947.0,2.09,2.0890557939914163,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,468.0,2275.0,4.86,4.861111111111111,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,414.0,1528.0,3.69,3.6908212560386473,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,461.0,1720.0,3.73,3.7310195227765726,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,343.0,707.0,2.06,2.061224489795918,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,889.0,2978.0,3.35,3.3498312710911136,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,636.0,1299.0,2.04,2.042452830188679,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,911.0,1188.0,1.3,1.3040614709110867,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,1000.0,1000.0,1.0,1.0,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,285.0,568.0,1.99,1.9929824561403509,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,496.0,1549.0,3.12,3.122983870967742,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,440.0,1212.0,2.75,2.7545454545454544,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,431.0,968.0,2.25,2.245939675174014,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,180.0,519.0,2.88,2.8833333333333333,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,207.0,614.0,2.97,2.966183574879227,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,205.0,656.0,3.2,3.2,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,2131.0,5894.0,2.77,2.7658376349131863,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,842.0,2111.0,2.51,2.507125890736342,True
+1. Andhra Pradesh,Kurnool,Kurnool,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,1430.0,6150.0,4.3,4.300699300699301,True
+1. Andhra Pradesh,Nandyal,Nandyal,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,1118.0,5862.0,5.24,5.243291592128801,True
+1. Andhra Pradesh,Ntr,Ntr,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,26.0,163.0,6.27,6.269230769230769,True
+1. Andhra Pradesh,Palnadu,Palnadu,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,694.0,5848.0,8.43,8.426512968299711,True
+1. Andhra Pradesh,Parvathipuram manyam,Parvathipuram manyam,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,23.0,144.0,6.26,6.260869565217392,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,4500.0,6900.0,1.53,1.5333333333333334,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,4500.0,10700.0,2.38,2.3777777777777778,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,4607.0,9417.0,2.04,2.0440633818102887,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,3920.0,9776.0,2.49,2.4938775510204083,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,4474.0,6899.0,1.54,1.5420205632543584,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,4391.0,10574.0,2.41,2.408107492598497,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,3410.0,10339.0,3.03,3.031964809384164,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,1995.0,6843.0,3.43,3.430075187969925,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,5635.0,23177.0,4.11,4.113043478260869,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,5000.0,14000.0,2.8,2.8,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,4369.0,26581.0,6.08,6.0840009155413135,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,5680.0,30564.0,5.38,5.380985915492958,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,4207.0,24194.0,5.75,5.750891371523651,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,10727.0,51533.0,4.8,4.804045865572854,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,5000.0,21000.0,4.2,4.2,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,7842.0,44731.0,5.7,5.704029584289722,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,10867.0,73244.0,6.74,6.7400386491211925,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,9491.0,39634.0,4.18,4.1759561690022124,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,17805.0,43017.0,2.42,2.4160067396798652,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,5335.0,29524.0,5.53,5.534020618556701,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,5127.0,14786.0,2.88,2.8839477277160133,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,8471.0,45413.0,5.36,5.360996340455673,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,23922.0,79947.0,3.34,3.3419864559819414,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,10675.0,22866.0,2.14,2.1420140515222483,True
+1. Andhra Pradesh,Prakasam,Prakasam,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,6459.0,30125.0,4.66,4.664034680291067,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,3000.0,5500.0,1.83,1.8333333333333333,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,3100.0,8500.0,2.74,2.7419354838709675,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,2318.0,7353.0,3.17,3.1721311475409837,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,1941.0,5868.0,3.02,3.0231839258114372,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,2779.0,7514.0,2.7,2.7038503058654193,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,3576.0,9537.0,2.67,2.666946308724832,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2746.0,5184.0,1.89,1.887836853605244,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,1775.0,4448.0,2.51,2.5059154929577465,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,2742.0,8755.0,3.19,3.1929248723559445,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,2000.0,3000.0,1.5,1.5,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,1511.0,2768.0,1.83,1.8318994043679682,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,1286.0,7488.0,5.82,5.822706065318818,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,1037.0,3863.0,3.73,3.725168756027001,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,2097.0,9650.0,4.6,4.601812112541726,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,1000.0,8000.0,8.0,8.0,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1153.0,4871.0,4.22,4.224631396357329,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,1423.0,9067.0,6.37,6.371749824314827,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,2145.0,14198.0,6.62,6.619114219114219,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,2441.0,20287.0,8.31,8.310938140106513,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,1073.0,7468.0,6.96,6.959925442684064,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,930.0,5090.0,5.47,5.473118279569892,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,949.0,6178.0,6.51,6.510010537407798,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,1676.0,7648.0,4.56,4.563245823389021,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,1389.0,11900.0,8.57,8.567314614830813,True
+1. Andhra Pradesh,Spsr nellore,Spsr nellore,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,2726.0,11471.0,4.21,4.207997065297139,True
+1. Andhra Pradesh,Sri sathya sai,Sri sathya sai,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,118.0,399.0,3.38,3.3813559322033897,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,3400.0,5700.0,1.68,1.6764705882352942,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,3500.0,7300.0,2.09,2.085714285714286,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,3044.0,6280.0,2.06,2.0630749014454666,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,2840.0,7659.0,2.7,2.696830985915493,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,2152.0,4229.0,1.97,1.9651486988847584,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,2615.0,9116.0,3.49,3.4860420650095603,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2790.0,11453.0,4.11,4.1050179211469535,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,2867.0,8268.0,2.88,2.8838507150331356,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,3274.0,11515.0,3.52,3.517104459376909,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,4000.0,15000.0,3.75,3.75,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,2933.0,11016.0,3.76,3.7558813501534267,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,2861.0,9584.0,3.35,3.3498776651520448,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,2811.0,12545.0,4.46,4.462824617573817,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,2289.0,13471.0,5.89,5.885102664919179,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,2000.0,11000.0,5.5,5.5,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1937.0,9832.0,5.08,5.07589055240062,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,1567.0,5458.0,3.48,3.483088704530951,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,1138.0,4703.0,4.13,4.132688927943761,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,1012.0,4808.0,4.75,4.75098814229249,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,1280.0,4316.0,3.37,3.371875,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,783.0,2713.0,3.46,3.4648786717752236,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,589.0,2035.0,3.46,3.455008488964346,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,372.0,1208.0,3.25,3.247311827956989,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,293.0,951.0,3.25,3.2457337883959045,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,209.0,729.0,3.49,3.488038277511962,True
+1. Andhra Pradesh,Tirupati,Tirupati,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,491.0,2477.0,5.04,5.044806517311609,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,3800.0,6100.0,1.61,1.605263157894737,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,4300.0,6600.0,1.53,1.5348837209302326,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,3760.0,8280.0,2.2,2.202127659574468,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,3754.0,5147.0,1.37,1.3710708577517314,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,2322.0,2903.0,1.25,1.2502153316106805,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,3047.0,4674.0,1.53,1.5339678372169347,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2329.0,6065.0,2.6,2.6041219407471017,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,2092.0,4161.0,1.99,1.9890057361376674,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,1929.0,5336.0,2.77,2.7662001036806636,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,2000.0,1000.0,0.5,0.5,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,1270.0,1579.0,1.24,1.2433070866141733,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,1090.0,2296.0,2.11,2.1064220183486237,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,1003.0,3443.0,3.43,3.4327018943170486,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,770.0,1339.0,1.74,1.738961038961039,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,1000.0,2000.0,2.0,2.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,735.0,1420.0,1.93,1.9319727891156462,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,601.0,1316.0,2.19,2.189683860232945,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,581.0,1123.0,1.93,1.9328743545611016,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,582.0,1155.0,1.98,1.9845360824742269,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,408.0,567.0,1.39,1.3897058823529411,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,275.0,466.0,1.69,1.6945454545454546,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,196.0,378.0,1.93,1.9285714285714286,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,158.0,233.0,1.47,1.4746835443037976,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,83.0,181.0,2.18,2.180722891566265,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatanam,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,7.0,44.0,6.29,6.285714285714286,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,3300.0,5700.0,1.73,1.7272727272727273,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,3100.0,6500.0,2.1,2.096774193548387,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,2409.0,4970.0,2.06,2.063096720630967,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,2341.0,3722.0,1.59,1.5899188381033746,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,2027.0,2461.0,1.21,1.2141095214602862,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,2081.0,2620.0,1.26,1.2590100913022586,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2157.0,3973.0,1.84,1.841910060268892,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,1946.0,2191.0,1.13,1.1258992805755397,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,1881.0,3104.0,1.65,1.6501860712387029,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,2000.0,2000.0,1.0,1.0,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,1507.0,1735.0,1.15,1.1512939615129396,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,1167.0,1549.0,1.33,1.3273350471293917,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,1373.0,1157.0,0.84,0.842680262199563,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,1077.0,1670.0,1.55,1.5506035283194057,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,1000.0,1000.0,1.0,1.0,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,848.0,986.0,1.16,1.1627358490566038,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,841.0,1606.0,1.91,1.9096313912009513,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,970.0,1641.0,1.69,1.6917525773195876,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,773.0,1755.0,2.27,2.2703751617076326,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,543.0,780.0,1.44,1.4364640883977902,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,459.0,405.0,0.88,0.8823529411764706,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,329.0,430.0,1.31,1.3069908814589666,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,216.0,381.0,1.76,1.7638888888888888,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,190.0,342.0,1.8,1.8,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,84.0,180.0,2.14,2.142857142857143,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1997 - 1998,1997,1998,Dry chillies,Rabi,5300.0,9800.0,1.85,1.849056603773585,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1998 - 1999,1998,1999,Dry chillies,Rabi,5700.0,10700.0,1.88,1.8771929824561404,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1999 - 2000,1999,2000,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2000 - 2001,2000,2001,Dry chillies,Rabi,5060.0,7428.0,1.47,1.4679841897233201,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2001 - 2002,2001,2002,Dry chillies,Rabi,4258.0,6149.0,1.44,1.4441052137153594,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2002 - 2003,2002,2003,Dry chillies,Rabi,3549.0,4766.0,1.34,1.3429134967596505,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2003 - 2004,2003,2004,Dry chillies,Rabi,3734.0,4526.0,1.21,1.2121049812533475,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2004 - 2005,2004,2005,Dry chillies,Rabi,2757.0,4759.0,1.73,1.726151614073268,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2005 - 2006,2005,2006,Dry chillies,Rabi,3086.0,4061.0,1.32,1.3159429682436812,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2006 - 2007,2006,2007,Dry chillies,Rabi,3124.0,3627.0,1.16,1.16101152368758,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2007 - 2008,2007,2008,Dry chillies,Rabi,4000.0,8000.0,2.0,2.0,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2008 - 2009,2008,2009,Dry chillies,Rabi,2311.0,5385.0,2.33,2.3301601038511466,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2009 - 2010,2009,2010,Dry chillies,Rabi,1859.0,3369.0,1.81,1.8122646584185045,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2010 - 2011,2010,2011,Dry chillies,Rabi,1628.0,4560.0,2.8,2.800982800982801,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2011 - 2012,2011,2012,Dry chillies,Rabi,1819.0,4138.0,2.27,2.2748763056624517,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2012 - 2013,2012,2013,Dry chillies,Rabi,2000.0,4000.0,2.0,2.0,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2013 - 2014,2013,2014,Dry chillies,Rabi,1225.0,2535.0,2.07,2.0693877551020408,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2014 - 2015,2014,2015,Dry chillies,Rabi,2489.0,9294.0,3.73,3.7340297308155885,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2015 - 2016,2015,2016,Dry chillies,Rabi,2147.0,6282.0,2.93,2.9259431765253843,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2016 - 2017,2016,2017,Dry chillies,Rabi,2100.0,8058.0,3.84,3.837142857142857,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2017 - 2018,2017,2018,Dry chillies,Rabi,1449.0,4948.0,3.41,3.414768806073154,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2018 - 2019,2018,2019,Dry chillies,Rabi,1307.0,3258.0,2.49,2.4927314460596786,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2019 - 2020,2019,2020,Dry chillies,Rabi,718.0,2139.0,2.98,2.979108635097493,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2020 - 2021,2020,2021,Dry chillies,Rabi,639.0,2307.0,3.61,3.6103286384976525,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2021 - 2022,2021,2022,Dry chillies,Rabi,826.0,2504.0,3.03,3.0314769975786926,True
+1. Andhra Pradesh,West godavari,West godavari,new_26,2022 - 2023,2022,2023,Dry chillies,Rabi,,,,,False
+1. Andhra Pradesh,Alluri sitharama raju,Alluri sitharama raju,new_26,2022 - 2023,2022,2023,Rice,Kharif,56605.0,169077.0,2.99,2.9869622824838795,True
+1. Andhra Pradesh,Anakapalli,Anakapalli,new_26,2022 - 2023,2022,2023,Rice,Kharif,58204.0,182929.0,3.14,3.1428939591780636,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1997 - 1998,1997,1998,Rice,Kharif,35600.0,75400.0,2.12,2.1179775280898876,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1998 - 1999,1998,1999,Rice,Kharif,38300.0,96800.0,2.53,2.5274151436031334,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1999 - 2000,1999,2000,Rice,Kharif,37991.0,105082.0,2.77,2.765970887841857,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2000 - 2001,2000,2001,Rice,Kharif,39905.0,117680.0,2.95,2.9490038842250343,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2001 - 2002,2001,2002,Rice,Kharif,32878.0,95609.0,2.91,2.9079931869335116,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2002 - 2003,2002,2003,Rice,Kharif,29066.0,66329.0,2.28,2.2820133489300214,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2003 - 2004,2003,2004,Rice,Kharif,17515.0,44891.0,2.56,2.563003140165572,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2004 - 2005,2004,2005,Rice,Kharif,24335.0,85051.0,3.5,3.495007191288268,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2005 - 2006,2005,2006,Rice,Kharif,25008.0,69972.0,2.8,2.797984644913628,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2006 - 2007,2006,2007,Rice,Kharif,22349.0,67427.0,3.02,3.0170029978969977,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2007 - 2008,2007,2008,Rice,Kharif,30000.0,95000.0,3.17,3.1666666666666665,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2008 - 2009,2008,2009,Rice,Kharif,30306.0,94615.0,3.12,3.1219890450735828,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2009 - 2010,2009,2010,Rice,Kharif,32226.0,101512.0,3.15,3.1500031030844657,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2010 - 2011,2010,2011,Rice,Kharif,34973.0,102007.0,2.92,2.9167357675921424,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2011 - 2012,2011,2012,Rice,Kharif,37720.0,94531.0,2.51,2.5061240721102864,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2012 - 2013,2012,2013,Rice,Kharif,22000.0,58000.0,2.64,2.6363636363636362,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2013 - 2014,2013,2014,Rice,Kharif,28114.0,59377.0,2.11,2.112008252116383,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2014 - 2015,2014,2015,Rice,Kharif,22658.0,68155.0,3.01,3.007988348486186,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2015 - 2016,2015,2016,Rice,Kharif,20033.0,61012.0,3.05,3.045574801577397,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2016 - 2017,2016,2017,Rice,Kharif,17983.0,44138.0,2.45,2.4544291831173886,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2017 - 2018,2017,2018,Rice,Kharif,12293.0,30831.0,2.51,2.508012690148865,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2018 - 2019,2018,2019,Rice,Kharif,21938.0,58673.0,2.67,2.6744917494757954,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2019 - 2020,2019,2020,Rice,Kharif,18209.0,65726.0,3.61,3.609533747048163,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2020 - 2021,2020,2021,Rice,Kharif,20037.0,54581.0,2.72,2.7240105804262114,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2021 - 2022,2021,2022,Rice,Kharif,23267.0,48411.0,2.08,2.0806721966734,True
+1. Andhra Pradesh,Anantapur,Anantapur,new_26,2022 - 2023,2022,2023,Rice,Kharif,21151.0,78103.0,3.69,3.6926386459269067,True
+1. Andhra Pradesh,Annamayya,Annamayya,new_26,2022 - 2023,2022,2023,Rice,Kharif,11171.0,36351.0,3.25,3.25405066690538,True
+1. Andhra Pradesh,Bapatla,Bapatla,new_26,2022 - 2023,2022,2023,Rice,Kharif,99437.0,412133.0,4.14,4.144664460914951,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1997 - 1998,1997,1998,Rice,Kharif,42300.0,84400.0,2.0,1.9952718676122931,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1998 - 1999,1998,1999,Rice,Kharif,42000.0,105400.0,2.51,2.5095238095238095,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1999 - 2000,1999,2000,Rice,Kharif,37542.0,75477.0,2.01,2.0104682755314047,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2000 - 2001,2000,2001,Rice,Kharif,33776.0,89236.0,2.64,2.641994315490289,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2001 - 2002,2001,2002,Rice,Kharif,24377.0,55311.0,2.27,2.268983057800386,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2002 - 2003,2002,2003,Rice,Kharif,20137.0,50020.0,2.48,2.48398470477231,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2003 - 2004,2003,2004,Rice,Kharif,18495.0,38562.0,2.08,2.0849959448499593,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2004 - 2005,2004,2005,Rice,Kharif,19055.0,43331.0,2.27,2.273996326423511,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2005 - 2006,2005,2006,Rice,Kharif,16240.0,37173.0,2.29,2.288977832512315,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2006 - 2007,2006,2007,Rice,Kharif,17049.0,42520.0,2.49,2.493987917179893,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2007 - 2008,2007,2008,Rice,Kharif,15000.0,42000.0,2.8,2.8,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2008 - 2009,2008,2009,Rice,Kharif,17596.0,46242.0,2.63,2.6279836326437827,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2009 - 2010,2009,2010,Rice,Kharif,19758.0,56192.0,2.84,2.8440125518777206,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2010 - 2011,2010,2011,Rice,Kharif,18019.0,53639.0,2.98,2.9768022642765968,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2011 - 2012,2011,2012,Rice,Kharif,17342.0,55719.0,3.21,3.212951216699343,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2012 - 2013,2012,2013,Rice,Kharif,13000.0,45000.0,3.46,3.4615384615384617,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2013 - 2014,2013,2014,Rice,Kharif,15206.0,48766.0,3.21,3.207023543338156,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2014 - 2015,2014,2015,Rice,Kharif,13304.0,44462.0,3.34,3.3420024052916415,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2015 - 2016,2015,2016,Rice,Kharif,9476.0,32587.0,3.44,3.438898269311946,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2016 - 2017,2016,2017,Rice,Kharif,22905.0,78527.0,3.43,3.4283780833879067,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2017 - 2018,2017,2018,Rice,Kharif,15061.0,53768.0,3.57,3.57001527123033,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2018 - 2019,2018,2019,Rice,Kharif,17422.0,64122.0,3.68,3.680518884169441,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2019 - 2020,2019,2020,Rice,Kharif,10664.0,42981.0,4.03,4.030476369092273,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2020 - 2021,2020,2021,Rice,Kharif,29724.0,108006.0,3.63,3.6336293903916026,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2021 - 2022,2021,2022,Rice,Kharif,38721.0,135704.0,3.5,3.5046615531623666,True
+1. Andhra Pradesh,Chittoor,Chittoor,new_26,2022 - 2023,2022,2023,Rice,Kharif,12287.0,36828.0,3.0,2.997314234556849,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1997 - 1998,1997,1998,Rice,Kharif,214100.0,429300.0,2.01,2.0051377860812702,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1998 - 1999,1998,1999,Rice,Kharif,256300.0,386600.0,1.51,1.5083886071010535,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1999 - 2000,1999,2000,Rice,Kharif,244655.0,628606.0,2.57,2.5693568494410495,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2000 - 2001,2000,2001,Rice,Kharif,253966.0,683423.0,2.69,2.691001945142263,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2001 - 2002,2001,2002,Rice,Kharif,220811.0,579850.0,2.63,2.626001422030605,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2002 - 2003,2002,2003,Rice,Kharif,194809.0,551115.0,2.83,2.829001740166009,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2003 - 2004,2003,2004,Rice,Kharif,234673.0,762453.0,3.25,3.249001802508171,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2004 - 2005,2004,2005,Rice,Kharif,224521.0,743614.0,3.31,3.3120019953590085,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2005 - 2006,2005,2006,Rice,Kharif,217411.0,348727.0,1.6,1.6039988777016803,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2006 - 2007,2006,2007,Rice,Kharif,227930.0,547716.0,2.4,2.4030009213354977,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2007 - 2008,2007,2008,Rice,Kharif,242000.0,715000.0,2.95,2.9545454545454546,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2008 - 2009,2008,2009,Rice,Kharif,240231.0,716609.0,2.98,2.982999696125812,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2009 - 2010,2009,2010,Rice,Kharif,202153.0,616567.0,3.05,3.0500017313618892,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2010 - 2011,2010,2011,Rice,Kharif,237640.0,457704.0,1.93,1.926039387308534,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2011 - 2012,2011,2012,Rice,Kharif,197445.0,589741.0,2.99,2.9868621641469777,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2012 - 2013,2012,2013,Rice,Kharif,232000.0,356000.0,1.53,1.5344827586206897,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2013 - 2014,2013,2014,Rice,Kharif,235159.0,434104.0,1.85,1.846002066686795,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2014 - 2015,2014,2015,Rice,Kharif,226072.0,681833.0,3.02,3.015999327647829,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2015 - 2016,2015,2016,Rice,Kharif,227836.0,696471.0,3.06,3.0568961884864554,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2016 - 2017,2016,2017,Rice,Kharif,220489.0,737644.0,3.35,3.3454911582890756,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2017 - 2018,2017,2018,Rice,Kharif,225683.0,771836.0,3.42,3.4200006203391484,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2018 - 2019,2018,2019,Rice,Kharif,222214.0,830017.0,3.74,3.735214702944009,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2019 - 2020,2019,2020,Rice,Kharif,221042.0,744209.0,3.37,3.3668216899955663,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2020 - 2021,2020,2021,Rice,Kharif,220431.0,498020.0,2.26,2.2593010964882434,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2021 - 2022,2021,2022,Rice,Kharif,229825.0,533960.0,2.32,2.3233329707386057,True
+1. Andhra Pradesh,East godavari,East godavari,new_26,2022 - 2023,2022,2023,Rice,Kharif,76252.0,279665.0,3.67,3.667641504485128,True
+1. Andhra Pradesh,Eluru,Eluru,new_26,2022 - 2023,2022,2023,Rice,Kharif,89222.0,359679.0,4.03,4.031281522494452,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1997 - 1998,1997,1998,Rice,Kharif,295000.0,845300.0,2.87,2.865423728813559,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1998 - 1999,1998,1999,Rice,Kharif,298400.0,921400.0,3.09,3.0878016085790883,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1999 - 2000,1999,2000,Rice,Kharif,302886.0,969414.0,3.2,3.200590321110913,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2000 - 2001,2000,2001,Rice,Kharif,292899.0,987363.0,3.37,3.3710016080628478,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2001 - 2002,2001,2002,Rice,Kharif,272468.0,935110.0,3.43,3.431999354052586,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2002 - 2003,2002,2003,Rice,Kharif,202953.0,646811.0,3.19,3.186998960350426,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2003 - 2004,2003,2004,Rice,Kharif,170487.0,482990.0,2.83,2.833001929765906,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2004 - 2005,2004,2005,Rice,Kharif,240404.0,833961.0,3.47,3.4689980199996673,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2005 - 2006,2005,2006,Rice,Kharif,288879.0,892636.0,3.09,3.0899996192177346,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2006 - 2007,2006,2007,Rice,Kharif,288638.0,783941.0,2.72,2.716000665193079,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2007 - 2008,2007,2008,Rice,Kharif,283000.0,976000.0,3.45,3.4487632508833923,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2008 - 2009,2008,2009,Rice,Kharif,281491.0,959321.0,3.41,3.407998834776245,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2009 - 2010,2009,2010,Rice,Kharif,190526.0,683226.0,3.59,3.5859987613239137,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2010 - 2011,2010,2011,Rice,Kharif,271072.0,649760.0,2.4,2.3970015346476212,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2011 - 2012,2011,2012,Rice,Kharif,281790.0,1080921.0,3.84,3.8359097200042584,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2012 - 2013,2012,2013,Rice,Kharif,175000.0,608000.0,3.47,3.474285714285714,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2013 - 2014,2013,2014,Rice,Kharif,280060.0,912716.0,3.26,3.2590016425051775,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2014 - 2015,2014,2015,Rice,Kharif,255607.0,1000190.0,3.91,3.9129992527591186,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2015 - 2016,2015,2016,Rice,Kharif,160608.0,465820.0,2.9,2.900353656106794,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2016 - 2017,2016,2017,Rice,Kharif,163747.0,685336.0,4.19,4.185334693154684,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2017 - 2018,2017,2018,Rice,Kharif,183828.0,766563.0,4.17,4.170001305568249,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2018 - 2019,2018,2019,Rice,Kharif,216433.0,857796.0,3.96,3.963332763488008,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2019 - 2020,2019,2020,Rice,Kharif,220272.0,877858.0,3.99,3.9853363114694558,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2020 - 2021,2020,2021,Rice,Kharif,213628.0,668086.0,3.13,3.12733349560919,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2021 - 2022,2021,2022,Rice,Kharif,222643.0,653977.0,2.94,2.9373346568272973,True
+1. Andhra Pradesh,Guntur,Guntur,new_26,2022 - 2023,2022,2023,Rice,Kharif,61705.0,258966.0,4.2,4.196839802285066,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1997 - 1998,1997,1998,Rice,Kharif,47700.0,77500.0,1.62,1.6247379454926625,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1998 - 1999,1998,1999,Rice,Kharif,59200.0,169800.0,2.87,2.8682432432432434,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1999 - 2000,1999,2000,Rice,Kharif,54783.0,134484.0,2.45,2.4548491320300094,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2000 - 2001,2000,2001,Rice,Kharif,60412.0,170120.0,2.82,2.8159968218234788,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2001 - 2002,2001,2002,Rice,Kharif,38218.0,96883.0,2.54,2.535009681302004,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2002 - 2003,2002,2003,Rice,Kharif,27457.0,56424.0,2.05,2.0549950832210366,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2003 - 2004,2003,2004,Rice,Kharif,23356.0,60025.0,2.57,2.5700034252440487,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2004 - 2005,2004,2005,Rice,Kharif,46932.0,149619.0,3.19,3.1879953975965227,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2005 - 2006,2005,2006,Rice,Kharif,45556.0,85828.0,1.88,1.8840108876986565,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2006 - 2007,2006,2007,Rice,Kharif,41908.0,114493.0,2.73,2.732008208456619,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2007 - 2008,2007,2008,Rice,Kharif,45000.0,139000.0,3.09,3.088888888888889,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2008 - 2009,2008,2009,Rice,Kharif,50183.0,87168.0,1.74,1.7370025705916345,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2009 - 2010,2009,2010,Rice,Kharif,52423.0,153757.0,2.93,2.933006504778437,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2010 - 2011,2010,2011,Rice,Kharif,53345.0,80657.0,1.51,1.511988002624426,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2011 - 2012,2011,2012,Rice,Kharif,47290.0,141161.0,2.99,2.9850074011418903,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2012 - 2013,2012,2013,Rice,Kharif,24000.0,62000.0,2.58,2.5833333333333335,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2013 - 2014,2013,2014,Rice,Kharif,51753.0,148842.0,2.88,2.876007187989102,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2014 - 2015,2014,2015,Rice,Kharif,42124.0,155648.0,3.69,3.6949957269015288,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2015 - 2016,2015,2016,Rice,Kharif,18625.0,50337.0,2.7,2.7026577181208054,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2016 - 2017,2016,2017,Rice,Kharif,44388.0,146747.0,3.31,3.3060061277822834,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2017 - 2018,2017,2018,Rice,Kharif,30717.0,70496.0,2.3,2.2950157893023406,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2018 - 2019,2018,2019,Rice,Kharif,39041.0,126779.0,3.25,3.247329730283548,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2019 - 2020,2019,2020,Rice,Kharif,32647.0,99769.0,3.06,3.0559928936808896,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2020 - 2021,2020,2021,Rice,Kharif,36780.0,70201.0,1.91,1.9086731919521478,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2021 - 2022,2021,2022,Rice,Kharif,52146.0,87223.0,1.67,1.6726690446055306,True
+1. Andhra Pradesh,Kadapa,Kadapa,new_26,2022 - 2023,2022,2023,Rice,Kharif,27616.0,88721.0,3.21,3.2126665701042874,True
+1. Andhra Pradesh,Kakinada,Kakinada,new_26,2022 - 2023,2022,2023,Rice,Kharif,89585.0,283866.0,3.17,3.1686777920410782,True
+1. Andhra Pradesh,Konaseema,Konaseema,new_26,2022 - 2023,2022,2023,Rice,Kharif,56241.0,173335.0,3.08,3.082004231788197,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1997 - 1998,1997,1998,Rice,Kharif,257900.0,699400.0,2.71,2.7119038386971694,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1998 - 1999,1998,1999,Rice,Kharif,280800.0,759900.0,2.71,2.7061965811965814,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1999 - 2000,1999,2000,Rice,Kharif,278415.0,834490.0,3.0,2.9972882208214355,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2000 - 2001,2000,2001,Rice,Kharif,281343.0,868787.0,3.09,3.0879993459940356,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2001 - 2002,2001,2002,Rice,Kharif,245114.0,714507.0,2.91,2.9149987352823583,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2002 - 2003,2002,2003,Rice,Kharif,243910.0,761243.0,3.12,3.1209995490139804,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2003 - 2004,2003,2004,Rice,Kharif,222367.0,526565.0,2.37,2.3679997481640713,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2004 - 2005,2004,2005,Rice,Kharif,245306.0,804849.0,3.28,3.281000057071576,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2005 - 2006,2005,2006,Rice,Kharif,254919.0,697203.0,2.73,2.7349981758911652,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2006 - 2007,2006,2007,Rice,Kharif,251433.0,521221.0,2.07,2.0730015550862455,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2007 - 2008,2007,2008,Rice,Kharif,261000.0,944000.0,3.62,3.6168582375478926,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2008 - 2009,2008,2009,Rice,Kharif,273878.0,959395.0,3.5,3.5030013363614456,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2009 - 2010,2009,2010,Rice,Kharif,228196.0,784310.0,3.44,3.4370015250048205,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2010 - 2011,2010,2011,Rice,Kharif,260350.0,722978.0,2.78,2.7769464182830803,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2011 - 2012,2011,2012,Rice,Kharif,262826.0,980105.0,3.73,3.729102143623538,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2012 - 2013,2012,2013,Rice,Kharif,253000.0,908000.0,3.59,3.588932806324111,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2013 - 2014,2013,2014,Rice,Kharif,264371.0,773285.0,2.92,2.9249993380514505,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2014 - 2015,2014,2015,Rice,Kharif,235212.0,788901.0,3.35,3.3539997959287793,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2015 - 2016,2015,2016,Rice,Kharif,210818.0,707083.0,3.35,3.353997286759195,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2016 - 2017,2016,2017,Rice,Kharif,215895.0,833499.0,3.86,3.860668380462725,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2017 - 2018,2017,2018,Rice,Kharif,235984.0,930721.0,3.94,3.9440004407078444,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2018 - 2019,2018,2019,Rice,Kharif,245815.0,1022427.0,4.16,4.159335272460997,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2019 - 2020,2019,2020,Rice,Kharif,243863.0,945538.0,3.88,3.8773327647080533,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2020 - 2021,2020,2021,Rice,Kharif,250926.0,812833.0,3.24,3.2393335086838353,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2021 - 2022,2021,2022,Rice,Kharif,247769.0,846875.0,3.42,3.41800225209772,True
+1. Andhra Pradesh,Krishna,Krishna,new_26,2022 - 2023,2022,2023,Rice,Kharif,162774.0,646104.0,3.97,3.969331711452689,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1997 - 1998,1997,1998,Rice,Kharif,66300.0,176900.0,2.67,2.668174962292609,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1998 - 1999,1998,1999,Rice,Kharif,75100.0,221700.0,2.95,2.9520639147802927,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1999 - 2000,1999,2000,Rice,Kharif,81640.0,225431.0,2.76,2.761281234688878,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2000 - 2001,2000,2001,Rice,Kharif,93188.0,307427.0,3.3,3.2989977250289737,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2001 - 2002,2001,2002,Rice,Kharif,43617.0,121779.0,2.79,2.792007703418392,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2002 - 2003,2002,2003,Rice,Kharif,47948.0,100499.0,2.1,2.095999833152582,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2003 - 2004,2003,2004,Rice,Kharif,34618.0,100635.0,2.91,2.907013692298804,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2004 - 2005,2004,2005,Rice,Kharif,61465.0,210702.0,3.43,3.4279996746115677,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2005 - 2006,2005,2006,Rice,Kharif,88555.0,292586.0,3.3,3.3040031618767998,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2006 - 2007,2006,2007,Rice,Kharif,80692.0,270238.0,3.35,3.3490060972587123,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2007 - 2008,2007,2008,Rice,Kharif,90000.0,332000.0,3.69,3.688888888888889,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2008 - 2009,2008,2009,Rice,Kharif,84066.0,279856.0,3.33,3.329003402088835,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2009 - 2010,2009,2010,Rice,Kharif,81908.0,256454.0,3.13,3.131000634858622,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2010 - 2011,2010,2011,Rice,Kharif,104110.0,291475.0,2.8,2.7996830275669966,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2011 - 2012,2011,2012,Rice,Kharif,91984.0,333882.0,3.63,3.629783440598365,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2012 - 2013,2012,2013,Rice,Kharif,72000.0,277000.0,3.85,3.8472222222222223,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2013 - 2014,2013,2014,Rice,Kharif,92596.0,340383.0,3.68,3.6760011231586676,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2014 - 2015,2014,2015,Rice,Kharif,91569.0,361514.0,3.95,3.947995500660704,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2015 - 2016,2015,2016,Rice,Kharif,46316.0,145993.0,3.15,3.152107263148804,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2016 - 2017,2016,2017,Rice,Kharif,79264.0,322068.0,4.06,4.063231731933791,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2017 - 2018,2017,2018,Rice,Kharif,59592.0,206963.0,3.47,3.472999731507585,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2018 - 2019,2018,2019,Rice,Kharif,88858.0,346199.0,3.9,3.896092642193162,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2019 - 2020,2019,2020,Rice,Kharif,82759.0,329605.0,3.98,3.9827088292511994,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2020 - 2021,2020,2021,Rice,Kharif,83979.0,247240.0,2.94,2.944069350671001,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2021 - 2022,2021,2022,Rice,Kharif,85481.0,265761.0,3.11,3.1090066798469835,True
+1. Andhra Pradesh,Kurnool,Kurnool,new_26,2022 - 2023,2022,2023,Rice,Kharif,11676.0,39426.0,3.38,3.3766700924974304,True
+1. Andhra Pradesh,Nandyal,Nandyal,new_26,2022 - 2023,2022,2023,Rice,Kharif,64432.0,250121.0,3.88,3.881937546560715,True
+1. Andhra Pradesh,Ntr,Ntr,new_26,2022 - 2023,2022,2023,Rice,Kharif,46135.0,180573.0,3.91,3.9140132220656767,True
+1. Andhra Pradesh,Palnadu,Palnadu,new_26,2022 - 2023,2022,2023,Rice,Kharif,38621.0,144751.0,3.75,3.747986846534269,True
+1. Andhra Pradesh,Parvathipuram manyam,Parvathipuram manyam,new_26,2022 - 2023,2022,2023,Rice,Kharif,71419.0,237456.0,3.32,3.324829527156639,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1997 - 1998,1997,1998,Rice,Kharif,62000.0,124300.0,2.0,2.0048387096774194,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1998 - 1999,1998,1999,Rice,Kharif,72100.0,206700.0,2.87,2.866851595006935,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1999 - 2000,1999,2000,Rice,Kharif,70189.0,190583.0,2.72,2.7152830215560844,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2000 - 2001,2000,2001,Rice,Kharif,50601.0,156559.0,3.09,3.093990237347088,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2001 - 2002,2001,2002,Rice,Kharif,40841.0,134204.0,3.29,3.2860116059841826,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2002 - 2003,2002,2003,Rice,Kharif,19256.0,46927.0,2.44,2.4370066472787704,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2003 - 2004,2003,2004,Rice,Kharif,14621.0,41992.0,2.87,2.872033376650024,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2004 - 2005,2004,2005,Rice,Kharif,27435.0,95446.0,3.48,3.478986695826499,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2005 - 2006,2005,2006,Rice,Kharif,54390.0,144351.0,2.65,2.6539988968560397,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2006 - 2007,2006,2007,Rice,Kharif,41191.0,124809.0,3.03,3.0300065548299386,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2007 - 2008,2007,2008,Rice,Kharif,47000.0,173000.0,3.68,3.6808510638297873,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2008 - 2009,2008,2009,Rice,Kharif,47434.0,167774.0,3.54,3.536998777248387,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2009 - 2010,2009,2010,Rice,Kharif,32959.0,117730.0,3.57,3.5720137140083135,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2010 - 2011,2010,2011,Rice,Kharif,48878.0,143300.0,2.93,2.931789353083187,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2011 - 2012,2011,2012,Rice,Kharif,39122.0,134932.0,3.45,3.4490056745565156,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2012 - 2013,2012,2013,Rice,Kharif,18000.0,64000.0,3.56,3.5555555555555554,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2013 - 2014,2013,2014,Rice,Kharif,58034.0,213391.0,3.68,3.6769996898369923,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2014 - 2015,2014,2015,Rice,Kharif,31764.0,121783.0,3.83,3.833994459136129,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2015 - 2016,2015,2016,Rice,Kharif,14187.0,61438.0,4.33,4.3305843377740185,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2016 - 2017,2016,2017,Rice,Kharif,19297.0,64177.0,3.33,3.325750116598435,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2017 - 2018,2017,2018,Rice,Kharif,27547.0,107543.0,3.9,3.9039822848223036,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2018 - 2019,2018,2019,Rice,Kharif,27778.0,102036.0,3.67,3.673266613867089,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2019 - 2020,2019,2020,Rice,Kharif,29872.0,111711.0,3.74,3.739655865024103,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2020 - 2021,2020,2021,Rice,Kharif,26622.0,90446.0,3.4,3.397415671249343,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2021 - 2022,2021,2022,Rice,Kharif,33260.0,102419.0,3.08,3.079344558027661,True
+1. Andhra Pradesh,Prakasam,Prakasam,new_26,2022 - 2023,2022,2023,Rice,Kharif,12432.0,41051.0,3.3,3.3020431145431144,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1997 - 1998,1997,1998,Rice,Kharif,48700.0,127600.0,2.62,2.620123203285421,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1998 - 1999,1998,1999,Rice,Kharif,44700.0,133400.0,2.98,2.9843400447427295,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1999 - 2000,1999,2000,Rice,Kharif,45768.0,136695.0,2.99,2.986693759832197,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2000 - 2001,2000,2001,Rice,Kharif,55041.0,171563.0,3.12,3.1170036881597354,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2001 - 2002,2001,2002,Rice,Kharif,34297.0,108413.0,3.16,3.161005335743651,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2002 - 2003,2002,2003,Rice,Kharif,45511.0,149276.0,3.28,3.2799982421832086,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2003 - 2004,2003,2004,Rice,Kharif,17885.0,49756.0,2.78,2.781996086105675,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2004 - 2005,2004,2005,Rice,Kharif,19326.0,56432.0,2.92,2.92000413950119,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2005 - 2006,2005,2006,Rice,Kharif,18036.0,55190.0,3.06,3.0599911288534045,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2006 - 2007,2006,2007,Rice,Kharif,60057.0,197167.0,3.28,3.2829978187388646,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2007 - 2008,2007,2008,Rice,Kharif,46000.0,162000.0,3.52,3.5217391304347827,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2008 - 2009,2008,2009,Rice,Kharif,65233.0,233795.0,3.58,3.583998896264161,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2009 - 2010,2009,2010,Rice,Kharif,67894.0,220248.0,3.24,3.2439979968774857,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2010 - 2011,2010,2011,Rice,Kharif,69873.0,228485.0,3.27,3.270004150387131,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2011 - 2012,2011,2012,Rice,Kharif,53137.0,195269.0,3.67,3.6748216873365074,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2012 - 2013,2012,2013,Rice,Kharif,54000.0,214000.0,3.96,3.962962962962963,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2013 - 2014,2013,2014,Rice,Kharif,32241.0,115455.0,3.58,3.5809993486554386,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2014 - 2015,2014,2015,Rice,Kharif,62232.0,232561.0,3.74,3.7370002571024554,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2015 - 2016,2015,2016,Rice,Kharif,30413.0,110683.0,3.64,3.6393318646631374,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2016 - 2017,2016,2017,Rice,Kharif,73827.0,287991.0,3.9,3.900889918322565,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2017 - 2018,2017,2018,Rice,Kharif,21184.0,81029.0,3.83,3.825009441087613,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2018 - 2019,2018,2019,Rice,Kharif,26638.0,94011.0,3.53,3.5292063968766425,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2019 - 2020,2019,2020,Rice,Kharif,16680.0,64015.0,3.84,3.837829736211031,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2020 - 2021,2020,2021,Rice,Kharif,88911.0,320079.0,3.6,3.599993251678645,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2021 - 2022,2021,2022,Rice,Kharif,52223.0,196602.0,3.76,3.7646630794860503,True
+1. Andhra Pradesh,Spsr nellore,Spsr nellore,new_26,2022 - 2023,2022,2023,Rice,Kharif,24534.0,94995.0,3.87,3.871973587674248,True
+1. Andhra Pradesh,Sri sathya sai,Sri sathya sai,new_26,2022 - 2023,2022,2023,Rice,Kharif,4317.0,11187.0,2.59,2.5913829047949966,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1997 - 1998,1997,1998,Rice,Kharif,185700.0,278500.0,1.5,1.499730748519117,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1998 - 1999,1998,1999,Rice,Kharif,194400.0,370700.0,1.91,1.9068930041152263,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1999 - 2000,1999,2000,Rice,Kharif,189027.0,323525.0,1.71,1.7115279827749474,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2000 - 2001,2000,2001,Rice,Kharif,207461.0,399155.0,1.92,1.9240001735265906,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2001 - 2002,2001,2002,Rice,Kharif,178771.0,393654.0,2.2,2.2020014431870942,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2002 - 2003,2002,2003,Rice,Kharif,153148.0,267550.0,1.75,1.7470028991563715,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2003 - 2004,2003,2004,Rice,Kharif,188219.0,421799.0,2.24,2.2410011741641385,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2004 - 2005,2004,2005,Rice,Kharif,190795.0,448561.0,2.35,2.3510102465997536,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2005 - 2006,2005,2006,Rice,Kharif,153521.0,271425.0,1.77,1.7679991662378436,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2006 - 2007,2006,2007,Rice,Kharif,193994.0,491775.0,2.54,2.5350010825077063,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2007 - 2008,2007,2008,Rice,Kharif,201000.0,613000.0,3.05,3.0497512437810945,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2008 - 2009,2008,2009,Rice,Kharif,203172.0,408376.0,2.01,2.0100013781426576,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2009 - 2010,2009,2010,Rice,Kharif,177058.0,371822.0,2.1,2.1000011295733603,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2010 - 2011,2010,2011,Rice,Kharif,205853.0,167482.0,0.81,0.8135999961137317,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2011 - 2012,2011,2012,Rice,Kharif,208239.0,399240.0,1.92,1.9172201172690995,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2012 - 2013,2012,2013,Rice,Kharif,206000.0,521000.0,2.53,2.529126213592233,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2013 - 2014,2013,2014,Rice,Kharif,199717.0,347108.0,1.74,1.7379992689655863,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2014 - 2015,2014,2015,Rice,Kharif,205485.0,434806.0,2.12,2.1159987347008298,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2015 - 2016,2015,2016,Rice,Kharif,204003.0,470320.0,2.31,2.305456292309427,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2016 - 2017,2016,2017,Rice,Kharif,203411.0,605174.0,2.98,2.9751291719720174,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2017 - 2018,2017,2018,Rice,Kharif,210682.0,531129.0,2.52,2.5209984716302296,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2018 - 2019,2018,2019,Rice,Kharif,209426.0,431177.0,2.06,2.058851336510271,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2019 - 2020,2019,2020,Rice,Kharif,209640.0,594503.0,2.84,2.8358280862430836,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2020 - 2021,2020,2021,Rice,Kharif,195124.0,504643.0,2.59,2.5862682191836988,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2021 - 2022,2021,2022,Rice,Kharif,197038.0,514680.0,2.61,2.6120849785320597,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,new_26,2022 - 2023,2022,2023,Rice,Kharif,151116.0,473679.0,3.13,3.13453902961963,True
+1. Andhra Pradesh,Tirupati,Tirupati,new_26,2022 - 2023,2022,2023,Rice,Kharif,21884.0,85187.0,3.89,3.8926613050630596,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1997 - 1998,1997,1998,Rice,Kharif,95600.0,79700.0,0.83,0.8336820083682008,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1998 - 1999,1998,1999,Rice,Kharif,114900.0,141300.0,1.23,1.2297650130548303,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1999 - 2000,1999,2000,Rice,Kharif,103372.0,134010.0,1.3,1.2963858685137175,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2000 - 2001,2000,2001,Rice,Kharif,115239.0,183345.0,1.59,1.5909978392731627,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2001 - 2002,2001,2002,Rice,Kharif,86579.0,145020.0,1.68,1.675002021275367,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2002 - 2003,2002,2003,Rice,Kharif,61964.0,61344.0,0.99,0.9899941901749403,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2003 - 2004,2003,2004,Rice,Kharif,84676.0,136836.0,1.62,1.6159950871557467,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2004 - 2005,2004,2005,Rice,Kharif,95187.0,160771.0,1.69,1.689001649384895,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2005 - 2006,2005,2006,Rice,Kharif,84808.0,125007.0,1.47,1.4740000943307234,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2006 - 2007,2006,2007,Rice,Kharif,93133.0,178070.0,1.91,1.9119968217495409,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2007 - 2008,2007,2008,Rice,Kharif,96000.0,195000.0,2.03,2.03125,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2008 - 2009,2008,2009,Rice,Kharif,99378.0,167253.0,1.68,1.6829982491094608,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2009 - 2010,2009,2010,Rice,Kharif,65447.0,69112.0,1.06,1.0559995110547467,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2010 - 2011,2010,2011,Rice,Kharif,110289.0,192378.0,1.74,1.7443081358975057,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2011 - 2012,2011,2012,Rice,Kharif,109505.0,166766.0,1.52,1.5229076297885942,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2012 - 2013,2012,2013,Rice,Kharif,99000.0,142000.0,1.43,1.4343434343434343,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2013 - 2014,2013,2014,Rice,Kharif,98637.0,171530.0,1.74,1.7390026055131442,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2014 - 2015,2014,2015,Rice,Kharif,98190.0,159755.0,1.63,1.6269986760362563,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2015 - 2016,2015,2016,Rice,Kharif,103090.0,219339.0,2.13,2.127645746435154,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2016 - 2017,2016,2017,Rice,Kharif,105460.0,237203.0,2.25,2.2492224540109995,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2017 - 2018,2017,2018,Rice,Kharif,104922.0,218972.0,2.09,2.0869979603896227,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2018 - 2019,2018,2019,Rice,Kharif,99900.0,168397.0,1.69,1.6856556556556557,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2019 - 2020,2019,2020,Rice,Kharif,96998.0,230642.0,2.38,2.3778016041567867,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2020 - 2021,2020,2021,Rice,Kharif,102722.0,249848.0,2.43,2.4322735149237746,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2021 - 2022,2021,2022,Rice,Kharif,98935.0,244463.0,2.47,2.4709455703239502,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatanam,new_26,2022 - 2023,2022,2023,Rice,Kharif,5008.0,16831.0,3.36,3.36082268370607,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1997 - 1998,1997,1998,Rice,Kharif,130500.0,185600.0,1.42,1.4222222222222223,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1998 - 1999,1998,1999,Rice,Kharif,133000.0,295600.0,2.22,2.2225563909774437,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1999 - 2000,1999,2000,Rice,Kharif,132185.0,250846.0,1.9,1.897688845179105,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2000 - 2001,2000,2001,Rice,Kharif,129907.0,214347.0,1.65,1.6500034640165657,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2001 - 2002,2001,2002,Rice,Kharif,106296.0,199624.0,1.88,1.8780010536614735,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2002 - 2003,2002,2003,Rice,Kharif,93995.0,115426.0,1.23,1.2280014894409277,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2003 - 2004,2003,2004,Rice,Kharif,108694.0,228366.0,2.1,2.100999135186855,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2004 - 2005,2004,2005,Rice,Kharif,125205.0,291352.0,2.33,2.3269997204584483,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2005 - 2006,2005,2006,Rice,Kharif,94336.0,131127.0,1.39,1.3899995759837178,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2006 - 2007,2006,2007,Rice,Kharif,117452.0,281532.0,2.4,2.396996219732316,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2007 - 2008,2007,2008,Rice,Kharif,124000.0,362000.0,2.92,2.9193548387096775,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2008 - 2009,2008,2009,Rice,Kharif,128964.0,307966.0,2.39,2.3879997518687386,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2009 - 2010,2009,2010,Rice,Kharif,104550.0,229801.0,2.2,2.1980009564801533,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2010 - 2011,2010,2011,Rice,Kharif,126290.0,325213.0,2.58,2.575128672103888,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2011 - 2012,2011,2012,Rice,Kharif,123491.0,265106.0,2.15,2.1467637317699264,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2012 - 2013,2012,2013,Rice,Kharif,119000.0,307000.0,2.58,2.5798319327731094,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2013 - 2014,2013,2014,Rice,Kharif,109271.0,270446.0,2.48,2.475002516678716,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2014 - 2015,2014,2015,Rice,Kharif,119229.0,314526.0,2.64,2.6379991445034348,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2015 - 2016,2015,2016,Rice,Kharif,124275.0,366590.0,2.95,2.9498290082478373,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2016 - 2017,2016,2017,Rice,Kharif,122205.0,371142.0,3.04,3.0370443107892475,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2017 - 2018,2017,2018,Rice,Kharif,122675.0,364590.0,2.97,2.9719991848379865,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2018 - 2019,2018,2019,Rice,Kharif,121499.0,284061.0,2.34,2.3379698598342373,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2019 - 2020,2019,2020,Rice,Kharif,119381.0,384713.0,3.22,3.2225647297308617,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2020 - 2021,2020,2021,Rice,Kharif,108497.0,310379.0,2.86,2.860715042812244,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2021 - 2022,2021,2022,Rice,Kharif,127872.0,374275.0,2.93,2.9269503878878878,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,new_26,2022 - 2023,2022,2023,Rice,Kharif,93643.0,339003.0,3.62,3.620163813632626,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1997 - 1998,1997,1998,Rice,Kharif,247200.0,630400.0,2.55,2.5501618122977345,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1998 - 1999,1998,1999,Rice,Kharif,262000.0,646400.0,2.47,2.467175572519084,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1999 - 2000,1999,2000,Rice,Kharif,267083.0,685440.0,2.57,2.5663932185874803,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2000 - 2001,2000,2001,Rice,Kharif,272901.0,794415.0,2.91,2.91100069255884,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2001 - 2002,2001,2002,Rice,Kharif,222720.0,576622.0,2.59,2.5889996408045977,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2002 - 2003,2002,2003,Rice,Kharif,214554.0,659110.0,3.07,3.072000522013106,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2003 - 2004,2003,2004,Rice,Kharif,232235.0,812590.0,3.5,3.4989988589144616,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2004 - 2005,2004,2005,Rice,Kharif,244235.0,842122.0,3.45,3.4479988535631665,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2005 - 2006,2005,2006,Rice,Kharif,253521.0,475859.0,1.88,1.8770003273890525,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2006 - 2007,2006,2007,Rice,Kharif,245236.0,682001.0,2.78,2.7809987114453016,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2007 - 2008,2007,2008,Rice,Kharif,254000.0,825000.0,3.25,3.248031496062992,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2008 - 2009,2008,2009,Rice,Kharif,255444.0,778593.0,3.05,3.047998778597266,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2009 - 2010,2009,2010,Rice,Kharif,212887.0,660163.0,3.1,3.101001939996336,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2010 - 2011,2010,2011,Rice,Kharif,256147.0,558800.0,2.18,2.181559807454313,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2011 - 2012,2011,2012,Rice,Kharif,240266.0,764242.0,3.18,3.1808162619763096,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2012 - 2013,2012,2013,Rice,Kharif,243000.0,483000.0,1.99,1.9876543209876543,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2013 - 2014,2013,2014,Rice,Kharif,240396.0,521419.0,2.17,2.1690003161450275,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2014 - 2015,2014,2015,Rice,Kharif,231475.0,733313.0,3.17,3.168000864024193,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2015 - 2016,2015,2016,Rice,Kharif,229204.0,727885.0,3.18,3.1757081028254306,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2016 - 2017,2016,2017,Rice,Kharif,230785.0,820044.0,3.55,3.5532811924518493,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2017 - 2018,2017,2018,Rice,Kharif,226760.0,807492.0,3.56,3.560998412418416,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2018 - 2019,2018,2019,Rice,Kharif,226925.0,857555.0,3.78,3.7790239065770628,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2019 - 2020,2019,2020,Rice,Kharif,224398.0,850763.0,3.79,3.791312756798189,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2020 - 2021,2020,2021,Rice,Kharif,223249.0,572064.0,2.56,2.5624482080546835,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2021 - 2022,2021,2022,Rice,Kharif,221874.0,675091.0,3.04,3.042677375447326,True
+1. Andhra Pradesh,West godavari,West godavari,new_26,2022 - 2023,2022,2023,Rice,Kharif,84891.0,283083.0,3.33,3.334664452062056,True
+1. Andhra Pradesh,Alluri sitharama raju,Alluri sitharama raju,new_26,2022 - 2023,2022,2023,Rice,Rabi,2100.0,6297.0,3.0,2.9985714285714287,True
+1. Andhra Pradesh,Anakapalli,Anakapalli,new_26,2022 - 2023,2022,2023,Rice,Rabi,1202.0,3552.0,2.96,2.9550748752079867,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1997 - 1998,1997,1998,Rice,Rabi,18000.0,37300.0,2.07,2.0722222222222224,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1998 - 1999,1998,1999,Rice,Rabi,26600.0,63900.0,2.4,2.4022556390977443,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,1999 - 2000,1999,2000,Rice,Rabi,20258.0,45669.0,2.25,2.254368644486129,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2000 - 2001,2000,2001,Rice,Rabi,22099.0,57236.0,2.59,2.589981447124304,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2001 - 2002,2001,2002,Rice,Rabi,38119.0,108906.0,2.86,2.857000445971825,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2002 - 2003,2002,2003,Rice,Rabi,10960.0,20462.0,1.87,1.866970802919708,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2003 - 2004,2003,2004,Rice,Rabi,10826.0,25463.0,2.35,2.3520229078145207,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2004 - 2005,2004,2005,Rice,Rabi,9240.0,21622.0,2.34,2.34004329004329,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2005 - 2006,2005,2006,Rice,Rabi,23142.0,55587.0,2.4,2.401996370235935,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2006 - 2007,2006,2007,Rice,Rabi,10846.0,31974.0,2.95,2.9479992624008853,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2007 - 2008,2007,2008,Rice,Rabi,14000.0,37000.0,2.64,2.642857142857143,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2008 - 2009,2008,2009,Rice,Rabi,18416.0,49815.0,2.7,2.7049847958297133,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2009 - 2010,2009,2010,Rice,Rabi,19428.0,46899.0,2.41,2.4139901173563927,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2010 - 2011,2010,2011,Rice,Rabi,24828.0,69394.0,2.79,2.794989527952312,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2011 - 2012,2011,2012,Rice,Rabi,10948.0,25542.0,2.33,2.333028863719401,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2012 - 2013,2012,2013,Rice,Rabi,7000.0,18000.0,2.57,2.5714285714285716,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2013 - 2014,2013,2014,Rice,Rabi,12283.0,28558.0,2.33,2.325002035333388,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2014 - 2015,2014,2015,Rice,Rabi,6553.0,14377.0,2.19,2.1939569662749885,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2015 - 2016,2015,2016,Rice,Rabi,13590.0,36639.0,2.7,2.696026490066225,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2016 - 2017,2016,2017,Rice,Rabi,4904.0,13293.0,2.71,2.7106443719412723,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2017 - 2018,2017,2018,Rice,Rabi,18621.0,55528.0,2.98,2.982009559099941,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2018 - 2019,2018,2019,Rice,Rabi,9066.0,22629.0,2.5,2.49602911978822,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2019 - 2020,2019,2020,Rice,Rabi,14331.0,44922.0,3.13,3.1346033075151767,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2020 - 2021,2020,2021,Rice,Rabi,15698.0,49344.0,3.14,3.1433303605554848,True
+1. Andhra Pradesh,Anantapur,Anantapuram,historical_13,2021 - 2022,2021,2022,Rice,Rabi,9099.0,23669.0,2.6,2.6012748653698208,True
+1. Andhra Pradesh,Anantapur,Anantapur,new_26,2022 - 2023,2022,2023,Rice,Rabi,5844.0,25885.0,4.43,4.429329226557153,True
+1. Andhra Pradesh,Annamayya,Annamayya,new_26,2022 - 2023,2022,2023,Rice,Rabi,4735.0,16067.0,3.39,3.3932418162618796,True
+1. Andhra Pradesh,Bapatla,Bapatla,new_26,2022 - 2023,2022,2023,Rice,Rabi,15942.0,68806.0,4.32,4.316020574582863,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1997 - 1998,1997,1998,Rice,Rabi,57400.0,137400.0,2.39,2.3937282229965158,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1998 - 1999,1998,1999,Rice,Rabi,62400.0,159200.0,2.55,2.551282051282051,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,1999 - 2000,1999,2000,Rice,Rabi,37489.0,76800.0,2.05,2.048600922937395,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2000 - 2001,2000,2001,Rice,Rabi,41442.0,97181.0,2.34,2.34498817624632,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2001 - 2002,2001,2002,Rice,Rabi,62049.0,170573.0,2.75,2.7490048187722604,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2002 - 2003,2002,2003,Rice,Rabi,30034.0,76827.0,2.56,2.558000932276753,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2003 - 2004,2003,2004,Rice,Rabi,27286.0,46714.0,1.71,1.712013486769772,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2004 - 2005,2004,2005,Rice,Rabi,25822.0,69177.0,2.68,2.678994655719929,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2005 - 2006,2005,2006,Rice,Rabi,66351.0,193612.0,2.92,2.917996714442887,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2006 - 2007,2006,2007,Rice,Rabi,29164.0,85101.0,2.92,2.9180153614044713,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2007 - 2008,2007,2008,Rice,Rabi,37000.0,116000.0,3.14,3.135135135135135,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2008 - 2009,2008,2009,Rice,Rabi,37927.0,118636.0,3.13,3.1280090700556333,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2009 - 2010,2009,2010,Rice,Rabi,35155.0,113937.0,3.24,3.2409899018631774,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2010 - 2011,2010,2011,Rice,Rabi,43558.0,131502.0,3.02,3.0190091372422976,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2011 - 2012,2011,2012,Rice,Rabi,33764.0,113211.0,3.35,3.3530091221419265,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2012 - 2013,2012,2013,Rice,Rabi,35000.0,126000.0,3.6,3.6,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2013 - 2014,2013,2014,Rice,Rabi,34654.0,120249.0,3.47,3.469989034454897,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2014 - 2015,2014,2015,Rice,Rabi,27661.0,87962.0,3.18,3.1800007230396585,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2015 - 2016,2015,2016,Rice,Rabi,78677.0,301962.0,3.84,3.83799585647648,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2016 - 2017,2016,2017,Rice,Rabi,23795.0,91674.0,3.85,3.852658121454087,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2017 - 2018,2017,2018,Rice,Rabi,49751.0,192387.0,3.87,3.8669976482884767,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2018 - 2019,2018,2019,Rice,Rabi,26519.0,95645.0,3.61,3.6066593762962404,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2019 - 2020,2019,2020,Rice,Rabi,43855.0,157410.0,3.59,3.5893284688176945,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2020 - 2021,2020,2021,Rice,Rabi,60423.0,214905.0,3.56,3.556675438160965,True
+1. Andhra Pradesh,Chittoor,Chittoor,historical_13,2021 - 2022,2021,2022,Rice,Rabi,48121.0,170829.0,3.55,3.549988570478585,True
+1. Andhra Pradesh,Chittoor,Chittoor,new_26,2022 - 2023,2022,2023,Rice,Rabi,7601.0,25869.0,3.4,3.403367977897645,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1997 - 1998,1997,1998,Rice,Rabi,154400.0,491500.0,3.18,3.1832901554404147,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1998 - 1999,1998,1999,Rice,Rabi,157600.0,656600.0,4.17,4.166243654822335,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,1999 - 2000,1999,2000,Rice,Rabi,161551.0,645162.0,3.99,3.9935500244504833,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2000 - 2001,2000,2001,Rice,Rabi,162861.0,683202.0,4.2,4.195000644721572,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2001 - 2002,2001,2002,Rice,Rabi,165779.0,750150.0,4.53,4.525000150803177,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2002 - 2003,2002,2003,Rice,Rabi,106427.0,491906.0,4.62,4.622003814821427,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2003 - 2004,2003,2004,Rice,Rabi,165321.0,869092.0,5.26,5.256996993727355,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2004 - 2005,2004,2005,Rice,Rabi,162903.0,766296.0,4.7,4.704001767923243,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2005 - 2006,2005,2006,Rice,Rabi,170012.0,800927.0,4.71,4.7110027527468645,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2006 - 2007,2006,2007,Rice,Rabi,168963.0,845829.0,5.01,5.0060013138971255,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2007 - 2008,2007,2008,Rice,Rabi,169000.0,803000.0,4.75,4.7514792899408285,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2008 - 2009,2008,2009,Rice,Rabi,169861.0,796648.0,4.69,4.689999470155009,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2009 - 2010,2009,2010,Rice,Rabi,104423.0,456537.0,4.37,4.371996590789386,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2010 - 2011,2010,2011,Rice,Rabi,172888.0,849917.0,4.92,4.915997640090694,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2011 - 2012,2011,2012,Rice,Rabi,139649.0,587084.0,4.2,4.203997164319114,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2012 - 2013,2012,2013,Rice,Rabi,169000.0,746000.0,4.41,4.414201183431953,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2013 - 2014,2013,2014,Rice,Rabi,169523.0,777602.0,4.59,4.586999994101095,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2014 - 2015,2014,2015,Rice,Rabi,168045.0,881396.0,5.24,5.244999851230325,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2015 - 2016,2015,2016,Rice,Rabi,153904.0,749102.0,4.87,4.867332882836053,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2016 - 2017,2016,2017,Rice,Rabi,163470.0,889386.0,5.44,5.440668012479354,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2017 - 2018,2017,2018,Rice,Rabi,160856.0,900954.0,5.6,5.60099716516636,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2018 - 2019,2018,2019,Rice,Rabi,163384.0,893711.0,5.47,5.470003182686187,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2019 - 2020,2019,2020,Rice,Rabi,166544.0,888271.0,5.33,5.33355149389951,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2020 - 2021,2020,2021,Rice,Rabi,178180.0,926819.0,5.2,5.201588281513077,True
+1. Andhra Pradesh,East godavari,East Godavari,historical_13,2021 - 2022,2021,2022,Rice,Rabi,200800.0,913712.0,4.55,4.550358565737052,True
+1. Andhra Pradesh,East godavari,East godavari,new_26,2022 - 2023,2022,2023,Rice,Rabi,55830.0,301259.0,5.4,5.396005731685474,True
+1. Andhra Pradesh,Eluru,Eluru,new_26,2022 - 2023,2022,2023,Rice,Rabi,32041.0,183937.0,5.74,5.740676008863644,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1997 - 1998,1997,1998,Rice,Rabi,14500.0,51800.0,3.57,3.5724137931034483,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1998 - 1999,1998,1999,Rice,Rabi,29100.0,99900.0,3.43,3.4329896907216493,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,1999 - 2000,1999,2000,Rice,Rabi,14822.0,53167.0,3.59,3.5870327890972877,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2000 - 2001,2000,2001,Rice,Rabi,12692.0,49600.0,3.91,3.9079735266309488,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2001 - 2002,2001,2002,Rice,Rabi,44917.0,181060.0,4.03,4.030990493577042,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2002 - 2003,2002,2003,Rice,Rabi,2716.0,7385.0,2.72,2.7190721649484537,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2003 - 2004,2003,2004,Rice,Rabi,5772.0,16837.0,2.92,2.917013167013167,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2004 - 2005,2004,2005,Rice,Rabi,21247.0,70922.0,3.34,3.33797712618252,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2005 - 2006,2005,2006,Rice,Rabi,31434.0,111559.0,3.55,3.5489915378252848,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2006 - 2007,2006,2007,Rice,Rabi,28933.0,100947.0,3.49,3.4889918086613902,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2007 - 2008,2007,2008,Rice,Rabi,24000.0,85000.0,3.54,3.5416666666666665,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2008 - 2009,2008,2009,Rice,Rabi,51358.0,187662.0,3.65,3.6539974298064566,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2009 - 2010,2009,2010,Rice,Rabi,112342.0,383423.0,3.41,3.4129978102579623,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2010 - 2011,2010,2011,Rice,Rabi,58393.0,201806.0,3.46,3.455996437929204,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2011 - 2012,2011,2012,Rice,Rabi,11012.0,39060.0,3.55,3.5470395931710863,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2012 - 2013,2012,2013,Rice,Rabi,8000.0,30000.0,3.75,3.75,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2013 - 2014,2013,2014,Rice,Rabi,48107.0,183288.0,3.81,3.810006859708566,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2014 - 2015,2014,2015,Rice,Rabi,29695.0,111742.0,3.76,3.7629904024246508,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2015 - 2016,2015,2016,Rice,Rabi,2610.0,9051.0,3.47,3.467816091954023,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2016 - 2017,2016,2017,Rice,Rabi,12193.0,50195.0,4.12,4.116706306897401,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2017 - 2018,2017,2018,Rice,Rabi,18663.0,86279.0,4.62,4.622997374484274,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2018 - 2019,2018,2019,Rice,Rabi,30405.0,121397.0,3.99,3.9926656799868443,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2019 - 2020,2019,2020,Rice,Rabi,26430.0,105191.0,3.98,3.979984865682936,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2020 - 2021,2020,2021,Rice,Rabi,41657.0,163101.0,3.92,3.915332357106849,True
+1. Andhra Pradesh,Guntur,Guntur,historical_13,2021 - 2022,2021,2022,Rice,Rabi,31529.0,112621.0,3.57,3.571981350502712,True
+1. Andhra Pradesh,Guntur,Guntur,new_26,2022 - 2023,2022,2023,Rice,Rabi,650.0,2586.0,3.98,3.9784615384615383,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1997 - 1998,1997,1998,Rice,Rabi,13000.0,27700.0,2.13,2.1307692307692307,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1998 - 1999,1998,1999,Rice,Rabi,17000.0,41600.0,2.45,2.447058823529412,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,1999 - 2000,1999,2000,Rice,Rabi,6828.0,12921.0,1.89,1.8923550087873462,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2000 - 2001,2000,2001,Rice,Rabi,7426.0,6134.0,0.83,0.8260166980877997,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2001 - 2002,2001,2002,Rice,Rabi,37550.0,98231.0,2.62,2.616005326231691,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2002 - 2003,2002,2003,Rice,Rabi,9203.0,16446.0,1.79,1.787025969792459,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2003 - 2004,2003,2004,Rice,Rabi,10767.0,24032.0,2.23,2.232005201077366,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2004 - 2005,2004,2005,Rice,Rabi,5689.0,11424.0,2.01,2.0080857795746176,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2005 - 2006,2005,2006,Rice,Rabi,21197.0,55791.0,2.63,2.6320233995376703,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2006 - 2007,2006,2007,Rice,Rabi,4997.0,10963.0,2.19,2.193916349809886,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2007 - 2008,2007,2008,Rice,Rabi,17000.0,45000.0,2.65,2.6470588235294117,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2008 - 2009,2008,2009,Rice,Rabi,14883.0,41271.0,2.77,2.7730296311227574,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2009 - 2010,2009,2010,Rice,Rabi,12894.0,34169.0,2.65,2.649992244454785,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2010 - 2011,2010,2011,Rice,Rabi,17037.0,48896.0,2.87,2.869988847801843,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2011 - 2012,2011,2012,Rice,Rabi,6606.0,17499.0,2.65,2.6489554950045413,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2012 - 2013,2012,2013,Rice,Rabi,7000.0,19000.0,2.71,2.7142857142857144,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2013 - 2014,2013,2014,Rice,Rabi,10959.0,29447.0,2.69,2.687015238616662,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2014 - 2015,2014,2015,Rice,Rabi,3761.0,10189.0,2.71,2.7091199149162457,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2015 - 2016,2015,2016,Rice,Rabi,21638.0,72790.0,3.36,3.3639892781218226,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2016 - 2017,2016,2017,Rice,Rabi,5941.0,18893.0,3.18,3.1801043595354317,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2017 - 2018,2017,2018,Rice,Rabi,24262.0,69268.0,2.85,2.854999587832825,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2018 - 2019,2018,2019,Rice,Rabi,6799.0,20932.0,3.08,3.0786880423591705,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2019 - 2020,2019,2020,Rice,Rabi,9162.0,29795.0,3.25,3.252019209779524,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2020 - 2021,2020,2021,Rice,Rabi,23407.0,77665.0,3.32,3.3180245225787157,True
+1. Andhra Pradesh,Kadapa,YSR Kadapa,historical_13,2021 - 2022,2021,2022,Rice,Rabi,18356.0,54028.0,2.94,2.943342776203966,True
+1. Andhra Pradesh,Kadapa,Kadapa,new_26,2022 - 2023,2022,2023,Rice,Rabi,10431.0,37475.0,3.59,3.592656504649602,True
+1. Andhra Pradesh,Kakinada,Kakinada,new_26,2022 - 2023,2022,2023,Rice,Rabi,65539.0,326035.0,4.97,4.9746715695997805,True
+1. Andhra Pradesh,Konaseema,Konaseema,new_26,2022 - 2023,2022,2023,Rice,Rabi,70549.0,411301.0,5.83,5.830004677599966,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1997 - 1998,1997,1998,Rice,Rabi,116300.0,393500.0,3.38,3.3834909716251076,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1998 - 1999,1998,1999,Rice,Rabi,134500.0,491200.0,3.65,3.6520446096654275,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,1999 - 2000,1999,2000,Rice,Rabi,127888.0,457596.0,3.58,3.5780995871387464,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2000 - 2001,2000,2001,Rice,Rabi,112917.0,408308.0,3.62,3.6160011335759896,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2001 - 2002,2001,2002,Rice,Rabi,98472.0,358635.0,3.64,3.641999756275896,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2002 - 2003,2002,2003,Rice,Rabi,2185.0,5688.0,2.6,2.603203661327231,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2003 - 2004,2003,2004,Rice,Rabi,7486.0,19359.0,2.59,2.5860272508682876,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2004 - 2005,2004,2005,Rice,Rabi,10017.0,31584.0,3.15,3.153039832285115,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2005 - 2006,2005,2006,Rice,Rabi,104332.0,409399.0,3.92,3.9240022236705903,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2006 - 2007,2006,2007,Rice,Rabi,94862.0,355638.0,3.75,3.749003816069659,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2007 - 2008,2007,2008,Rice,Rabi,94000.0,355000.0,3.78,3.776595744680851,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2008 - 2009,2008,2009,Rice,Rabi,120655.0,467900.0,3.88,3.8779992540715265,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2009 - 2010,2009,2010,Rice,Rabi,108442.0,424984.0,3.92,3.9189981741391713,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2010 - 2011,2010,2011,Rice,Rabi,94991.0,367710.0,3.87,3.8709983051025887,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2011 - 2012,2011,2012,Rice,Rabi,9203.0,31437.0,3.42,3.4159513202216667,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2012 - 2013,2012,2013,Rice,Rabi,11000.0,43000.0,3.91,3.909090909090909,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2013 - 2014,2013,2014,Rice,Rabi,98951.0,402236.0,4.07,4.0650018696122325,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2014 - 2015,2014,2015,Rice,Rabi,52830.0,209894.0,3.97,3.9730077607420027,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2015 - 2016,2015,2016,Rice,Rabi,9861.0,55555.0,5.63,5.633809958422066,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2016 - 2017,2016,2017,Rice,Rabi,15514.0,64217.0,4.14,4.13929354131752,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2017 - 2018,2017,2018,Rice,Rabi,22744.0,101234.0,4.45,4.451020049243756,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2018 - 2019,2018,2019,Rice,Rabi,28199.0,124621.0,4.42,4.419341111386928,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2019 - 2020,2019,2020,Rice,Rabi,71173.0,315771.0,4.44,4.436668399533531,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2020 - 2021,2020,2021,Rice,Rabi,87691.0,385723.0,4.4,4.398661208105735,True
+1. Andhra Pradesh,Krishna,Krishna,historical_13,2021 - 2022,2021,2022,Rice,Rabi,20744.0,81496.0,3.93,3.9286540686463556,True
+1. Andhra Pradesh,Krishna,Krishna,new_26,2022 - 2023,2022,2023,Rice,Rabi,4653.0,18907.0,4.06,4.063399957016978,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1997 - 1998,1997,1998,Rice,Rabi,9000.0,23900.0,2.66,2.6555555555555554,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1998 - 1999,1998,1999,Rice,Rabi,20900.0,44500.0,2.13,2.1291866028708135,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,1999 - 2000,1999,2000,Rice,Rabi,12430.0,35695.0,2.87,2.8716814159292037,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2000 - 2001,2000,2001,Rice,Rabi,13909.0,38083.0,2.74,2.7380113595513698,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2001 - 2002,2001,2002,Rice,Rabi,38162.0,98534.0,2.58,2.5819925580420313,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2002 - 2003,2002,2003,Rice,Rabi,10974.0,24856.0,2.26,2.2649899763076364,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2003 - 2004,2003,2004,Rice,Rabi,4966.0,11377.0,2.29,2.2909786548530002,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2004 - 2005,2004,2005,Rice,Rabi,12058.0,37549.0,3.11,3.114032177807265,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2005 - 2006,2005,2006,Rice,Rabi,20079.0,65980.0,3.29,3.2860202201304847,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2006 - 2007,2006,2007,Rice,Rabi,12475.0,36764.0,2.95,2.9470140280561123,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2007 - 2008,2007,2008,Rice,Rabi,19000.0,51000.0,2.68,2.6842105263157894,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2008 - 2009,2008,2009,Rice,Rabi,27383.0,97073.0,3.55,3.5450096775371582,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2009 - 2010,2009,2010,Rice,Rabi,44772.0,157911.0,3.53,3.5270034843205575,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2010 - 2011,2010,2011,Rice,Rabi,32967.0,105626.0,3.2,3.2039918706585375,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2011 - 2012,2011,2012,Rice,Rabi,14738.0,46042.0,3.12,3.124033111684082,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2012 - 2013,2012,2013,Rice,Rabi,17000.0,60000.0,3.53,3.5294117647058822,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2013 - 2014,2013,2014,Rice,Rabi,32298.0,118017.0,3.65,3.654003343860301,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2014 - 2015,2014,2015,Rice,Rabi,23329.0,82748.0,3.55,3.54700158600883,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2015 - 2016,2015,2016,Rice,Rabi,9276.0,25589.0,2.76,2.7586244070720136,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2016 - 2017,2016,2017,Rice,Rabi,29451.0,112817.0,3.83,3.8306678890360257,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2017 - 2018,2017,2018,Rice,Rabi,42498.0,155500.0,3.66,3.658995717445527,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2018 - 2019,2018,2019,Rice,Rabi,21039.0,74787.0,3.55,3.5546841579923,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2019 - 2020,2019,2020,Rice,Rabi,38714.0,151604.0,3.92,3.9159993800692257,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2020 - 2021,2020,2021,Rice,Rabi,38959.0,153005.0,3.93,3.927333863805539,True
+1. Andhra Pradesh,Kurnool,Kurnool,historical_13,2021 - 2022,2021,2022,Rice,Rabi,31675.0,117219.0,3.7,3.700678768745067,True
+1. Andhra Pradesh,Kurnool,Kurnool,new_26,2022 - 2023,2022,2023,Rice,Rabi,4657.0,15492.0,3.33,3.326605110586214,True
+1. Andhra Pradesh,Nandyal,Nandyal,new_26,2022 - 2023,2022,2023,Rice,Rabi,33764.0,143722.0,4.26,4.256663902381234,True
+1. Andhra Pradesh,Ntr,Ntr,new_26,2022 - 2023,2022,2023,Rice,Rabi,17847.0,68413.0,3.83,3.8333053174202947,True
+1. Andhra Pradesh,Palnadu,Palnadu,new_26,2022 - 2023,2022,2023,Rice,Rabi,19852.0,72261.0,3.64,3.6399858956276447,True
+1. Andhra Pradesh,Parvathipuram manyam,Parvathipuram manyam,new_26,2022 - 2023,2022,2023,Rice,Rabi,1394.0,4471.0,3.21,3.207317073170732,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1997 - 1998,1997,1998,Rice,Rabi,74200.0,222100.0,2.99,2.9932614555256065,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1998 - 1999,1998,1999,Rice,Rabi,73800.0,248900.0,3.37,3.372628726287263,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,1999 - 2000,1999,2000,Rice,Rabi,54885.0,129541.0,2.36,2.3602259269381434,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2000 - 2001,2000,2001,Rice,Rabi,96893.0,316840.0,3.27,3.26999886472707,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2001 - 2002,2001,2002,Rice,Rabi,106540.0,385888.0,3.62,3.622001126337526,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2002 - 2003,2002,2003,Rice,Rabi,46223.0,104325.0,2.26,2.2569932717478314,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2003 - 2004,2003,2004,Rice,Rabi,31497.0,79278.0,2.52,2.517001619201829,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2004 - 2005,2004,2005,Rice,Rabi,66134.0,220491.0,3.33,3.3340036894789367,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2005 - 2006,2005,2006,Rice,Rabi,95020.0,340932.0,3.59,3.5880025257840455,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2006 - 2007,2006,2007,Rice,Rabi,79875.0,297215.0,3.72,3.721001564945227,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2007 - 2008,2007,2008,Rice,Rabi,80000.0,287000.0,3.59,3.5875,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2008 - 2009,2008,2009,Rice,Rabi,83957.0,314503.0,3.75,3.746000929047012,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2009 - 2010,2009,2010,Rice,Rabi,96240.0,371390.0,3.86,3.8589983374896093,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2010 - 2011,2010,2011,Rice,Rabi,107903.0,376150.0,3.49,3.486001315996775,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2011 - 2012,2011,2012,Rice,Rabi,79396.0,292098.0,3.68,3.6790014610307824,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2012 - 2013,2012,2013,Rice,Rabi,34000.0,126000.0,3.71,3.7058823529411766,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2013 - 2014,2013,2014,Rice,Rabi,80544.0,318874.0,3.96,3.9590037743345254,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2014 - 2015,2014,2015,Rice,Rabi,73533.0,284132.0,3.86,3.86400663647614,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2015 - 2016,2015,2016,Rice,Rabi,30198.0,117249.0,3.88,3.882674349294655,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2016 - 2017,2016,2017,Rice,Rabi,20775.0,79721.0,3.84,3.837352587244284,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2017 - 2018,2017,2018,Rice,Rabi,19806.0,74035.0,3.74,3.7380086842371,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2018 - 2019,2018,2019,Rice,Rabi,37490.0,126566.0,3.38,3.375993598292878,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2019 - 2020,2019,2020,Rice,Rabi,50503.0,191440.0,3.79,3.790665901035582,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2020 - 2021,2020,2021,Rice,Rabi,61737.0,211429.0,3.42,3.424672400667347,True
+1. Andhra Pradesh,Prakasam,Prakasam,historical_13,2021 - 2022,2021,2022,Rice,Rabi,56252.0,184207.0,3.27,3.2746746782336627,True
+1. Andhra Pradesh,Prakasam,Prakasam,new_26,2022 - 2023,2022,2023,Rice,Rabi,14091.0,50943.0,3.62,3.615286352991271,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1997 - 1998,1997,1998,Rice,Rabi,182100.0,544600.0,2.99,2.990664470071389,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1998 - 1999,1998,1999,Rice,Rabi,183300.0,542300.0,2.96,2.9585379159847247,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,1999 - 2000,1999,2000,Rice,Rabi,152441.0,407231.0,2.67,2.6714007386464274,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2000 - 2001,2000,2001,Rice,Rabi,132867.0,367510.0,2.77,2.7659990817885554,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2001 - 2002,2001,2002,Rice,Rabi,176106.0,597352.0,3.39,3.3920025439224104,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2002 - 2003,2002,2003,Rice,Rabi,173384.0,522579.0,3.01,3.0139978314031284,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2003 - 2004,2003,2004,Rice,Rabi,137031.0,364368.0,2.66,2.6590187621779013,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2004 - 2005,2004,2005,Rice,Rabi,167421.0,576933.0,3.45,3.446001397674127,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2005 - 2006,2005,2006,Rice,Rabi,189671.0,713732.0,3.76,3.7630001423517565,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2006 - 2007,2006,2007,Rice,Rabi,181863.0,659617.0,3.63,3.626999444636897,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2007 - 2008,2007,2008,Rice,Rabi,188000.0,695000.0,3.7,3.6968085106382977,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2008 - 2009,2008,2009,Rice,Rabi,191854.0,763003.0,3.98,3.9769981339977276,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2009 - 2010,2009,2010,Rice,Rabi,198993.0,783833.0,3.94,3.9389978541958763,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2010 - 2011,2010,2011,Rice,Rabi,200990.0,777027.0,3.87,3.865998308373551,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2011 - 2012,2011,2012,Rice,Rabi,201435.0,836157.0,4.15,4.15100156377988,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2012 - 2013,2012,2013,Rice,Rabi,197000.0,812000.0,4.12,4.121827411167513,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2013 - 2014,2013,2014,Rice,Rabi,192652.0,795653.0,4.13,4.1300012457695745,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2014 - 2015,2014,2015,Rice,Rabi,178491.0,736454.0,4.13,4.126000750738132,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2015 - 2016,2015,2016,Rice,Rabi,257837.0,1179003.0,4.57,4.5726680034285225,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2016 - 2017,2016,2017,Rice,Rabi,130801.0,577103.0,4.41,4.412068715070986,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2017 - 2018,2017,2018,Rice,Rabi,203344.0,955513.0,4.7,4.698997757494689,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2018 - 2019,2018,2019,Rice,Rabi,140225.0,591174.0,4.22,4.215895881618827,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2019 - 2020,2019,2020,Rice,Rabi,215725.0,925460.0,4.29,4.289998841117163,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2020 - 2021,2020,2021,Rice,Rabi,224307.0,906866.0,4.04,4.042967896677322,True
+1. Andhra Pradesh,Spsr nellore,SPS Nellore,historical_13,2021 - 2022,2021,2022,Rice,Rabi,221311.0,972588.0,4.39,4.3946663292832255,True
+1. Andhra Pradesh,Spsr nellore,Spsr nellore,new_26,2022 - 2023,2022,2023,Rice,Rabi,125957.0,576295.0,4.58,4.57533126384401,True
+1. Andhra Pradesh,Sri sathya sai,Sri sathya sai,new_26,2022 - 2023,2022,2023,Rice,Rabi,2210.0,6993.0,3.16,3.1642533936651582,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1997 - 1998,1997,1998,Rice,Rabi,600.0,2100.0,3.5,3.5,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1998 - 1999,1998,1999,Rice,Rabi,2000.0,7500.0,3.75,3.75,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,1999 - 2000,1999,2000,Rice,Rabi,1703.0,5867.0,3.45,3.4450968878449792,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2000 - 2001,2000,2001,Rice,Rabi,1100.0,2012.0,1.83,1.829090909090909,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2001 - 2002,2001,2002,Rice,Rabi,1584.0,3594.0,2.27,2.268939393939394,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2002 - 2003,2002,2003,Rice,Rabi,632.0,1602.0,2.53,2.5348101265822787,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2003 - 2004,2003,2004,Rice,Rabi,2204.0,4496.0,2.04,2.0399274047186933,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2004 - 2005,2004,2005,Rice,Rabi,2198.0,5743.0,2.61,2.6128298453139216,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2005 - 2006,2005,2006,Rice,Rabi,4237.0,10105.0,2.38,2.3849421760679728,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2006 - 2007,2006,2007,Rice,Rabi,3425.0,7223.0,2.11,2.108905109489051,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2007 - 2008,2007,2008,Rice,Rabi,2000.0,6000.0,3.0,3.0,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2008 - 2009,2008,2009,Rice,Rabi,2667.0,6190.0,2.32,2.320959880014998,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2009 - 2010,2009,2010,Rice,Rabi,2708.0,6407.0,2.37,2.3659527326440175,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2010 - 2011,2010,2011,Rice,Rabi,7098.0,16822.0,2.37,2.36996336996337,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2011 - 2012,2011,2012,Rice,Rabi,2178.0,4593.0,2.11,2.108815426997245,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2012 - 2013,2012,2013,Rice,Rabi,3000.0,8000.0,2.67,2.6666666666666665,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2013 - 2014,2013,2014,Rice,Rabi,3425.0,8158.0,2.38,2.381897810218978,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2014 - 2015,2014,2015,Rice,Rabi,4730.0,12866.0,2.72,2.7200845665961944,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2015 - 2016,2015,2016,Rice,Rabi,2791.0,7565.0,2.71,2.7104980293801506,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2016 - 2017,2016,2017,Rice,Rabi,2344.0,6524.0,2.78,2.7832764505119454,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2017 - 2018,2017,2018,Rice,Rabi,4045.0,12293.0,3.04,3.039060568603214,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2018 - 2019,2018,2019,Rice,Rabi,5236.0,14926.0,2.85,2.8506493506493507,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2019 - 2020,2019,2020,Rice,Rabi,9520.0,30457.0,3.2,3.199264705882353,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2020 - 2021,2020,2021,Rice,Rabi,14471.0,44271.0,3.06,3.059290995784673,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,historical_13,2021 - 2022,2021,2022,Rice,Rabi,8157.0,23938.0,2.93,2.9346573495157533,True
+1. Andhra Pradesh,Srikakulam,Srikakulam,new_26,2022 - 2023,2022,2023,Rice,Rabi,8721.0,27529.0,3.16,3.1566334135993577,True
+1. Andhra Pradesh,Tirupati,Tirupati,new_26,2022 - 2023,2022,2023,Rice,Rabi,78713.0,300946.0,3.82,3.8233328675060028,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1997 - 1998,1997,1998,Rice,Rabi,2700.0,8700.0,3.22,3.2222222222222223,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1998 - 1999,1998,1999,Rice,Rabi,3800.0,14100.0,3.71,3.710526315789474,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,1999 - 2000,1999,2000,Rice,Rabi,3053.0,10836.0,3.55,3.5492957746478875,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2000 - 2001,2000,2001,Rice,Rabi,2969.0,6683.0,2.25,2.2509262377905017,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2001 - 2002,2001,2002,Rice,Rabi,3744.0,7589.0,2.03,2.0269764957264957,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2002 - 2003,2002,2003,Rice,Rabi,2028.0,3121.0,1.54,1.5389546351084813,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2003 - 2004,2003,2004,Rice,Rabi,3961.0,7811.0,1.97,1.9719767735420348,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2004 - 2005,2004,2005,Rice,Rabi,2621.0,3701.0,1.41,1.4120564669973292,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2005 - 2006,2005,2006,Rice,Rabi,3821.0,7073.0,1.85,1.851086103114368,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2006 - 2007,2006,2007,Rice,Rabi,2614.0,5301.0,2.03,2.027926549349656,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2007 - 2008,2007,2008,Rice,Rabi,3000.0,6000.0,2.0,2.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2008 - 2009,2008,2009,Rice,Rabi,2679.0,5090.0,1.9,1.8999626726390444,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2009 - 2010,2009,2010,Rice,Rabi,2974.0,4509.0,1.52,1.516139878950908,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2010 - 2011,2010,2011,Rice,Rabi,7262.0,9383.0,1.29,1.292068300743597,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2011 - 2012,2011,2012,Rice,Rabi,2617.0,2973.0,1.14,1.1360336262896447,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2012 - 2013,2012,2013,Rice,Rabi,5000.0,10000.0,2.0,2.0,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2013 - 2014,2013,2014,Rice,Rabi,6759.0,13126.0,1.94,1.9420032549193669,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2014 - 2015,2014,2015,Rice,Rabi,7238.0,18052.0,2.49,2.4940591323570045,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2015 - 2016,2015,2016,Rice,Rabi,4515.0,10920.0,2.42,2.4186046511627906,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2016 - 2017,2016,2017,Rice,Rabi,4455.0,9361.0,2.1,2.1012345679012348,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2017 - 2018,2017,2018,Rice,Rabi,4038.0,9905.0,2.45,2.452947003467063,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2018 - 2019,2018,2019,Rice,Rabi,2984.0,7742.0,2.59,2.594504021447721,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2019 - 2020,2019,2020,Rice,Rabi,6559.0,18873.0,2.88,2.8774203384662296,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2020 - 2021,2020,2021,Rice,Rabi,5548.0,19377.0,3.49,3.4926099495313627,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatnam,historical_13,2021 - 2022,2021,2022,Rice,Rabi,3435.0,10309.0,3.0,3.001164483260553,True
+1. Andhra Pradesh,Visakhapatanam,Visakhapatanam,new_26,2022 - 2023,2022,2023,Rice,Rabi,472.0,1417.0,3.0,3.0021186440677967,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1997 - 1998,1997,1998,Rice,Rabi,1000.0,3200.0,3.2,3.2,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1998 - 1999,1998,1999,Rice,Rabi,3600.0,13300.0,3.69,3.6944444444444446,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,1999 - 2000,1999,2000,Rice,Rabi,1985.0,6943.0,3.5,3.4977329974811084,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2000 - 2001,2000,2001,Rice,Rabi,2163.0,5996.0,2.77,2.7720758206195097,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2001 - 2002,2001,2002,Rice,Rabi,3864.0,10085.0,2.61,2.6099896480331264,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2002 - 2003,2002,2003,Rice,Rabi,594.0,1558.0,2.62,2.622895622895623,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2003 - 2004,2003,2004,Rice,Rabi,4382.0,10679.0,2.44,2.4370150616157007,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2004 - 2005,2004,2005,Rice,Rabi,2370.0,3979.0,1.68,1.6789029535864979,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2005 - 2006,2005,2006,Rice,Rabi,3750.0,9529.0,2.54,2.5410666666666666,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2006 - 2007,2006,2007,Rice,Rabi,1000.0,1803.0,1.8,1.803,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2007 - 2008,2007,2008,Rice,Rabi,3000.0,7000.0,2.33,2.3333333333333335,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2008 - 2009,2008,2009,Rice,Rabi,1695.0,4043.0,2.39,2.3852507374631267,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2009 - 2010,2009,2010,Rice,Rabi,3683.0,9285.0,2.52,2.521042628292153,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2010 - 2011,2010,2011,Rice,Rabi,7254.0,23452.0,3.23,3.2329749103942653,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2011 - 2012,2011,2012,Rice,Rabi,1078.0,2639.0,2.45,2.448051948051948,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2012 - 2013,2012,2013,Rice,Rabi,7000.0,14000.0,2.0,2.0,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2013 - 2014,2013,2014,Rice,Rabi,7507.0,20479.0,2.73,2.7279872119355266,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2014 - 2015,2014,2015,Rice,Rabi,5357.0,17314.0,3.23,3.2320328542094456,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2015 - 2016,2015,2016,Rice,Rabi,2416.0,6667.0,2.76,2.759519867549669,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2016 - 2017,2016,2017,Rice,Rabi,3094.0,9410.0,3.04,3.0413703943115706,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2017 - 2018,2017,2018,Rice,Rabi,6167.0,20098.0,3.26,3.2589589751905303,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2018 - 2019,2018,2019,Rice,Rabi,3119.0,10010.0,3.21,3.2093619749919844,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2019 - 2020,2019,2020,Rice,Rabi,7266.0,22985.0,3.16,3.16336361134049,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2020 - 2021,2020,2021,Rice,Rabi,8102.0,25365.0,3.13,3.130708467045174,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,historical_13,2021 - 2022,2021,2022,Rice,Rabi,4005.0,12450.0,3.11,3.108614232209738,True
+1. Andhra Pradesh,Vizianagaram,Vizianagaram,new_26,2022 - 2023,2022,2023,Rice,Rabi,862.0,2772.0,3.22,3.2157772621809744,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1997 - 1998,1997,1998,Rice,Rabi,193600.0,678100.0,3.5,3.502582644628099,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1998 - 1999,1998,1999,Rice,Rabi,194300.0,849100.0,4.37,4.37004632012352,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,1999 - 2000,1999,2000,Rice,Rabi,193377.0,780930.0,4.04,4.038380986363425,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2000 - 2001,2000,2001,Rice,Rabi,198764.0,858462.0,4.32,4.319001428830171,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2001 - 2002,2001,2002,Rice,Rabi,191480.0,896509.0,4.68,4.6819981199080845,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2002 - 2003,2002,2003,Rice,Rabi,117074.0,506579.0,4.33,4.326998308761979,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2003 - 2004,2003,2004,Rice,Rabi,177983.0,867133.0,4.87,4.871999011141513,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2004 - 2005,2004,2005,Rice,Rabi,175761.0,807446.0,4.59,4.593999806555493,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2005 - 2006,2005,2006,Rice,Rabi,192497.0,887411.0,4.61,4.6099991168693535,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2006 - 2007,2006,2007,Rice,Rabi,188804.0,875107.0,4.64,4.635002436389059,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2007 - 2008,2007,2008,Rice,Rabi,192000.0,814000.0,4.24,4.239583333333333,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2008 - 2009,2008,2009,Rice,Rabi,195014.0,821789.0,4.21,4.214000020511348,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2009 - 2010,2009,2010,Rice,Rabi,115690.0,454893.0,3.93,3.931999308496845,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2010 - 2011,2010,2011,Rice,Rabi,200369.0,931515.0,4.65,4.6489975994290536,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2011 - 2012,2011,2012,Rice,Rabi,123519.0,544225.0,4.41,4.406002315433253,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2012 - 2013,2012,2013,Rice,Rabi,180000.0,806000.0,4.48,4.477777777777778,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2013 - 2014,2013,2014,Rice,Rabi,180223.0,820916.0,4.56,4.555001303940118,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2014 - 2015,2014,2015,Rice,Rabi,177811.0,891011.0,5.01,5.011000444291973,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2015 - 2016,2015,2016,Rice,Rabi,174598.0,830621.0,4.76,4.7573339900800695,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2016 - 2017,2016,2017,Rice,Rabi,168626.0,846053.0,5.02,5.017334218922349,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2017 - 2018,2017,2018,Rice,Rabi,166463.0,886415.0,5.32,5.324997146513039,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2018 - 2019,2018,2019,Rice,Rabi,169952.0,887149.0,5.22,5.219997411033703,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2019 - 2020,2019,2020,Rice,Rabi,169775.0,915879.0,5.39,5.394663525254012,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2020 - 2021,2020,2021,Rice,Rabi,190778.0,1041393.0,5.46,5.458663996896917,True
+1. Andhra Pradesh,West godavari,West Godavari,historical_13,2021 - 2022,2021,2022,Rice,Rabi,200077.0,1060408.0,5.3,5.299999500192426,True
+1. Andhra Pradesh,West godavari,West godavari,new_26,2022 - 2023,2022,2023,Rice,Rabi,91074.0,517604.0,5.68,5.683334431341547,True

@@ -1,0 +1,22 @@
+Yield lag feature audit
+Lag: same district, crop, and season in the previous year.
+Imputation: crop-season median calculated from 2001-2016 rows only.
+Target yields were not imputed.
+
+Training-only lag medians:
+crop          season
+Dry chillies  Kharif    3.350
+              Rabi      2.410
+Rice          Kharif    2.910
+              Rabi      3.135
+
+Coverage by crop and season:
+                     records  lag_available_before_imputation  lag_values_imputed
+crop         season                                                              
+Dry chillies Kharif      246                              234                  12
+             Rabi        265                              260                   5
+Rice         Kharif      273                              273                   0
+             Rabi        273                              273                   0
+
+Rows: 1057
+Remaining missing lag values: 0

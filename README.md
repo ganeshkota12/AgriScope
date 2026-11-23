@@ -1,0 +1,31 @@
+# AgriScope
+
+AgriScope is a local crop-intelligence application for Andhra Pradesh. It combines historical Kaggle-only crop records, exact prior-yield lag forecasts, contextual field and satellite views, and model backtest reporting.
+
+## Run the backend
+
+```powershell
+Set-Location C:\AgriScope\backend
+python -m pip install -r requirements.txt
+python -m uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+## Run the frontend
+
+```powershell
+Set-Location C:\AgriScope\frontend
+npm install
+npm run dev -- --host 127.0.0.1 --port 5173
+```
+
+Open `http://127.0.0.1:5173`.
+
+## Model honesty
+
+The deployed forecasts use exact prior-yield lags only:
+
+- `yield_lag1`
+- `yield_lag2`
+- `yield_roll3`
+
+The source is Kaggle crop production coverage for 1997-2014. Satellite and soil values are contextual only and are not model inputs. All metrics are historical pre-season forecast backtests and do not guarantee future accuracy.

@@ -1,0 +1,169 @@
+dataset,year_start,target_source,crop,season,rows
+kaggle_only,1997,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_only,1997,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,1997,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,1997,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,1998,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_only,1998,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,1998,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,1998,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,1999,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,1999,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2000,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2000,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2000,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2000,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2001,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2001,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2001,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2001,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2002,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2002,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2002,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2002,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2003,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2003,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2003,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2003,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2004,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2004,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2004,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2004,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2005,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2005,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2005,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2005,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2006,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2006,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2006,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2006,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2007,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_only,2007,Kaggle_crop_production,Dry chillies,Rabi,11
+kaggle_only,2007,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2007,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2008,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_only,2008,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_only,2008,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2008,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2009,Kaggle_crop_production,Dry chillies,Kharif,12
+kaggle_only,2009,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_only,2009,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2009,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2010,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_only,2010,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_only,2010,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2010,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2011,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_only,2011,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2011,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2011,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2012,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_only,2012,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2012,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2012,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2013,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_only,2013,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2013,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2013,Kaggle_crop_production,Rice,Rabi,13
+kaggle_only,2014,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_only,2014,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_only,2014,Kaggle_crop_production,Rice,Kharif,13
+kaggle_only,2014,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,1997,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_plus_des,1997,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,1997,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,1997,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,1998,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_plus_des,1998,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,1998,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,1998,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,1999,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,1999,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2000,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2000,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2000,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2000,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2001,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2001,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2001,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2001,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2002,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2002,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2002,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2002,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2003,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2003,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2003,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2003,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2004,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2004,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2004,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2004,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2005,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2005,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2005,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2005,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2006,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2006,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2006,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2006,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2007,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_plus_des,2007,Kaggle_crop_production,Dry chillies,Rabi,11
+kaggle_plus_des,2007,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2007,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2008,Kaggle_crop_production,Dry chillies,Kharif,13
+kaggle_plus_des,2008,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_plus_des,2008,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2008,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2009,Kaggle_crop_production,Dry chillies,Kharif,12
+kaggle_plus_des,2009,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_plus_des,2009,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2009,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2010,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_plus_des,2010,Kaggle_crop_production,Dry chillies,Rabi,12
+kaggle_plus_des,2010,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2010,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2011,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_plus_des,2011,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2011,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2011,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2012,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_plus_des,2012,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2012,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2012,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2013,Kaggle_crop_production,Dry chillies,Kharif,11
+kaggle_plus_des,2013,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2013,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2013,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2014,Kaggle_crop_production,Dry chillies,Kharif,10
+kaggle_plus_des,2014,Kaggle_crop_production,Dry chillies,Rabi,13
+kaggle_plus_des,2014,Kaggle_crop_production,Rice,Kharif,13
+kaggle_plus_des,2014,Kaggle_crop_production,Rice,Rabi,13
+kaggle_plus_des,2015,DES_APY,Dry chillies,Kharif,11
+kaggle_plus_des,2015,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2015,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2015,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2016,DES_APY,Dry chillies,Kharif,11
+kaggle_plus_des,2016,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2016,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2016,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2017,DES_APY,Dry chillies,Kharif,13
+kaggle_plus_des,2017,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2017,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2017,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2018,DES_APY,Dry chillies,Kharif,12
+kaggle_plus_des,2018,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2018,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2018,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2019,DES_APY,Dry chillies,Kharif,12
+kaggle_plus_des,2019,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2019,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2019,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2020,DES_APY,Dry chillies,Kharif,12
+kaggle_plus_des,2020,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2020,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2020,DES_APY,Rice,Rabi,13
+kaggle_plus_des,2021,DES_APY,Dry chillies,Kharif,12
+kaggle_plus_des,2021,DES_APY,Dry chillies,Rabi,13
+kaggle_plus_des,2021,DES_APY,Rice,Kharif,13
+kaggle_plus_des,2021,DES_APY,Rice,Rabi,13

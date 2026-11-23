@@ -1,0 +1,36 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local database, edit backups, and archived files
+*.sqlite3
+*.db
+*.bak
+/trash/
+/catboost_info/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+
+# Frontend dependencies and generated output
+**/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Preliminary quick-run outputs
+machine_learning/results/preseason_backtest_quick_*/
+machine_learning/results/preseason_feature_backtest_quick_*/
+
+# OS files and logs
+.DS_Store
+Thumbs.db
+*.log

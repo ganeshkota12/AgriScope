@@ -1,0 +1,13 @@
+dataset,target_source,crop,season,rows,first_year,last_year,unique_years,missing_targets
+kaggle_only,Kaggle_crop_production,Dry chillies,Kharif,201,1997,2014,17,0
+kaggle_only,Kaggle_crop_production,Dry chillies,Rabi,216,1997,2014,17,0
+kaggle_only,Kaggle_crop_production,Rice,Kharif,234,1997,2014,18,0
+kaggle_only,Kaggle_crop_production,Rice,Rabi,234,1997,2014,18,0
+kaggle_plus_des,DES_APY,Dry chillies,Kharif,83,2015,2021,7,0
+kaggle_plus_des,DES_APY,Dry chillies,Rabi,91,2015,2021,7,0
+kaggle_plus_des,DES_APY,Rice,Kharif,91,2015,2021,7,0
+kaggle_plus_des,DES_APY,Rice,Rabi,91,2015,2021,7,0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Kharif,201,1997,2014,17,0
+kaggle_plus_des,Kaggle_crop_production,Dry chillies,Rabi,216,1997,2014,17,0
+kaggle_plus_des,Kaggle_crop_production,Rice,Kharif,234,1997,2014,18,0
+kaggle_plus_des,Kaggle_crop_production,Rice,Rabi,234,1997,2014,18,0

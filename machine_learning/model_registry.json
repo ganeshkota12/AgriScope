@@ -1,0 +1,61 @@
+{
+  "source": "Kaggle crop production, 1997-2014",
+  "coverage": "Andhra Pradesh, 13 historical districts",
+  "target": "Yield in tonnes per hectare",
+  "feature_set": "prior_yield_lags_only",
+  "backtest_period": "2011-2014",
+  "models": {
+    "rice": {
+      "artifact": "C:\\AgriScope\\machine_learning\\artifacts\\rice_ridge_a10_separate_seasons_kaggle_only.joblib",
+      "model_name": "Ridge alpha=10 (separate Kharif/Rabi models)",
+      "approach": "separate_seasons",
+      "feature_order": ["yield_lag1", "yield_lag2", "yield_roll3"],
+      "metrics": {
+        "n": 104,
+        "mae": 0.343,
+        "rmse": 0.421,
+        "r2": 0.752,
+        "bias": -0.131
+      },
+      "baseline": {
+        "model_name": "Previous-year yield baseline",
+        "n": 104,
+        "mae": 0.391,
+        "rmse": 0.516,
+        "r2": 0.626,
+        "bias": -0.131
+      }
+    },
+    "dry chillies": {
+      "artifact": "C:\\AgriScope\\machine_learning\\artifacts\\dry_chillies_ridge_a10_kaggle_only.joblib",
+      "model_name": "Ridge alpha=10 (pooled crop)",
+      "approach": "pooled_crop",
+      "feature_order": ["yield_lag1", "yield_lag2", "yield_roll3"],
+      "metrics": {
+        "n": 94,
+        "mae": 0.782,
+        "rmse": 0.993,
+        "r2": 0.525,
+        "bias": -0.311
+      },
+      "baseline": {
+        "model_name": "Previous-year yield baseline",
+        "n": 94,
+        "mae": 0.806,
+        "rmse": 0.991,
+        "r2": 0.528,
+        "bias": -0.312
+      }
+    }
+  },
+  "kharif_rabi": {
+    "dry chillies": {
+      "Kharif": {"n": 42, "mae": 0.870, "rmse": 1.045, "r2": 0.151, "bias": -0.528, "baseline_mae": 0.812, "baseline_rmse": 0.964, "baseline_r2": 0.277, "baseline_bias": -0.546},
+      "Rabi": {"n": 52, "mae": 0.711, "rmse": 0.949, "r2": 0.624, "bias": -0.136, "baseline_mae": 0.801, "baseline_rmse": 1.012, "baseline_r2": 0.573, "baseline_bias": -0.123}
+    },
+    "rice": {
+      "Kharif": {"n": 52, "mae": 0.425, "rmse": 0.500, "r2": 0.564, "bias": -0.193, "baseline_mae": 0.511, "baseline_rmse": 0.644, "baseline_r2": 0.276, "baseline_bias": -0.203},
+      "Rabi": {"n": 52, "mae": 0.261, "rmse": 0.322, "r2": 0.864, "bias": -0.069, "baseline_mae": 0.272, "baseline_rmse": 0.344, "baseline_r2": 0.845, "baseline_bias": -0.058}
+    }
+  }
+}

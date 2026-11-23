@@ -1,0 +1,1242 @@
+district_key,crop,season,year_start,yield_kaggle,yield_combined,target_source,_merge,target_values_match
+Anantapuram,Dry chillies,Kharif,1997,1.9189189189189189,1.9189189189189189,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,1998,2.5,2.5,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2000,2.7019973368841543,2.7019973368841543,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2001,1.892961487383798,1.892961487383798,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2002,2.238947753014249,2.238947753014249,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2003,3.665068493150685,3.665068493150685,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2004,3.318048206937096,3.318048206937096,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2005,2.835169880624426,2.835169880624426,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2006,3.225769669327252,3.225769669327252,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2007,4.5,4.5,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2008,3.4980940279542567,3.4980940279542567,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2009,2.5130922693266835,2.5130922693266835,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2010,3.7129065040650406,3.7129065040650406,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2011,2.5420629114850035,2.5420629114850035,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2012,2.0478801169590644,2.0478801169590644,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2013,1.4979221760483563,1.4979221760483563,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2014,4.232940335834226,4.232940335834226,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Kharif,2015,,3.0540242557883133,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2016,,2.699979604323884,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2017,,2.500991526951505,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2018,,0.7820079828062634,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2019,,3.2740128068303096,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2020,,2.194053518334985,DES_APY,right_only,
+Anantapuram,Dry chillies,Kharif,2021,,0.4210228344970749,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,1997,1.0,1.0,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,1998,1.0,1.0,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2000,1.1408450704225352,1.1408450704225352,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2001,1.5555555555555556,1.5555555555555556,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2002,1.9397590361445785,1.9397590361445785,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2003,2.087912087912088,2.087912087912088,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2004,4.864516129032258,4.864516129032258,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2005,3.689655172413793,3.689655172413793,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2006,3.7,3.7,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2011,1.296875,1.296875,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2012,2.271428571428572,2.271428571428572,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2013,2.0,2.0,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2014,3.120967741935484,3.120967741935484,Kaggle_crop_production,both,True
+Anantapuram,Dry chillies,Rabi,2015,,2.757575757575758,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2016,,2.253968253968254,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2017,,2.884758364312268,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2018,,2.963380281690141,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2019,,3.2,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2020,,0.9307958477508652,DES_APY,right_only,
+Anantapuram,Dry chillies,Rabi,2021,,1.503861003861004,DES_APY,right_only,
+Anantapuram,Rice,Kharif,1997,2.117977528089888,2.117977528089888,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,1998,2.5274151436031334,2.5274151436031334,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,1999,2.765970887841857,2.765970887841857,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2000,2.9490038842250343,2.9490038842250343,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2001,2.907993186933512,2.907993186933512,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2002,2.2820133489300214,2.2820133489300214,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2003,2.563003140165572,2.563003140165572,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2004,3.495007191288268,3.495007191288268,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2005,2.797984644913628,2.797984644913628,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2006,3.0170029978969977,3.0170029978969977,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2007,3.1666666666666665,3.1666666666666665,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2008,3.1219890450735828,3.1219890450735828,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2009,3.1500031030844657,3.1500031030844657,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2010,2.9167357675921424,2.9167357675921424,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2011,2.5061240721102864,2.5061240721102864,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2012,2.660999274573812,2.660999274573812,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2013,2.112008252116383,2.112008252116383,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2014,3.007988348486186,3.007988348486186,Kaggle_crop_production,both,True
+Anantapuram,Rice,Kharif,2015,,3.045574801577397,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2016,,2.454429183117389,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2017,,2.508012690148865,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2018,,2.674491749475796,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2019,,3.609533747048163,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2020,,2.724010580426212,DES_APY,right_only,
+Anantapuram,Rice,Kharif,2021,,2.0806721966734,DES_APY,right_only,
+Anantapuram,Rice,Rabi,1997,2.0722222222222224,2.0722222222222224,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,1998,2.4022556390977443,2.4022556390977443,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,1999,2.254368644486129,2.254368644486129,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2000,2.589981447124304,2.589981447124304,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2001,2.857000445971825,2.857000445971825,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2002,1.866970802919708,1.866970802919708,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2003,2.3520229078145207,2.3520229078145207,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2004,2.34004329004329,2.34004329004329,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2005,2.401996370235935,2.401996370235935,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2006,2.9479992624008853,2.9479992624008853,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2007,2.642857142857143,2.642857142857143,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2008,2.7049847958297133,2.7049847958297133,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2009,2.4139901173563927,2.4139901173563927,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2010,2.794989527952312,2.794989527952312,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2011,2.333028863719401,2.333028863719401,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2012,2.539011146041726,2.539011146041726,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2013,2.325002035333388,2.325002035333388,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2014,2.1939569662749885,2.1939569662749885,Kaggle_crop_production,both,True
+Anantapuram,Rice,Rabi,2015,,2.696026490066225,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2016,,2.7106443719412723,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2017,,2.982009559099941,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2018,,2.49602911978822,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2019,,3.1346033075151767,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2020,,3.1433303605554848,DES_APY,right_only,
+Anantapuram,Rice,Rabi,2021,,2.6012748653698208,DES_APY,right_only,
+Chittoor,Dry chillies,Kharif,1997,1.3333333333333333,1.3333333333333333,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,1998,1.5,1.5,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2000,1.475095785440613,1.475095785440613,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2001,1.4469525959367946,1.4469525959367946,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2002,1.5240847784200386,1.5240847784200386,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2003,2.4611650485436893,2.4611650485436893,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2004,2.180633147113594,2.180633147113594,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2005,1.869281045751634,1.869281045751634,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2006,2.6731234866828086,2.6731234866828086,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2007,1.0,1.0,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2008,2.482490272373541,2.482490272373541,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2009,2.3942470389170896,2.3942470389170896,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Kharif,2017,,4.0,DES_APY,right_only,
+Chittoor,Dry chillies,Kharif,2018,,2.422222222222222,DES_APY,right_only,
+Chittoor,Dry chillies,Kharif,2019,,4.5,DES_APY,right_only,
+Chittoor,Dry chillies,Kharif,2020,,3.176470588235294,DES_APY,right_only,
+Chittoor,Dry chillies,Kharif,2021,,2.421052631578948,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,1997,0.7,0.7,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,1998,1.28125,1.28125,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2000,1.1420029895366215,1.1420029895366215,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2001,1.5581473968897903,1.5581473968897903,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2002,1.9340609367894497,1.9340609367894497,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2003,2.088825214899713,2.088825214899713,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2004,4.862144420131291,4.862144420131291,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2005,3.6901343214451137,3.6901343214451137,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2006,3.731808731808732,3.731808731808732,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2007,3.5,3.5,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2008,2.062,2.062,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2009,3.350021767522856,3.350021767522856,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2010,2.0417895771878074,2.0417895771878074,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2011,1.3041644702161308,1.3041644702161308,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2012,2.2779083431257345,2.2779083431257345,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2013,1.9920045688178185,1.9920045688178185,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2014,3.1228588304784406,3.1228588304784406,Kaggle_crop_production,both,True
+Chittoor,Dry chillies,Rabi,2015,,2.7550620509470933,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2016,,2.246829710144928,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2017,,2.885085574572128,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2018,,2.9638178415471,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2019,,3.1978527607361964,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2020,,1.0928196147110332,DES_APY,right_only,
+Chittoor,Dry chillies,Rabi,2021,,0.786273329319687,DES_APY,right_only,
+Chittoor,Rice,Kharif,1997,1.9952718676122927,1.9952718676122927,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,1998,2.509523809523809,2.509523809523809,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,1999,2.0104682755314047,2.0104682755314047,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2000,2.641994315490289,2.641994315490289,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2001,2.268983057800386,2.268983057800386,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2002,2.48398470477231,2.48398470477231,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2003,2.08499594484996,2.08499594484996,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2004,2.273996326423511,2.273996326423511,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2005,2.288977832512315,2.288977832512315,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2006,2.493987917179893,2.493987917179893,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2007,2.8,2.8,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2008,2.6279836326437827,2.6279836326437827,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2009,2.8440125518777206,2.8440125518777206,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2010,2.9768022642765968,2.9768022642765968,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2011,3.212951216699343,3.212951216699343,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2012,3.492974058060532,3.492974058060532,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2013,3.207023543338156,3.207023543338156,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2014,3.342002405291641,3.342002405291641,Kaggle_crop_production,both,True
+Chittoor,Rice,Kharif,2015,,3.438898269311946,DES_APY,right_only,
+Chittoor,Rice,Kharif,2016,,3.4283780833879067,DES_APY,right_only,
+Chittoor,Rice,Kharif,2017,,3.57001527123033,DES_APY,right_only,
+Chittoor,Rice,Kharif,2018,,3.680518884169441,DES_APY,right_only,
+Chittoor,Rice,Kharif,2019,,4.030476369092273,DES_APY,right_only,
+Chittoor,Rice,Kharif,2020,,3.6336293903916026,DES_APY,right_only,
+Chittoor,Rice,Kharif,2021,,3.5046615531623666,DES_APY,right_only,
+Chittoor,Rice,Rabi,1997,2.393728222996516,2.393728222996516,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,1998,2.551282051282051,2.551282051282051,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,1999,2.048600922937395,2.048600922937395,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2000,2.34498817624632,2.34498817624632,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2001,2.7490048187722604,2.7490048187722604,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2002,2.558000932276753,2.558000932276753,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2003,1.712013486769772,1.712013486769772,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2004,2.678994655719929,2.678994655719929,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2005,2.917996714442887,2.917996714442887,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2006,2.918015361404472,2.918015361404472,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2007,3.135135135135135,3.135135135135135,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2008,3.1280090700556333,3.1280090700556333,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2009,3.2409899018631774,3.2409899018631774,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2010,3.0190091372422976,3.0190091372422976,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2011,3.3530091221419265,3.3530091221419265,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2012,3.6510113725149753,3.6510113725149753,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2013,3.469989034454897,3.469989034454897,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2014,3.1800007230396585,3.1800007230396585,Kaggle_crop_production,both,True
+Chittoor,Rice,Rabi,2015,,3.83799585647648,DES_APY,right_only,
+Chittoor,Rice,Rabi,2016,,3.852658121454087,DES_APY,right_only,
+Chittoor,Rice,Rabi,2017,,3.8669976482884767,DES_APY,right_only,
+Chittoor,Rice,Rabi,2018,,3.60665937629624,DES_APY,right_only,
+Chittoor,Rice,Rabi,2019,,3.5893284688176945,DES_APY,right_only,
+Chittoor,Rice,Rabi,2020,,3.556675438160965,DES_APY,right_only,
+Chittoor,Rice,Rabi,2021,,3.549988570478585,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,1997,3.142857142857143,3.142857142857143,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,1998,3.0,3.0,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2000,2.76036866359447,2.76036866359447,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2001,3.621019108280255,3.621019108280255,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2002,1.974609375,1.974609375,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2003,4.405607476635514,4.405607476635514,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2004,4.138564273789649,4.138564273789649,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2005,4.193384223918575,4.193384223918575,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2006,4.5,4.5,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2007,2.0,2.0,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2008,4.464737793851718,4.464737793851718,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2009,4.793594306049823,4.793594306049823,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2010,3.3157894736842106,3.3157894736842106,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2011,3.8,3.8,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2012,4.134831460674158,4.134831460674158,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2013,4.846560846560847,4.846560846560847,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2014,5.754010695187166,5.754010695187166,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Kharif,2015,,4.673076923076923,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2016,,5.041139240506329,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2017,,5.60062893081761,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2018,,3.283819628647215,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2019,,4.695402298850575,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2020,,4.739325842696629,DES_APY,right_only,
+East Godavari,Dry chillies,Kharif,2021,,2.67192429022082,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,1997,1.7142857142857142,1.7142857142857142,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,1998,2.0,2.0,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2000,2.063079777365492,2.063079777365492,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2001,2.0106837606837606,2.0106837606837606,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2002,1.6633165829145728,1.6633165829145728,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2003,2.110787172011662,2.110787172011662,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2004,2.5807504078303425,2.5807504078303425,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2005,2.178723404255319,2.178723404255319,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2006,2.987596899224806,2.987596899224806,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2007,2.0,2.0,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2008,3.52991452991453,3.52991452991453,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2009,3.93448275862069,3.93448275862069,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2010,4.12780269058296,4.12780269058296,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2011,4.355555555555555,4.355555555555555,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2012,3.9918032786885247,3.9918032786885247,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2013,4.689320388349515,4.689320388349515,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2014,1.2161854103343466,1.2161854103343466,Kaggle_crop_production,both,True
+East Godavari,Dry chillies,Rabi,2015,,5.478965517241379,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2016,,5.062068965517241,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2017,,4.82111801242236,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2018,,3.818843683083512,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2019,,3.391794409377818,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2020,,3.570011025358324,DES_APY,right_only,
+East Godavari,Dry chillies,Rabi,2021,,3.012678288431062,DES_APY,right_only,
+East Godavari,Rice,Kharif,1997,2.0051377860812702,2.0051377860812702,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,1998,1.5083886071010535,1.5083886071010535,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,1999,2.569356849441049,2.569356849441049,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2000,2.691001945142263,2.691001945142263,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2001,2.626001422030605,2.626001422030605,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2002,2.829001740166009,2.829001740166009,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2003,3.249001802508171,3.249001802508171,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2004,3.3120019953590085,3.3120019953590085,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2005,1.6039988777016805,1.6039988777016805,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2006,2.4030009213354977,2.4030009213354977,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2007,2.9545454545454546,2.9545454545454546,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2008,2.982999696125812,2.982999696125812,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2009,3.050001731361889,3.050001731361889,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2010,1.926039387308534,1.926039387308534,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2011,2.9868621641469777,2.9868621641469777,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2012,1.5309987085665089,1.5309987085665089,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2013,1.846002066686795,1.846002066686795,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2014,3.015999327647829,3.015999327647829,Kaggle_crop_production,both,True
+East Godavari,Rice,Kharif,2015,,3.0568961884864554,DES_APY,right_only,
+East Godavari,Rice,Kharif,2016,,3.345491158289076,DES_APY,right_only,
+East Godavari,Rice,Kharif,2017,,3.4200006203391484,DES_APY,right_only,
+East Godavari,Rice,Kharif,2018,,3.735214702944009,DES_APY,right_only,
+East Godavari,Rice,Kharif,2019,,3.3668216899955663,DES_APY,right_only,
+East Godavari,Rice,Kharif,2020,,2.2593010964882434,DES_APY,right_only,
+East Godavari,Rice,Kharif,2021,,2.3233329707386057,DES_APY,right_only,
+East Godavari,Rice,Rabi,1997,3.1832901554404147,3.1832901554404147,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,1998,4.166243654822335,4.166243654822335,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,1999,3.9935500244504833,3.9935500244504833,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2000,4.195000644721572,4.195000644721572,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2001,4.525000150803177,4.525000150803177,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2002,4.622003814821427,4.622003814821427,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2003,5.256996993727355,5.256996993727355,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2004,4.704001767923243,4.704001767923243,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2005,4.7110027527468645,4.7110027527468645,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2006,5.0060013138971255,5.0060013138971255,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2007,4.7514792899408285,4.7514792899408285,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2008,4.689999470155009,4.689999470155009,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2009,4.371996590789386,4.371996590789386,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2010,4.915997640090694,4.915997640090694,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2011,4.203997164319114,4.203997164319114,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2012,4.4219998103771125,4.4219998103771125,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2013,4.586999994101095,4.586999994101095,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2014,5.244999851230325,5.244999851230325,Kaggle_crop_production,both,True
+East Godavari,Rice,Rabi,2015,,4.867332882836053,DES_APY,right_only,
+East Godavari,Rice,Rabi,2016,,5.440668012479354,DES_APY,right_only,
+East Godavari,Rice,Rabi,2017,,5.60099716516636,DES_APY,right_only,
+East Godavari,Rice,Rabi,2018,,5.470003182686187,DES_APY,right_only,
+East Godavari,Rice,Rabi,2019,,5.33355149389951,DES_APY,right_only,
+East Godavari,Rice,Rabi,2020,,5.201588281513077,DES_APY,right_only,
+East Godavari,Rice,Rabi,2021,,4.550358565737052,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,1997,3.5904059040590406,3.5904059040590406,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,1998,3.5753424657534247,3.5753424657534247,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2000,2.942001033920547,2.942001033920547,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2001,3.9950050928465095,3.9950050928465095,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2002,2.0219918851648537,2.0219918851648537,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2003,5.041998152617622,5.041998152617622,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2004,4.9109914646883,4.9109914646883,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2005,4.706001069882799,4.706001069882799,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2006,4.855005010956158,4.855005010956158,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2007,4.9523809523809526,4.9523809523809526,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2008,4.995999085505258,4.995999085505258,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2009,5.519996118828533,5.519996118828533,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2010,3.34599472261133,3.34599472261133,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2011,4.2919992474938855,4.2919992474938855,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2012,4.357999624631029,4.357999624631029,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2013,5.137005961580923,5.137005961580923,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2014,6.509993457638207,6.509993457638207,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Kharif,2015,,4.009001279211257,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2016,,5.620000251638798,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2017,,5.803004321284039,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2018,,3.2019947038879404,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2019,,5.938002808509522,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2020,,5.108003401681943,DES_APY,right_only,
+Guntur,Dry chillies,Kharif,2021,,1.5210032817627754,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,1997,1.8571428571428568,1.8571428571428568,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,1998,2.25,2.25,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2000,2.0632530120481927,2.0632530120481927,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2001,2.0116504854368933,2.0116504854368933,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2002,1.662613981762918,1.662613981762918,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2003,2.11046511627907,2.11046511627907,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2004,2.579335793357933,2.579335793357933,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2005,2.17737003058104,2.17737003058104,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2006,2.986602870813397,2.986602870813397,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2007,3.0,3.0,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2008,3.5301003344481607,3.5301003344481607,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2009,3.9339345226426192,3.9339345226426192,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2010,4.127036813518407,4.127036813518407,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2011,4.355803048065651,4.355803048065651,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2012,3.98989898989899,3.98989898989899,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2013,4.6851457000710734,4.6851457000710734,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2014,5.052935514918191,5.052935514918191,Kaggle_crop_production,both,True
+Guntur,Dry chillies,Rabi,2015,,4.752199413489736,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2016,,6.891042253521126,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2017,,7.1648785996612085,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2018,,6.425675675675675,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2019,,8.074468085106384,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2020,,8.135029354207436,DES_APY,right_only,
+Guntur,Dry chillies,Rabi,2021,,1.353129282777524,DES_APY,right_only,
+Guntur,Rice,Kharif,1997,2.865423728813559,2.865423728813559,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,1998,3.0878016085790883,3.0878016085790883,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,1999,3.200590321110913,3.200590321110913,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2000,3.371001608062848,3.371001608062848,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2001,3.431999354052586,3.431999354052586,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2002,3.186998960350426,3.186998960350426,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2003,2.833001929765906,2.833001929765906,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2004,3.468998019999668,3.468998019999668,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2005,3.0899996192177346,3.0899996192177346,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2006,2.716000665193079,2.716000665193079,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2007,3.4487632508833923,3.4487632508833923,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2008,3.407998834776245,3.407998834776245,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2009,3.5859987613239137,3.5859987613239137,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2010,2.397001534647621,2.397001534647621,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2011,3.8359097200042576,3.8359097200042576,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2012,3.4790010246194885,3.4790010246194885,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2013,3.259001642505177,3.259001642505177,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2014,3.912999252759119,3.912999252759119,Kaggle_crop_production,both,True
+Guntur,Rice,Kharif,2015,,2.900353656106794,DES_APY,right_only,
+Guntur,Rice,Kharif,2016,,4.185334693154684,DES_APY,right_only,
+Guntur,Rice,Kharif,2017,,4.170001305568249,DES_APY,right_only,
+Guntur,Rice,Kharif,2018,,3.963332763488008,DES_APY,right_only,
+Guntur,Rice,Kharif,2019,,3.985336311469456,DES_APY,right_only,
+Guntur,Rice,Kharif,2020,,3.12733349560919,DES_APY,right_only,
+Guntur,Rice,Kharif,2021,,2.9373346568272973,DES_APY,right_only,
+Guntur,Rice,Rabi,1997,3.5724137931034483,3.5724137931034483,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,1998,3.4329896907216493,3.4329896907216493,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,1999,3.587032789097288,3.587032789097288,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2000,3.9079735266309488,3.9079735266309488,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2001,4.030990493577042,4.030990493577042,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2002,2.7190721649484537,2.7190721649484537,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2003,2.917013167013167,2.917013167013167,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2004,3.33797712618252,3.33797712618252,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2005,3.5489915378252848,3.5489915378252848,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2006,3.4889918086613902,3.4889918086613902,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2007,3.5416666666666665,3.5416666666666665,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2008,3.6539974298064566,3.6539974298064566,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2009,3.4129978102579623,3.4129978102579623,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2010,3.455996437929204,3.455996437929204,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2011,3.5470395931710863,3.5470395931710863,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2012,3.5760583592442,3.5760583592442,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2013,3.810006859708566,3.810006859708566,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2014,3.7629904024246494,3.7629904024246494,Kaggle_crop_production,both,True
+Guntur,Rice,Rabi,2015,,3.467816091954023,DES_APY,right_only,
+Guntur,Rice,Rabi,2016,,4.116706306897401,DES_APY,right_only,
+Guntur,Rice,Rabi,2017,,4.622997374484274,DES_APY,right_only,
+Guntur,Rice,Rabi,2018,,3.992665679986844,DES_APY,right_only,
+Guntur,Rice,Rabi,2019,,3.979984865682936,DES_APY,right_only,
+Guntur,Rice,Rabi,2020,,3.915332357106849,DES_APY,right_only,
+Guntur,Rice,Rabi,2021,,3.571981350502712,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,1997,2.843137254901961,2.843137254901961,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,1998,3.642105263157895,3.642105263157895,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2000,3.352993744414656,3.352993744414656,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2001,3.562965989173731,3.562965989173731,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2002,2.5089796567069294,2.5089796567069294,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2003,3.0880287577328205,3.0880287577328205,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2004,4.085990237823243,4.085990237823243,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2005,3.477075338315492,3.477075338315492,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2006,4.433075734157651,4.433075734157651,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2007,3.625,3.625,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2008,3.6799899129996216,3.6799899129996216,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2009,2.923990748528175,2.923990748528175,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2010,3.2909866666666665,3.2909866666666665,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2011,2.960018963337548,2.960018963337548,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2012,3.384987146529563,3.384987146529563,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2013,4.957957342083676,4.957957342083676,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2014,5.852057710501419,5.852057710501419,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Kharif,2015,,6.079995828118482,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2016,,6.563008254356466,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2017,,6.963068608317069,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2018,,5.410967250571211,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2019,,7.468979371088619,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2020,,7.538979296242651,DES_APY,right_only,
+Krishna,Dry chillies,Kharif,2021,,2.789975172784003,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,1997,1.6666666666666667,1.6666666666666667,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,1998,2.111111111111111,2.111111111111111,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2000,2.0629089079013587,2.0629089079013587,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2001,2.011291460832745,2.011291460832745,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2002,1.663,1.663,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2003,2.1113553113553114,2.1113553113553114,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2004,2.579905992949471,2.579905992949471,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2005,2.17820945945946,2.17820945945946,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2006,2.987106017191977,2.987106017191977,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2007,3.0,3.0,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2008,3.5305232558139537,3.5305232558139537,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2009,3.9335288367546433,3.9335288367546433,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2010,4.12720156555773,4.12720156555773,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2011,4.355867346938775,4.355867346938775,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2012,3.98989898989899,3.98989898989899,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2013,4.685314685314685,4.685314685314685,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2014,5.0532043530834345,5.0532043530834345,Kaggle_crop_production,both,True
+Krishna,Dry chillies,Rabi,2015,,3.9155354449472095,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2016,,4.227564102564102,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2017,,4.392354124748491,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2018,,5.25181598062954,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2019,,6.642533936651584,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2020,,4.026970954356846,DES_APY,right_only,
+Krishna,Dry chillies,Rabi,2021,,1.7647058823529411,DES_APY,right_only,
+Krishna,Rice,Kharif,1997,2.711903838697169,2.711903838697169,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,1998,2.7061965811965814,2.7061965811965814,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,1999,2.9972882208214355,2.9972882208214355,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2000,3.087999345994036,3.087999345994036,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2001,2.9149987352823583,2.9149987352823583,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2002,3.1209995490139804,3.1209995490139804,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2003,2.367999748164072,2.367999748164072,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2004,3.281000057071576,3.281000057071576,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2005,2.734998175891165,2.734998175891165,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2006,2.073001555086245,2.073001555086245,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2007,3.6168582375478926,3.6168582375478926,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2008,3.5030013363614456,3.5030013363614456,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2009,3.4370015250048205,3.4370015250048205,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2010,2.7769464182830803,2.7769464182830803,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2011,3.729102143623538,3.729102143623538,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2012,3.588001548391174,3.588001548391174,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2013,2.9249993380514505,2.9249993380514505,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2014,3.35399979592878,3.35399979592878,Kaggle_crop_production,both,True
+Krishna,Rice,Kharif,2015,,3.353997286759195,DES_APY,right_only,
+Krishna,Rice,Kharif,2016,,3.860668380462725,DES_APY,right_only,
+Krishna,Rice,Kharif,2017,,3.944000440707845,DES_APY,right_only,
+Krishna,Rice,Kharif,2018,,4.159335272460997,DES_APY,right_only,
+Krishna,Rice,Kharif,2019,,3.877332764708053,DES_APY,right_only,
+Krishna,Rice,Kharif,2020,,3.239333508683836,DES_APY,right_only,
+Krishna,Rice,Kharif,2021,,3.41800225209772,DES_APY,right_only,
+Krishna,Rice,Rabi,1997,3.383490971625108,3.383490971625108,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,1998,3.652044609665428,3.652044609665428,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,1999,3.5780995871387464,3.5780995871387464,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2000,3.6160011335759896,3.6160011335759896,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2001,3.641999756275896,3.641999756275896,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2002,2.603203661327231,2.603203661327231,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2003,2.586027250868288,2.586027250868288,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2004,3.153039832285115,3.153039832285115,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2005,3.9240022236705903,3.9240022236705903,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2006,3.749003816069659,3.749003816069659,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2007,3.776595744680851,3.776595744680851,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2008,3.8779992540715273,3.8779992540715273,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2009,3.9189981741391713,3.9189981741391713,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2010,3.8709983051025887,3.8709983051025887,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2011,3.4159513202216667,3.4159513202216667,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2012,3.717025956885174,3.717025956885174,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2013,4.0650018696122325,4.0650018696122325,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2014,3.973007760742002,3.973007760742002,Kaggle_crop_production,both,True
+Krishna,Rice,Rabi,2015,,5.633809958422066,DES_APY,right_only,
+Krishna,Rice,Rabi,2016,,4.13929354131752,DES_APY,right_only,
+Krishna,Rice,Rabi,2017,,4.451020049243756,DES_APY,right_only,
+Krishna,Rice,Rabi,2018,,4.419341111386928,DES_APY,right_only,
+Krishna,Rice,Rabi,2019,,4.436668399533531,DES_APY,right_only,
+Krishna,Rice,Rabi,2020,,4.398661208105735,DES_APY,right_only,
+Krishna,Rice,Rabi,2021,,3.928654068646356,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,1997,1.0625,1.0625,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,1998,1.1650485436893203,1.1650485436893203,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2000,1.123968835930339,1.123968835930339,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2001,1.3309766410203092,1.3309766410203092,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2002,1.333006567983531,1.333006567983531,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2003,2.157971889281711,2.157971889281711,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2004,1.9519792342634648,1.9519792342634648,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2005,1.6210538808450037,1.6210538808450037,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2006,2.586005314437555,2.586005314437555,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2007,3.230769230769231,3.230769230769231,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2008,2.431014408383059,2.431014408383059,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2009,2.332975775453652,2.332975775453652,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2010,2.892005867253392,2.892005867253392,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2011,2.116001834021091,2.116001834021091,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2012,1.9149872040946896,1.9149872040946896,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2013,3.788027799632835,3.788027799632835,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2014,5.065981768195631,5.065981768195631,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Kharif,2015,,3.0110068567304222,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2016,,5.807002303886392,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2017,,4.333990745657286,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2018,,2.9610173666707724,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2019,,4.683996750609261,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2020,,3.5500209292591043,DES_APY,right_only,
+Kurnool,Dry chillies,Kharif,2021,,3.080984448764232,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,1997,1.0,1.0,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,1998,1.2,1.2,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2000,1.140562248995984,1.140562248995984,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2001,1.5583482944344704,1.5583482944344704,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2002,1.9343434343434345,1.9343434343434345,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2003,2.0890557939914163,2.0890557939914163,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2004,4.861111111111111,4.861111111111111,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2005,3.6908212560386473,3.6908212560386473,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2006,3.731019522776573,3.731019522776573,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2007,2.0,2.0,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2008,2.061224489795918,2.061224489795918,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2009,3.3498312710911136,3.3498312710911136,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2010,2.042452830188679,2.042452830188679,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2011,1.3040614709110867,1.3040614709110867,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2012,2.27742946708464,2.27742946708464,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2013,1.9929824561403509,1.9929824561403509,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2014,3.122983870967742,3.122983870967742,Kaggle_crop_production,both,True
+Kurnool,Dry chillies,Rabi,2015,,2.7545454545454544,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2016,,2.245939675174014,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2017,,2.8833333333333333,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2018,,2.966183574879227,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2019,,3.2,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2020,,2.7658376349131863,DES_APY,right_only,
+Kurnool,Dry chillies,Rabi,2021,,2.507125890736342,DES_APY,right_only,
+Kurnool,Rice,Kharif,1997,2.668174962292609,2.668174962292609,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,1998,2.9520639147802927,2.9520639147802927,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,1999,2.761281234688878,2.761281234688878,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2000,3.2989977250289737,3.2989977250289737,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2001,2.792007703418392,2.792007703418392,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2002,2.095999833152582,2.095999833152582,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2003,2.907013692298804,2.907013692298804,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2004,3.427999674611568,3.427999674611568,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2005,3.3040031618768,3.3040031618768,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2006,3.3490060972587123,3.3490060972587123,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2007,3.688888888888889,3.688888888888889,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2008,3.329003402088835,3.329003402088835,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2009,3.131000634858622,3.131000634858622,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2010,2.7996830275669966,2.7996830275669966,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2011,3.629783440598365,3.629783440598365,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2012,3.811001721170396,3.811001721170396,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2013,3.676001123158668,3.676001123158668,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2014,3.947995500660704,3.947995500660704,Kaggle_crop_production,both,True
+Kurnool,Rice,Kharif,2015,,3.152107263148804,DES_APY,right_only,
+Kurnool,Rice,Kharif,2016,,4.063231731933791,DES_APY,right_only,
+Kurnool,Rice,Kharif,2017,,3.472999731507585,DES_APY,right_only,
+Kurnool,Rice,Kharif,2018,,3.896092642193162,DES_APY,right_only,
+Kurnool,Rice,Kharif,2019,,3.9827088292512,DES_APY,right_only,
+Kurnool,Rice,Kharif,2020,,2.944069350671001,DES_APY,right_only,
+Kurnool,Rice,Kharif,2021,,3.1090066798469835,DES_APY,right_only,
+Kurnool,Rice,Rabi,1997,2.6555555555555554,2.6555555555555554,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,1998,2.129186602870813,2.129186602870813,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,1999,2.871681415929204,2.871681415929204,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2000,2.7380113595513698,2.7380113595513698,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2001,2.581992558042032,2.581992558042032,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2002,2.2649899763076364,2.2649899763076364,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2003,2.290978654853,2.290978654853,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2004,3.114032177807265,3.114032177807265,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2005,3.2860202201304847,3.2860202201304847,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2006,2.9470140280561123,2.9470140280561123,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2007,2.6842105263157894,2.6842105263157894,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2008,3.5450096775371582,3.5450096775371582,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2009,3.527003484320557,3.527003484320557,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2010,3.203991870658537,3.203991870658537,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2011,3.124033111684082,3.124033111684082,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2012,3.569002375296912,3.569002375296912,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2013,3.654003343860301,3.654003343860301,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2014,3.54700158600883,3.54700158600883,Kaggle_crop_production,both,True
+Kurnool,Rice,Rabi,2015,,2.7586244070720136,DES_APY,right_only,
+Kurnool,Rice,Rabi,2016,,3.8306678890360257,DES_APY,right_only,
+Kurnool,Rice,Rabi,2017,,3.658995717445527,DES_APY,right_only,
+Kurnool,Rice,Rabi,2018,,3.5546841579923,DES_APY,right_only,
+Kurnool,Rice,Rabi,2019,,3.9159993800692257,DES_APY,right_only,
+Kurnool,Rice,Rabi,2020,,3.927333863805539,DES_APY,right_only,
+Kurnool,Rice,Rabi,2021,,3.700678768745067,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,1997,1.0,1.0,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,1998,1.7291666666666667,1.7291666666666667,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2000,1.8770066532381129,1.8770066532381129,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2001,2.3280128249808323,2.3280128249808323,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2002,1.1710068708117738,1.1710068708117738,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2003,2.4930249110320286,2.4930249110320286,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2004,1.5270011726223538,1.5270011726223538,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2005,2.0829631408332334,2.0829631408332334,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2006,2.9919758539458186,2.9919758539458186,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2007,2.75,2.75,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2008,2.504998507908087,2.504998507908087,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2009,2.590964590964591,2.590964590964591,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2010,3.190003966679889,3.190003966679889,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2011,2.590017406030954,2.590017406030954,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2012,3.79797805732667,3.79797805732667,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2013,3.892990746209884,3.892990746209884,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2014,3.5479855879462825,3.5479855879462825,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Kharif,2015,,3.673000814806192,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2016,,3.28500807102502,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2017,,4.407009542099262,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2018,,2.4530161494616847,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2019,,3.2150092421441774,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2020,,3.752994508532046,DES_APY,right_only,
+Prakasam,Dry chillies,Kharif,2021,,1.51700813645721,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,1997,1.5333333333333334,1.5333333333333334,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,1998,2.3777777777777778,2.3777777777777778,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2000,2.0440633818102887,2.0440633818102887,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2001,2.4938775510204083,2.4938775510204083,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2002,1.5420205632543584,1.5420205632543584,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2003,2.408107492598497,2.408107492598497,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2004,3.031964809384164,3.031964809384164,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2005,3.430075187969925,3.430075187969925,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2006,4.113043478260869,4.113043478260869,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2007,2.8,2.8,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2008,6.0840009155413135,6.0840009155413135,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2009,5.380985915492958,5.380985915492958,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2010,5.750891371523651,5.750891371523651,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2011,4.804045865572854,4.804045865572854,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2012,4.369087837837838,4.369087837837838,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2013,5.704029584289722,5.704029584289722,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2014,6.7400386491211925,6.7400386491211925,Kaggle_crop_production,both,True
+Prakasam,Dry chillies,Rabi,2015,,4.1759561690022124,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2016,,2.416006739679865,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2017,,5.534020618556701,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2018,,2.8839477277160133,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2019,,5.360996340455673,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2020,,3.341986455981941,DES_APY,right_only,
+Prakasam,Dry chillies,Rabi,2021,,2.1420140515222483,DES_APY,right_only,
+Prakasam,Rice,Kharif,1997,2.0048387096774194,2.0048387096774194,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,1998,2.866851595006935,2.866851595006935,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,1999,2.7152830215560844,2.7152830215560844,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2000,3.093990237347088,3.093990237347088,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2001,3.286011605984182,3.286011605984182,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2002,2.4370066472787704,2.4370066472787704,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2003,2.872033376650024,2.872033376650024,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2004,3.478986695826499,3.478986695826499,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2005,2.65399889685604,2.65399889685604,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2006,3.030006554829938,3.030006554829938,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2007,3.6808510638297873,3.6808510638297873,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2008,3.536998777248387,3.536998777248387,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2009,3.572013714008313,3.572013714008313,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2010,2.931789353083187,2.931789353083187,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2011,3.449005674556516,3.449005674556516,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2012,3.5929854096520764,3.5929854096520764,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2013,3.676999689836992,3.676999689836992,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2014,3.833994459136129,3.833994459136129,Kaggle_crop_production,both,True
+Prakasam,Rice,Kharif,2015,,4.3305843377740185,DES_APY,right_only,
+Prakasam,Rice,Kharif,2016,,3.325750116598435,DES_APY,right_only,
+Prakasam,Rice,Kharif,2017,,3.903982284822304,DES_APY,right_only,
+Prakasam,Rice,Kharif,2018,,3.673266613867089,DES_APY,right_only,
+Prakasam,Rice,Kharif,2019,,3.739655865024103,DES_APY,right_only,
+Prakasam,Rice,Kharif,2020,,3.397415671249343,DES_APY,right_only,
+Prakasam,Rice,Kharif,2021,,3.079344558027661,DES_APY,right_only,
+Prakasam,Rice,Rabi,1997,2.9932614555256065,2.9932614555256065,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,1998,3.372628726287263,3.372628726287263,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,1999,2.360225926938144,2.360225926938144,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2000,3.26999886472707,3.26999886472707,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2001,3.622001126337526,3.622001126337526,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2002,2.256993271747832,2.256993271747832,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2003,2.517001619201829,2.517001619201829,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2004,3.3340036894789367,3.3340036894789367,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2005,3.588002525784045,3.588002525784045,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2006,3.721001564945227,3.721001564945227,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2007,3.5875,3.5875,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2008,3.746000929047012,3.746000929047012,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2009,3.858998337489609,3.858998337489609,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2010,3.486001315996775,3.486001315996775,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2011,3.6790014610307824,3.6790014610307824,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2012,3.711007011961581,3.711007011961581,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2013,3.959003774334525,3.959003774334525,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2014,3.86400663647614,3.86400663647614,Kaggle_crop_production,both,True
+Prakasam,Rice,Rabi,2015,,3.882674349294655,DES_APY,right_only,
+Prakasam,Rice,Rabi,2016,,3.837352587244284,DES_APY,right_only,
+Prakasam,Rice,Rabi,2017,,3.7380086842371,DES_APY,right_only,
+Prakasam,Rice,Rabi,2018,,3.375993598292878,DES_APY,right_only,
+Prakasam,Rice,Rabi,2019,,3.790665901035582,DES_APY,right_only,
+Prakasam,Rice,Rabi,2020,,3.424672400667347,DES_APY,right_only,
+Prakasam,Rice,Rabi,2021,,3.2746746782336627,DES_APY,right_only,
+SPS Nellore,Dry chillies,Kharif,1997,4.0,4.0,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,1998,4.0,4.0,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2000,2.762376237623762,2.762376237623762,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2001,3.618181818181818,3.618181818181818,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2002,1.981818181818182,1.981818181818182,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2003,4.406113537117904,4.406113537117904,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2004,4.134146341463414,4.134146341463414,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2005,4.191489361702128,4.191489361702128,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2006,4.506024096385542,4.506024096385542,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2007,2.0,2.0,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2008,4.469387755102041,4.469387755102041,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2009,4.782608695652174,4.782608695652174,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2010,3.2857142857142856,3.2857142857142856,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2011,3.7916666666666665,3.7916666666666665,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2013,4.846153846153846,4.846153846153846,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Kharif,2017,,5.666666666666667,DES_APY,right_only,
+SPS Nellore,Dry chillies,Kharif,2020,,5.0,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,1997,1.8333333333333333,1.8333333333333333,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,1998,2.7419354838709675,2.7419354838709675,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2000,3.172131147540984,3.172131147540984,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2001,3.023183925811437,3.023183925811437,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2002,2.70385030586542,2.70385030586542,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2003,2.666946308724832,2.666946308724832,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2004,1.887836853605244,1.887836853605244,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2005,2.5059154929577465,2.5059154929577465,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2006,3.1929248723559445,3.1929248723559445,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2007,1.5,1.5,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2008,1.831899404367968,1.831899404367968,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2009,5.822706065318818,5.822706065318818,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2010,3.725168756027001,3.725168756027001,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2011,4.601812112541726,4.601812112541726,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2012,5.906894100923951,5.906894100923951,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2013,4.224631396357329,4.224631396357329,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2014,6.371749824314827,6.371749824314827,Kaggle_crop_production,both,True
+SPS Nellore,Dry chillies,Rabi,2015,,6.619114219114219,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2016,,8.310938140106513,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2017,,6.959925442684064,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2018,,5.473118279569892,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2019,,6.510010537407798,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2020,,4.563245823389021,DES_APY,right_only,
+SPS Nellore,Dry chillies,Rabi,2021,,8.567314614830813,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,1997,2.620123203285421,2.620123203285421,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,1998,2.984340044742729,2.984340044742729,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,1999,2.986693759832197,2.986693759832197,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2000,3.1170036881597354,3.1170036881597354,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2001,3.161005335743651,3.161005335743651,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2002,3.279998242183209,3.279998242183209,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2003,2.781996086105675,2.781996086105675,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2004,2.92000413950119,2.92000413950119,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2005,3.0599911288534045,3.0599911288534045,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2006,3.2829978187388646,3.2829978187388646,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2007,3.5217391304347827,3.5217391304347827,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2008,3.583998896264161,3.583998896264161,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2009,3.2439979968774857,3.2439979968774857,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2010,3.270004150387131,3.270004150387131,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2011,3.6748216873365074,3.6748216873365074,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2012,3.986002302008688,3.986002302008688,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2013,3.5809993486554386,3.5809993486554386,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2014,3.737000257102456,3.737000257102456,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Kharif,2015,,3.6393318646631374,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2016,,3.900889918322565,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2017,,3.825009441087613,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2018,,3.5292063968766425,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2019,,3.837829736211031,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2020,,3.599993251678645,DES_APY,right_only,
+SPS Nellore,Rice,Kharif,2021,,3.7646630794860494,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,1997,2.990664470071389,2.990664470071389,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,1998,2.9585379159847247,2.9585379159847247,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,1999,2.671400738646428,2.671400738646428,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2000,2.765999081788556,2.765999081788556,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2001,3.3920025439224104,3.3920025439224104,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2002,3.0139978314031284,3.0139978314031284,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2003,2.6590187621779013,2.6590187621779013,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2004,3.446001397674127,3.446001397674127,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2005,3.763000142351757,3.763000142351757,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2006,3.626999444636897,3.626999444636897,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2007,3.6968085106382977,3.6968085106382977,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2008,3.976998133997728,3.976998133997728,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2009,3.938997854195876,3.938997854195876,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2010,3.865998308373551,3.865998308373551,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2011,4.15100156377988,4.15100156377988,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2012,4.111999311054037,4.111999311054037,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2013,4.130001245769575,4.130001245769575,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2014,4.126000750738132,4.126000750738132,Kaggle_crop_production,both,True
+SPS Nellore,Rice,Rabi,2015,,4.5726680034285225,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2016,,4.412068715070986,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2017,,4.698997757494689,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2018,,4.215895881618827,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2019,,4.289998841117163,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2020,,4.042967896677322,DES_APY,right_only,
+SPS Nellore,Rice,Rabi,2021,,4.3946663292832255,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2000,2.764705882352941,2.764705882352941,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2001,3.583333333333333,3.583333333333333,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2002,2.0,2.0,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2003,4.4,4.4,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2004,4.140845070422535,4.140845070422535,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2005,4.1866666666666665,4.1866666666666665,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2006,4.5,4.5,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2008,4.466666666666667,4.466666666666667,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2009,4.79245283018868,4.79245283018868,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2010,3.3125,3.3125,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2011,3.8,3.8,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2012,4.132075471698113,4.132075471698113,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2013,4.854166666666667,4.854166666666667,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2014,5.744186046511628,5.744186046511628,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Kharif,2015,,4.08,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2016,,5.0588235294117645,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2017,,5.583333333333333,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2018,,3.2962962962962963,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2019,,5.444444444444445,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2020,,5.0,DES_APY,right_only,
+Srikakulam,Dry chillies,Kharif,2021,,1.6666666666666667,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,1997,1.6764705882352942,1.6764705882352942,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,1998,2.085714285714286,2.085714285714286,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2000,2.0630749014454666,2.0630749014454666,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2001,2.696830985915493,2.696830985915493,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2002,1.9651486988847584,1.9651486988847584,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2003,3.4860420650095603,3.4860420650095603,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2004,4.1050179211469535,4.1050179211469535,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2005,2.883850715033136,2.883850715033136,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2006,3.517104459376909,3.517104459376909,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2007,3.75,3.75,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2008,3.7558813501534254,3.7558813501534254,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2009,3.3498776651520448,3.3498776651520448,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2010,4.462824617573817,4.462824617573817,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2011,5.885102664919179,5.885102664919179,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2012,4.995082700044703,4.995082700044703,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2013,5.07589055240062,5.07589055240062,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2014,3.483088704530951,3.483088704530951,Kaggle_crop_production,both,True
+Srikakulam,Dry chillies,Rabi,2015,,4.132688927943761,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2016,,4.75098814229249,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2017,,3.371875,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2018,,3.464878671775224,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2019,,3.455008488964346,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2020,,3.247311827956989,DES_APY,right_only,
+Srikakulam,Dry chillies,Rabi,2021,,3.2457337883959045,DES_APY,right_only,
+Srikakulam,Rice,Kharif,1997,1.499730748519117,1.499730748519117,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,1998,1.9068930041152263,1.9068930041152263,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,1999,1.7115279827749474,1.7115279827749474,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2000,1.9240001735265904,1.9240001735265904,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2001,2.2020014431870942,2.2020014431870942,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2002,1.7470028991563715,1.7470028991563715,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2003,2.2410011741641385,2.2410011741641385,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2004,2.3510102465997536,2.3510102465997536,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2005,1.7679991662378436,1.7679991662378436,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2006,2.5350010825077063,2.5350010825077063,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2007,3.0497512437810945,3.0497512437810945,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2008,2.0100013781426576,2.0100013781426576,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2009,2.1000011295733603,2.1000011295733603,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2010,0.8135999961137317,0.8135999961137317,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2011,1.9172201172691,1.9172201172691,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2012,2.5299986884226584,2.5299986884226584,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2013,1.7379992689655863,1.7379992689655863,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2014,2.1159987347008298,2.1159987347008298,Kaggle_crop_production,both,True
+Srikakulam,Rice,Kharif,2015,,2.305456292309427,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2016,,2.975129171972017,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2017,,2.5209984716302296,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2018,,2.058851336510271,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2019,,2.835828086243084,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2020,,2.5862682191836988,DES_APY,right_only,
+Srikakulam,Rice,Kharif,2021,,2.61208497853206,DES_APY,right_only,
+Srikakulam,Rice,Rabi,1997,3.5,3.5,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,1998,3.75,3.75,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,1999,3.4450968878449792,3.4450968878449792,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2000,1.829090909090909,1.829090909090909,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2001,2.268939393939394,2.268939393939394,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2002,2.5348101265822787,2.5348101265822787,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2003,2.0399274047186933,2.0399274047186933,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2004,2.6128298453139216,2.6128298453139216,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2005,2.3849421760679728,2.3849421760679728,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2006,2.108905109489051,2.108905109489051,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2007,3.0,3.0,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2008,2.320959880014998,2.320959880014998,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2009,2.365952732644017,2.365952732644017,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2010,2.36996336996337,2.36996336996337,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2011,2.108815426997245,2.108815426997245,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2012,2.7288488210818307,2.7288488210818307,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2013,2.381897810218978,2.381897810218978,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2014,2.7200845665961944,2.7200845665961944,Kaggle_crop_production,both,True
+Srikakulam,Rice,Rabi,2015,,2.7104980293801506,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2016,,2.7832764505119454,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2017,,3.039060568603214,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2018,,2.8506493506493507,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2019,,3.199264705882353,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2020,,3.059290995784673,DES_APY,right_only,
+Srikakulam,Rice,Rabi,2021,,2.9346573495157533,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,1997,3.0,3.0,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,1998,3.1538461538461537,3.1538461538461537,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2000,2.759696458684654,2.759696458684654,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2001,3.6209150326797386,3.6209150326797386,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2002,1.974669603524229,1.974669603524229,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2003,4.406429391504019,4.406429391504019,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2004,4.138548539114043,4.138548539114043,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2005,4.19280205655527,4.19280205655527,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2006,4.5,4.5,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2007,3.0,3.0,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2008,4.464135021097047,4.464135021097047,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2009,4.793427230046948,4.793427230046948,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2010,3.3168654173764907,3.3168654173764907,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2011,3.802247191011236,3.802247191011236,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2012,4.134653465346535,4.134653465346535,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2013,4.849206349206349,4.849206349206349,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2014,5.753807106598985,5.753807106598985,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Kharif,2015,,0.6859504132231405,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2016,,1.400662251655629,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2017,,0.9567567567567568,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2018,,0.905511811023622,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2019,,0.8861788617886179,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2020,,0.6666666666666666,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Kharif,2021,,0.8181818181818182,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,1997,1.605263157894737,1.605263157894737,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,1998,1.5348837209302326,1.5348837209302326,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2000,2.202127659574468,2.202127659574468,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2001,1.3710708577517314,1.3710708577517314,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2002,1.2502153316106803,1.2502153316106803,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2003,1.5339678372169347,1.5339678372169347,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2004,2.6041219407471017,2.6041219407471017,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2005,1.989005736137668,1.989005736137668,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2006,2.766200103680664,2.766200103680664,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2007,0.5,0.5,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2008,1.243307086614173,1.243307086614173,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2009,2.106422018348624,2.106422018348624,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2010,3.4327018943170486,3.4327018943170486,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2011,1.738961038961039,1.738961038961039,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2012,2.114656031904288,2.114656031904288,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2013,1.9319727891156464,1.9319727891156464,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2014,2.189683860232945,2.189683860232945,Kaggle_crop_production,both,True
+Visakhapatnam,Dry chillies,Rabi,2015,,1.9328743545611016,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2016,,1.9845360824742269,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2017,,1.3897058823529411,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2018,,1.6945454545454546,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2019,,1.9285714285714288,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2020,,1.4746835443037976,DES_APY,right_only,
+Visakhapatnam,Dry chillies,Rabi,2021,,2.180722891566265,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,1997,0.8336820083682008,0.8336820083682008,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,1998,1.2297650130548303,1.2297650130548303,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,1999,1.2963858685137175,1.2963858685137175,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2000,1.5909978392731627,1.5909978392731627,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2001,1.675002021275367,1.675002021275367,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2002,0.9899941901749404,0.9899941901749404,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2003,1.6159950871557467,1.6159950871557467,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2004,1.689001649384895,1.689001649384895,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2005,1.4740000943307234,1.4740000943307234,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2006,1.9119968217495409,1.9119968217495409,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2007,2.03125,2.03125,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2008,1.6829982491094608,1.6829982491094608,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2009,1.0559995110547469,1.0559995110547469,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2010,1.7443081358975057,1.7443081358975057,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2011,1.5229076297885942,1.5229076297885942,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2012,1.434003930387569,1.434003930387569,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2013,1.7390026055131442,1.7390026055131442,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2014,1.6269986760362565,1.6269986760362565,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Kharif,2015,,2.127645746435154,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2016,,2.2492224540109995,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2017,,2.0869979603896227,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2018,,1.6856556556556557,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2019,,2.3778016041567867,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2020,,2.432273514923774,DES_APY,right_only,
+Visakhapatnam,Rice,Kharif,2021,,2.4709455703239502,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,1997,3.2222222222222223,3.2222222222222223,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,1998,3.710526315789474,3.710526315789474,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,1999,3.5492957746478875,3.5492957746478875,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2000,2.2509262377905017,2.2509262377905017,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2001,2.026976495726496,2.026976495726496,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2002,1.5389546351084813,1.5389546351084813,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2003,1.9719767735420348,1.9719767735420348,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2004,1.4120564669973292,1.4120564669973292,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2005,1.851086103114368,1.851086103114368,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2006,2.027926549349656,2.027926549349656,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2007,2.0,2.0,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2008,1.8999626726390444,1.8999626726390444,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2009,1.516139878950908,1.516139878950908,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2010,1.292068300743597,1.292068300743597,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2011,1.1360336262896449,1.1360336262896449,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2012,2.036068172810147,2.036068172810147,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2013,1.9420032549193669,1.9420032549193669,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2014,2.4940591323570045,2.4940591323570045,Kaggle_crop_production,both,True
+Visakhapatnam,Rice,Rabi,2015,,2.4186046511627906,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2016,,2.1012345679012348,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2017,,2.452947003467063,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2018,,2.594504021447721,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2019,,2.8774203384662296,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2020,,3.4926099495313627,DES_APY,right_only,
+Visakhapatnam,Rice,Rabi,2021,,3.001164483260553,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,1997,3.0,3.0,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,1998,3.0,3.0,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2000,2.760655737704918,2.760655737704918,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2001,3.62280701754386,3.62280701754386,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2002,1.9766666666666663,1.9766666666666663,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2003,4.404255319148936,4.404255319148936,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2004,4.137795275590551,4.137795275590551,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2005,4.1923076923076925,4.1923076923076925,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2006,4.5,4.5,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2008,4.466216216216216,4.466216216216216,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2009,4.795539033457249,4.795539033457249,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2010,3.3190476190476192,3.3190476190476192,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2011,3.804054054054054,3.804054054054054,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2012,4.1345029239766085,4.1345029239766085,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2013,4.848958333333333,4.848958333333333,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2014,5.758620689655173,5.758620689655173,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Kharif,2015,,4.077586206896552,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2016,,5.043290043290043,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2017,,5.602739726027397,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2018,,3.2794117647058822,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2019,,5.45679012345679,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2020,,5.0344827586206895,DES_APY,right_only,
+Vizianagaram,Dry chillies,Kharif,2021,,2.375,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,1997,1.7272727272727273,1.7272727272727273,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,1998,2.096774193548387,2.096774193548387,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2000,2.063096720630967,2.063096720630967,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2001,1.5899188381033746,1.5899188381033746,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2002,1.2141095214602862,1.2141095214602862,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2003,1.2590100913022586,1.2590100913022586,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2004,1.841910060268892,1.841910060268892,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2005,1.1258992805755397,1.1258992805755397,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2006,1.6501860712387029,1.6501860712387029,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2007,1.0,1.0,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2008,1.1512939615129396,1.1512939615129396,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2009,1.3273350471293917,1.3273350471293917,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2010,0.842680262199563,0.842680262199563,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2011,1.5506035283194055,1.5506035283194055,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2012,1.423117709437964,1.423117709437964,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2013,1.1627358490566038,1.1627358490566038,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2014,1.9096313912009515,1.9096313912009515,Kaggle_crop_production,both,True
+Vizianagaram,Dry chillies,Rabi,2015,,1.6917525773195876,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2016,,2.2703751617076326,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2017,,1.4364640883977902,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2018,,0.8823529411764706,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2019,,1.3069908814589666,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2020,,1.7638888888888888,DES_APY,right_only,
+Vizianagaram,Dry chillies,Rabi,2021,,1.8,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,1997,1.4222222222222225,1.4222222222222225,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,1998,2.222556390977444,2.222556390977444,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,1999,1.897688845179105,1.897688845179105,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2000,1.6500034640165655,1.6500034640165655,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2001,1.8780010536614733,1.8780010536614733,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2002,1.2280014894409277,1.2280014894409277,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2003,2.100999135186855,2.100999135186855,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2004,2.3269997204584483,2.3269997204584483,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2005,1.3899995759837178,1.3899995759837178,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2006,2.396996219732316,2.396996219732316,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2007,2.919354838709677,2.919354838709677,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2008,2.3879997518687386,2.3879997518687386,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2009,2.1980009564801533,2.1980009564801533,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2010,2.575128672103888,2.575128672103888,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2011,2.1467637317699264,2.1467637317699264,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2012,2.573997094365925,2.573997094365925,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2013,2.475002516678716,2.475002516678716,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2014,2.6379991445034348,2.6379991445034348,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Kharif,2015,,2.9498290082478373,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2016,,3.0370443107892475,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2017,,2.9719991848379865,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2018,,2.3379698598342373,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2019,,3.2225647297308617,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2020,,2.860715042812244,DES_APY,right_only,
+Vizianagaram,Rice,Kharif,2021,,2.926950387887888,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,1997,3.2,3.2,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,1998,3.6944444444444446,3.6944444444444446,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,1999,3.4977329974811084,3.4977329974811084,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2000,2.7720758206195097,2.7720758206195097,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2001,2.6099896480331264,2.6099896480331264,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2002,2.622895622895623,2.622895622895623,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2003,2.4370150616157007,2.4370150616157007,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2004,1.678902953586498,1.678902953586498,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2005,2.5410666666666666,2.5410666666666666,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2006,1.803,1.803,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2007,2.333333333333333,2.333333333333333,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2008,2.3852507374631267,2.3852507374631267,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2009,2.521042628292153,2.521042628292153,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2010,3.2329749103942653,3.2329749103942653,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2011,2.448051948051948,2.448051948051948,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2012,2.1390134529147984,2.1390134529147984,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2013,2.727987211935526,2.727987211935526,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2014,3.2320328542094456,3.2320328542094456,Kaggle_crop_production,both,True
+Vizianagaram,Rice,Rabi,2015,,2.759519867549669,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2016,,3.04137039431157,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2017,,3.2589589751905303,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2018,,3.2093619749919844,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2019,,3.16336361134049,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2020,,3.130708467045174,DES_APY,right_only,
+Vizianagaram,Rice,Rabi,2021,,3.108614232209738,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2000,2.76,2.76,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2001,3.625,3.625,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2002,1.9545454545454544,1.9545454545454544,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2003,4.4,4.4,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2004,4.142857142857143,4.142857142857143,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2005,4.173913043478261,4.173913043478261,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2006,4.5,4.5,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2008,4.475,4.475,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Kharif,2015,,4.080282594733462,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2016,,4.307692307692308,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2017,,5.60655737704918,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2018,,3.333333333333333,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2019,,1.535483870967742,DES_APY,right_only,
+West Godavari,Dry chillies,Kharif,2021,,1.6440677966101696,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,1997,1.849056603773585,1.849056603773585,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,1998,1.8771929824561404,1.8771929824561404,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2000,1.46798418972332,1.46798418972332,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2001,1.4441052137153594,1.4441052137153594,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2002,1.3429134967596503,1.3429134967596503,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2003,1.2121049812533475,1.2121049812533475,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2004,1.726151614073268,1.726151614073268,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2005,1.3159429682436812,1.3159429682436812,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2006,1.16101152368758,1.16101152368758,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2007,2.0,2.0,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2008,2.3301601038511466,2.3301601038511466,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2009,1.8122646584185045,1.8122646584185045,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2010,2.800982800982801,2.800982800982801,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2011,2.274876305662452,2.274876305662452,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2012,2.358768406961178,2.358768406961178,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2013,2.0693877551020408,2.0693877551020408,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2014,3.734029730815589,3.734029730815589,Kaggle_crop_production,both,True
+West Godavari,Dry chillies,Rabi,2015,,2.9259431765253843,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2016,,3.837142857142857,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2017,,3.414768806073154,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2018,,2.4927314460596786,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2019,,2.979108635097493,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2020,,3.610328638497653,DES_APY,right_only,
+West Godavari,Dry chillies,Rabi,2021,,3.0314769975786926,DES_APY,right_only,
+West Godavari,Rice,Kharif,1997,2.5501618122977345,2.5501618122977345,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,1998,2.467175572519084,2.467175572519084,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,1999,2.5663932185874803,2.5663932185874803,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2000,2.91100069255884,2.91100069255884,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2001,2.5889996408045977,2.5889996408045977,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2002,3.072000522013106,3.072000522013106,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2003,3.4989988589144616,3.4989988589144616,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2004,3.4479988535631665,3.4479988535631665,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2005,1.8770003273890523,1.8770003273890523,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2006,2.7809987114453016,2.7809987114453016,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2007,3.248031496062992,3.248031496062992,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2008,3.047998778597266,3.047998778597266,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2009,3.101001939996336,3.101001939996336,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2010,2.181559807454313,2.181559807454313,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2011,3.1808162619763096,3.1808162619763096,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2012,1.9890006259471569,1.9890006259471569,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2013,2.1690003161450275,2.1690003161450275,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2014,3.168000864024193,3.168000864024193,Kaggle_crop_production,both,True
+West Godavari,Rice,Kharif,2015,,3.1757081028254306,DES_APY,right_only,
+West Godavari,Rice,Kharif,2016,,3.5532811924518493,DES_APY,right_only,
+West Godavari,Rice,Kharif,2017,,3.560998412418416,DES_APY,right_only,
+West Godavari,Rice,Kharif,2018,,3.779023906577063,DES_APY,right_only,
+West Godavari,Rice,Kharif,2019,,3.791312756798189,DES_APY,right_only,
+West Godavari,Rice,Kharif,2020,,2.5624482080546835,DES_APY,right_only,
+West Godavari,Rice,Kharif,2021,,3.042677375447326,DES_APY,right_only,
+West Godavari,Rice,Rabi,1997,3.502582644628099,3.502582644628099,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,1998,4.37004632012352,4.37004632012352,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,1999,4.038380986363425,4.038380986363425,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2000,4.319001428830171,4.319001428830171,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2001,4.6819981199080845,4.6819981199080845,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2002,4.326998308761979,4.326998308761979,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2003,4.871999011141513,4.871999011141513,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2004,4.593999806555493,4.593999806555493,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2005,4.6099991168693535,4.6099991168693535,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2006,4.635002436389059,4.635002436389059,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2007,4.239583333333333,4.239583333333333,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2008,4.214000020511348,4.214000020511348,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2009,3.931999308496845,3.931999308496845,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2010,4.6489975994290536,4.6489975994290536,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2011,4.406002315433253,4.406002315433253,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2012,4.488000489775928,4.488000489775928,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2013,4.555001303940118,4.555001303940118,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2014,5.011000444291973,5.011000444291973,Kaggle_crop_production,both,True
+West Godavari,Rice,Rabi,2015,,4.7573339900800695,DES_APY,right_only,
+West Godavari,Rice,Rabi,2016,,5.017334218922349,DES_APY,right_only,
+West Godavari,Rice,Rabi,2017,,5.324997146513039,DES_APY,right_only,
+West Godavari,Rice,Rabi,2018,,5.219997411033703,DES_APY,right_only,
+West Godavari,Rice,Rabi,2019,,5.394663525254012,DES_APY,right_only,
+West Godavari,Rice,Rabi,2020,,5.458663996896917,DES_APY,right_only,
+West Godavari,Rice,Rabi,2021,,5.299999500192426,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,1997,1.3333333333333333,1.3333333333333333,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,1998,1.5319148936170213,1.5319148936170213,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2000,1.4759099516095098,1.4759099516095098,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2001,1.446993670886076,1.446993670886076,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2002,1.5248762698619431,1.5248762698619431,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2003,2.461133839859732,2.461133839859732,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2004,2.180108991825613,2.180108991825613,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2005,1.8700665188470067,1.8700665188470067,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2006,2.672117400419287,2.672117400419287,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2007,1.6666666666666667,1.6666666666666667,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2008,1.773780975219824,1.773780975219824,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2009,3.068820224719101,3.068820224719101,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2010,2.7768924302788847,2.7768924302788847,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2011,4.001602564102564,4.001602564102564,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2012,4.735343383584589,4.735343383584589,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2013,3.6273932253313697,3.6273932253313697,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2014,5.0,5.0,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Kharif,2015,,4.549867608120035,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2016,,8.290780141843971,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2017,,5.733238231098431,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2018,,4.582022471910112,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2019,,7.214186369958275,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2020,,1.4186584425597533,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Kharif,2021,,3.123209169054441,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,1997,1.0,1.0,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,1998,1.6666666666666667,1.6666666666666667,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2000,1.1433447098976108,1.1433447098976108,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2001,1.5574572127139363,1.5574572127139363,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2002,1.9297752808988764,1.9297752808988764,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2003,2.089171974522293,2.089171974522293,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2004,4.862944162436548,4.862944162436548,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2005,3.688034188034188,3.688034188034188,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2006,3.731397459165154,3.731397459165154,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2008,2.0545454545454547,2.0545454545454547,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2009,3.35,3.35,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2010,2.0,2.0,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2011,1.2777777777777777,1.2777777777777777,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2012,2.25,2.25,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2013,1.9871794871794872,1.9871794871794872,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2014,3.2,3.2,Kaggle_crop_production,both,True
+YSR Kadapa,Dry chillies,Rabi,2015,,2.7517241379310344,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2016,,2.246575342465753,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2017,,2.883838383838384,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2018,,2.962121212121212,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2019,,3.2,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2020,,4.361319340329835,DES_APY,right_only,
+YSR Kadapa,Dry chillies,Rabi,2021,,1.6666666666666667,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,1997,1.6247379454926625,1.6247379454926625,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,1998,2.8682432432432434,2.8682432432432434,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,1999,2.454849132030009,2.454849132030009,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2000,2.8159968218234788,2.8159968218234788,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2001,2.535009681302004,2.535009681302004,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2002,2.0549950832210366,2.0549950832210366,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2003,2.5700034252440487,2.5700034252440487,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2004,3.1879953975965227,3.1879953975965227,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2005,1.8840108876986563,1.8840108876986563,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2006,2.732008208456619,2.732008208456619,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2007,3.088888888888889,3.088888888888889,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2008,1.7370025705916343,1.7370025705916343,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2009,2.933006504778437,2.933006504778437,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2010,1.511988002624426,1.511988002624426,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2011,2.9850074011418903,2.9850074011418903,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2012,2.549012299664555,2.549012299664555,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2013,2.876007187989102,2.876007187989102,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2014,3.6949957269015288,3.6949957269015288,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Kharif,2015,,2.7026577181208054,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2016,,3.3060061277822834,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2017,,2.2950157893023406,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2018,,3.247329730283548,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2019,,3.0559928936808896,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2020,,1.908673191952148,DES_APY,right_only,
+YSR Kadapa,Rice,Kharif,2021,,1.6726690446055306,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,1997,2.1307692307692307,2.1307692307692307,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,1998,2.447058823529412,2.447058823529412,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,1999,1.8923550087873464,1.8923550087873464,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2000,0.8260166980877997,0.8260166980877997,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2001,2.616005326231691,2.616005326231691,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2002,1.787025969792459,1.787025969792459,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2003,2.232005201077366,2.232005201077366,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2004,2.0080857795746176,2.0080857795746176,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2005,2.6320233995376703,2.6320233995376703,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2006,2.193916349809886,2.193916349809886,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2007,2.647058823529412,2.647058823529412,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2008,2.7730296311227574,2.7730296311227574,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2009,2.649992244454785,2.649992244454785,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2010,2.869988847801843,2.869988847801843,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2011,2.6489554950045413,2.6489554950045413,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2012,2.9160733222239053,2.9160733222239053,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2013,2.687015238616662,2.687015238616662,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2014,2.7091199149162457,2.7091199149162457,Kaggle_crop_production,both,True
+YSR Kadapa,Rice,Rabi,2015,,3.3639892781218226,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2016,,3.180104359535432,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2017,,2.854999587832825,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2018,,3.0786880423591705,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2019,,3.252019209779524,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2020,,3.318024522578716,DES_APY,right_only,
+YSR Kadapa,Rice,Rabi,2021,,2.943342776203966,DES_APY,right_only,

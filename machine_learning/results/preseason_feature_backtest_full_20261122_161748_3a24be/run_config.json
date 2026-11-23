@@ -1,0 +1,111 @@
+{
+  "mode": "full",
+  "datasets": {
+    "kaggle_only": "C:\\AgriScope\\data\\processed\\preseason_variants\\kaggle_only_1997_2014_preseason_all_features.csv",
+    "kaggle_plus_des": "C:\\AgriScope\\data\\processed\\preseason_variants\\kaggle_plus_des_1997_2021_preseason_all_features.csv"
+  },
+  "weather_source": "C:\\AgriScope\\data\\processed\\weather_stage_features.csv",
+  "satellite_source_audited_but_excluded": "C:\\AgriScope\\data\\raw\\satellite\\modis_2001_2022\\agriscope_modis_seasonal_features_2001_2022.csv",
+  "soil_source": "C:\\AgriScope\\data\\processed\\soil_district_features.csv",
+  "target": "yield_t_ha",
+  "validation_years": [
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+  ],
+  "test_start_year": 2011,
+  "forecast_cutoffs": {
+    "Kharif": "June 1",
+    "Rabi": "November 1",
+    "basis": "User-selected season-start cutoff; crop-specific sowing dates not provided."
+  },
+  "feature_sets": {
+    "prior_yield_lags_only": [
+      "yield_lag1",
+      "yield_lag2",
+      "yield_roll3"
+    ],
+    "verified_weather_soil_only": [
+      "pre_weather_rainfall_mm_sum_early",
+      "pre_weather_rainfall_mm_sum_vegetative",
+      "pre_weather_solar_mj_m2_sum_early",
+      "pre_weather_solar_mj_m2_sum_vegetative",
+      "pre_weather_t2m_mean_c_early",
+      "pre_weather_t2m_mean_c_vegetative",
+      "pre_weather_tmin_mean_c_early",
+      "pre_weather_tmin_mean_c_vegetative",
+      "pre_weather_tmax_mean_c_early",
+      "pre_weather_tmax_mean_c_vegetative",
+      "clay_0_5cm_pct",
+      "clay_15_30cm_pct",
+      "clay_5_15cm_pct",
+      "phh2o_0_5cm_ph",
+      "phh2o_15_30cm_ph",
+      "phh2o_5_15cm_ph",
+      "sand_0_5cm_pct",
+      "sand_15_30cm_pct",
+      "sand_5_15cm_pct",
+      "silt_0_5cm_pct",
+      "silt_15_30cm_pct",
+      "silt_5_15cm_pct",
+      "soc_0_5cm_g_kg",
+      "soc_15_30cm_g_kg",
+      "soc_5_15cm_g_kg"
+    ],
+    "prior_yield_lags_plus_weather_soil": [
+      "yield_lag1",
+      "yield_lag2",
+      "yield_roll3",
+      "pre_weather_rainfall_mm_sum_early",
+      "pre_weather_rainfall_mm_sum_vegetative",
+      "pre_weather_solar_mj_m2_sum_early",
+      "pre_weather_solar_mj_m2_sum_vegetative",
+      "pre_weather_t2m_mean_c_early",
+      "pre_weather_t2m_mean_c_vegetative",
+      "pre_weather_tmin_mean_c_early",
+      "pre_weather_tmin_mean_c_vegetative",
+      "pre_weather_tmax_mean_c_early",
+      "pre_weather_tmax_mean_c_vegetative",
+      "clay_0_5cm_pct",
+      "clay_15_30cm_pct",
+      "clay_5_15cm_pct",
+      "phh2o_0_5cm_ph",
+      "phh2o_15_30cm_ph",
+      "phh2o_5_15cm_ph",
+      "sand_0_5cm_pct",
+      "sand_15_30cm_pct",
+      "sand_5_15cm_pct",
+      "silt_0_5cm_pct",
+      "silt_15_30cm_pct",
+      "silt_5_15cm_pct",
+      "soc_0_5cm_g_kg",
+      "soc_15_30cm_g_kg",
+      "soc_5_15cm_g_kg"
+    ]
+  },
+  "excluded_features": {
+    "satellite": "Previous-year source values match, but stage date bounds and processing code are absent.",
+    "pre_weather_valid_days_*": "Coverage metadata, not a physical weather variable.",
+    "area_ha/production_tonnes": "Target-year outcome leakage.",
+    "target_source": "Reporting metadata only.",
+    "unreviewed_columns": "Not admitted as predictors."
+  },
+  "models": [
+    "Ridge_a1",
+    "Ridge_a10",
+    "Ridge_a50",
+    "ElasticNet_a01",
+    "ExtraTrees",
+    "HistGradientBoosting",
+    "CatBoost"
+  ],
+  "ensemble_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "selection": "Validation mean annual MAE only; final backtest years are not used to select."
+}

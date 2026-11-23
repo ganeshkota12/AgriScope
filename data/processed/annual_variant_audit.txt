@@ -1,0 +1,16 @@
+Annual Kharif + Rabi variant audit
+Annual yield = (Kharif production + Rabi production) / (Kharif area + Rabi area).
+Annual satellite early/vegetative features: average of Kharif and Rabi.
+Annual rainfall and solar features: sums across Kharif and Rabi.
+Annual temperature features: valid-day-weighted means across seasons.
+Annual lag: previous year's derived annual yield.
+Missing annual lags: imputed using crop-specific training-period medians.
+
+              annual_records  lag_values_imputed
+crop                                            
+Dry chillies             239                  16
+Rice                     273                   0
+
+Annual rows: 512
+Mixed rows: 1569
+Missing annual predictors: 0
