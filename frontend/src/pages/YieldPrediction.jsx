@@ -519,7 +519,14 @@ export default function YieldPrediction() {
                             <div className="yp-fields">
                                 {FIELDS.map((field) => (
                                     <label className="yp-field" key={field}>
-                                        <span>{field === "year" ? "Year" : titleCase(field)}</span>
+                                        <span>
+                                            {field === "year" ? "Year" : titleCase(field)}
+                                            {field === "district" && form.crop === "Rice" && (
+                                                <small style={{ fontSize: "11px", color: "#1F4D32", fontWeight: 500, marginLeft: "4px" }}>
+                                                    (4 Mask Districts)
+                                                </small>
+                                            )}
+                                        </span>
                                         <select
                                             value={form[field]}
                                             onChange={(event) => change(field, event.target.value)}

@@ -1,0 +1,28 @@
+{
+  "model_name": "Huber Anomaly Decomposition (Separate Seasons)",
+  "scope": "4 Districts (East Godavari, Guntur, Krishna, Kurnool)",
+  "satellite_source": "Landsat C2 L2 extracted via 18-band Rice Masks",
+  "preseason_weather": "Pre-monsoon early rainfall anomaly",
+  "test_years": [
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "test_rows": 32,
+  "R2": 0.5189,
+  "MAE_t_ha": 0.3832,
+  "RMSE_t_ha": 0.4667,
+  "seasons": {
+    "Rabi": {
+      "R2": 0.6047,
+      "MAE_t_ha": 0.2595,
+      "RMSE_t_ha": 0.3182
+    },
+    "Kharif": {
+      "R2": 0.2824,
+      "MAE_t_ha": 0.5069,
+      "RMSE_t_ha": 0.5783
+    }
+  }
+}

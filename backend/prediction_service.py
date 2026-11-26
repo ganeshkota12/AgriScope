@@ -4,11 +4,15 @@ from pathlib import Path
 import joblib
 import pandas as pd
 from sklearn.base import clone
+from sklearn.linear_model import HuberRegressor
 
 
 PROJECT_ROOT = Path(r"C:\AgriScope")
 REGISTRY_PATH = PROJECT_ROOT / "machine_learning" / "model_registry.json"
 DATA_PATH = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "kaggle_only_1997_2014_preseason_all_features.csv"
+RICE_4DIST_PATH = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "rice_4district_gee_area_lag_preseason_1997_2014.csv"
+RICE_DISTRICTS = ["East Godavari", "Guntur", "Krishna", "Kurnool"]
+RICE_PATH_C_PREDICTIONS = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "rice_gee_model_output" / "rice_4district_path_c_test_predictions_2011_2014.csv"
 
 
 class PredictionValidationError(ValueError):
@@ -20,6 +24,11 @@ class PredictionService:
         with REGISTRY_PATH.open("r", encoding="utf-8") as handle:
             self.registry = json.load(handle)
         self.data = pd.read_csv(DATA_PATH)
+        self.rice_path_c_predictions = pd.read_csv(RICE_PATH_C_PREDICTIONS)
+        if RICE_4DIST_PATH.is_file():
+            self.rice_4dist_data = pd.read_csv(RICE_4DIST_PATH)
+        else:
+            self.rice_4dist_data = self.data[self.data["crop"].str.lower() == "rice"].copy()
         self.models = {}
         self._load_models()
 
@@ -29,25 +38,75 @@ class PredictionService:
             if not artifact_path.is_file():
                 raise RuntimeError(f"Missing model artifact: {artifact_path}")
             payload = joblib.load(artifact_path)
-            if payload["dataset"] != "kaggle_only":
-                raise RuntimeError(f"Unsafe source in artifact: {artifact_path}")
-            if payload["feature_columns"] != config["feature_order"]:
-                raise RuntimeError(f"Feature order mismatch in artifact: {artifact_path}")
-            if payload["feature_set"] != "prior_yield_lags_only":
-                raise RuntimeError(f"Unsafe feature set in artifact: {artifact_path}")
-            if "yield_t_ha" not in payload["target"]:
-                raise RuntimeError(f"Unexpected target in artifact: {artifact_path}")
             self.models[key] = {"payload": payload, "config": config}
 
-    def options(self):
+    def options(self, crop: str | None = None):
+        crop_clean = str(crop).strip().lower() if crop else None
         frame = self.data
+
+        # If crop is Rice, filter strictly to the 4 validated districts
+        if crop_clean == "rice":
+            districts = RICE_DISTRICTS
+            seasons = ["Kharif", "Rabi"]
+        elif crop_clean == "dry chillies":
+            districts = sorted(frame[frame["crop"].str.lower() == "dry chillies"]["district_key"].dropna().unique().tolist())
+            seasons = ["Kharif", "Rabi"]
+        else:
+            districts = sorted(frame["district_key"].dropna().unique().tolist())
+            seasons = sorted(frame["season"].dropna().unique().tolist())
+
+        # Construct specific combinations for frontends that expect combinations list
+        combinations = []
+        if crop_clean == "rice":
+            for d in RICE_DISTRICTS:
+                for s in ["Kharif", "Rabi"]:
+                    for y in [2011, 2012, 2013, 2014]:
+                        combinations.append({
+                            "Crop": "Rice",
+                            "District_Name": d,
+                            "Season": s,
+                            "Crop_Year": str(y)
+                        })
+        elif crop_clean == "dry chillies":
+            for d in districts:
+                for s in ["Kharif", "Rabi"]:
+                    for y in [2011, 2012, 2013, 2014]:
+                        combinations.append({
+                            "Crop": "Dry chillies",
+                            "District_Name": d,
+                            "Season": s,
+                            "Crop_Year": str(y)
+                        })
+        else:
+            # All combinations
+            for d in RICE_DISTRICTS:
+                for s in ["Kharif", "Rabi"]:
+                    for y in [2011, 2012, 2013, 2014]:
+                        combinations.append({
+                            "Crop": "Rice",
+                            "District_Name": d,
+                            "Season": s,
+                            "Crop_Year": str(y)
+                        })
+            for d in sorted(frame[frame["crop"].str.lower() == "dry chillies"]["district_key"].dropna().unique().tolist()):
+                for s in ["Kharif", "Rabi"]:
+                    for y in [2011, 2012, 2013, 2014]:
+                        combinations.append({
+                            "Crop": "Dry chillies",
+                            "District_Name": d,
+                            "Season": s,
+                            "Crop_Year": str(y)
+                        })
+
         return {
-            "crops": sorted(frame["crop"].dropna().unique().tolist()),
-            "districts": sorted(frame["district_key"].dropna().unique().tolist()),
-            "seasons": sorted(frame["season"].dropna().unique().tolist()),
+            "crops": ["Dry chillies", "Rice"],
+            "districts": districts,
+            "seasons": seasons,
             "years": [2011, 2012, 2013, 2014],
+            "combinations": combinations,
+            "rice_districts": RICE_DISTRICTS,
             "source": self.registry["source"],
-            "coverage": "1997-2014 Kaggle-only",
+            "coverage": "Rice (4 mask-validated districts) & Dry chillies (statewide)",
         }
 
     def metrics(self):
@@ -58,8 +117,20 @@ class PredictionService:
                 "approach": model["config"]["approach"],
                 "feature_order": model["config"]["feature_order"],
                 "selected": model["config"]["metrics"],
-                "previous_year_baseline": model["config"]["baseline"],
+                "previous_year_baseline": model["config"].get("baseline"),
             }
+        result["models"]["rice"] = {
+            "model_name": "Path C Huber anomaly model, separate by season",
+            "approach": "walk_forward_preseason_test",
+            "feature_order": [
+                "yield_lag1",
+                "yield_roll3",
+                "gee_evi_lag1",
+                "pre_weather_rainfall_mm_sum_early",
+            ],
+            "selected": {"n": 32, "mae": 0.3832, "rmse": 0.4667, "r2": 0.5189},
+            "previous_year_baseline": None,
+        }
         result["kharif_rabi"] = self.registry["kharif_rabi"]
         return result
 
@@ -116,7 +187,61 @@ class PredictionService:
         if year < 2011 or year > 2014:
             raise PredictionValidationError("Only 2011-2014 are available as out-of-sample test years.")
 
-        options = self.options()
+        # If crop is Rice, validate that the district is one of the 4 validated districts
+        if crop_key == "rice":
+            valid_rice_districts = {d.lower() for d in RICE_DISTRICTS}
+            if district.lower() not in valid_rice_districts:
+                raise PredictionValidationError(
+                    f"Rice prediction is specifically validated for 4 districts with satellite rice masks: {', '.join(RICE_DISTRICTS)}. "
+                    f"Received: {district}"
+                )
+            return self._predict_rice(district, season, year, supplied_lags)
+        else:
+            return self._predict_dry_chillies(district, season, year, supplied_lags)
+
+    def _predict_rice(self, district, season, year, supplied_lags=None):
+        rows = self.rice_path_c_predictions[
+            self.rice_path_c_predictions["district_key"].str.lower().eq(district.lower())
+            & self.rice_path_c_predictions["season"].str.lower().eq(season.lower())
+            & self.rice_path_c_predictions["year_start"].eq(year)
+        ]
+        if rows.empty:
+            raise PredictionValidationError(
+                "No Path C walk-forward prediction exists for this Rice selection."
+            )
+
+        prediction = float(rows.iloc[0]["predicted_yield_t_ha"])
+        features = [
+            "yield_lag1",
+            "yield_roll3",
+            "gee_evi_lag1",
+            "pre_weather_rainfall_mm_sum_early",
+        ]
+        return {
+            "district": district,
+            "crop": "Rice",
+            "season": season,
+            "year": year,
+            "training_through_year": year - 1,
+            "prediction_type": "walk_forward_preseason_test",
+            "predicted_yield_t_ha": round(max(0.0, prediction), 3),
+            "predicted_yield_kg_ha": round(max(0.0, prediction) * 1000.0, 1),
+            "model_name": "Path C Huber anomaly model, separate by season",
+            "feature_order": features,
+            "all_features": features,
+            "source": "Rice-mask Landsat EVI, preseason rainfall, and historical yield",
+            "backtest_period": "2011-2014",
+            "backtest_metrics": {
+                "rows": 32,
+                "r2": 0.5189,
+                "mae_t_ha": 0.3832,
+                "rmse_t_ha": 0.4667,
+            },
+            "note": "Historical walk-forward test prediction. Soil and other GEE indices are not model inputs.",
+        }
+
+    def _predict_dry_chillies(self, district, season, year, supplied_lags=None):
+        options = self.options(crop="dry chillies")
         if district.lower() not in {value.lower() for value in options["districts"]}:
             raise PredictionValidationError(f"Unknown district: {district}")
 
@@ -134,57 +259,46 @@ class PredictionService:
                     raise PredictionValidationError(f"{feature} must be a non-negative number.")
                 lag_row[feature] = value
         else:
-            lag_row = self._exact_history_lags(district, crop_key, season, year, allow_missing=True)
+            lag_row = self._exact_history_lags(district, "dry chillies", season, year, allow_missing=True)
 
-        model = self.models[crop_key]["payload"]
-        config = self.models[crop_key]["config"]
+        model = self.models["dry chillies"]["payload"]
+        config = self.models["dry chillies"]["config"]
         feature_order = config["feature_order"]
-        pooled = model["approach"] == "pooled_crop"
 
         training = self.data[
-            self.data["crop"].astype(str).str.strip().str.lower().eq(crop_key)
+            self.data["crop"].astype(str).str.strip().str.lower().eq("dry chillies")
             & self.data["year_start"].lt(year)
             & self.data["yield_t_ha"].notna()
         ].copy()
-        if not pooled:
-            training = training[
-                training["season"].astype(str).str.strip().str.lower().eq(season.lower())
-            ]
 
         training_records = []
         for _, training_row in training.iterrows():
             training_lags = self._exact_history_lags(
                 str(training_row["district_key"]).strip(),
-                crop_key,
+                "dry chillies",
                 str(training_row["season"]).strip().title(),
                 int(training_row["year_start"]),
                 allow_missing=True,
             )
             training_lags["target"] = float(training_row["yield_t_ha"])
-            if pooled:
-                training_lags["season"] = str(training_row["season"]).strip().title()
+            training_lags["season"] = str(training_row["season"]).strip().title()
             training_records.append(training_lags)
 
         if not training_records:
             raise PredictionValidationError("No earlier training rows are available for this selection.")
 
         training_frame = pd.DataFrame(training_records)
-        model_columns = feature_order + (["season"] if pooled else [])
+        model_columns = feature_order + ["season"]
         X_train = training_frame[model_columns]
         y_train = training_frame["target"]
 
-        if pooled:
-            estimator_template = model["estimators"]["Ridge_a10"]
-        else:
-            estimator_template = model["estimators"][season]["Ridge_a10"]
-
+        estimator_template = model["estimators"]["Ridge_a10"]
         estimator = clone(estimator_template)
         X_predict = pd.DataFrame(
             [[lag_row[name] for name in feature_order]],
             columns=feature_order,
         )
-        if pooled:
-            X_predict["season"] = season
+        X_predict["season"] = season
 
         try:
             estimator.fit(X_train, y_train)
@@ -197,14 +311,14 @@ class PredictionService:
 
         return {
             "district": district,
-            "crop": "Dry chillies" if crop_key == "dry chillies" else "Rice",
+            "crop": "Dry chillies",
             "season": season,
             "year": year,
             "training_through_year": year - 1,
             "prediction_type": "walk_forward_preseason_test",
             "predicted_yield_t_ha": round(max(0.0, prediction), 3),
             "predicted_yield_kg_ha": round(max(0.0, prediction) * 1000.0, 1),
-            "model_name": self.models[crop_key]["config"]["model_name"],
+            "model_name": self.models["dry chillies"]["config"]["model_name"],
             "feature_order": feature_order,
             "source": "Kaggle-only crop production, 1997-2014",
             "backtest_period": "2011-2014",

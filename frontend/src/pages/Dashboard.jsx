@@ -1,4 +1,4 @@
-﻿import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AiLanguageSwitch, useAiLanguage } from "./AiLanguage.jsx";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -61,7 +61,7 @@ const ALLOWED_SEASONS = ["kharif", "rabi"];
 const CHAT_STORAGE_KEY = "agriscope-dashboard-chat";
 // Only the analyzed selection is stored; its data is re-read from the server.
 const ANALYSIS_STORAGE_KEY = "agriscope-dashboard-analysis";
-const INSIGHTS_STORAGE_KEY = "agriscope-dashboard-insights";
+const INSIGHTS_STORAGE_KEY = "agriscope-dashboard-insights-v2";
 const CHAT_HISTORY_TURNS = 6;
 const CHAT_HISTORY_CHARS = 2000;
 const CHAT_STORED_MESSAGES = 40;
@@ -1694,7 +1694,7 @@ function ClimateSimulatorSection({ district, crop, season }) {
                     <span className="as-pill as-pill-amber">Interactive Simulation Sandbox</span>
                     <h2 id="as-climate-sim">Climate Stress & What-If Scenario Simulator</h2>
                     <p className="as-sec-sub">
-                        Adjust precipitation & heat stress sliders to simulate yield impact for <strong>{displayDistrict(targetDistrict)}</strong> ({targetCrop}).
+                        Adjust the sliders to find the closest historical weather match for <strong>{displayDistrict(targetDistrict)}</strong> ({targetCrop}). The displayed yield is observed for that analog year, not a forecast.
                     </p>
                 </div>
             </div>
@@ -1756,7 +1756,7 @@ function ClimateSimulatorSection({ district, crop, season }) {
 
                 <div className="as-sim-output as-card">
                     {loading && !result ? (
-                        <div className="as-loading-line"><Spinner /> Simulating yield...</div>
+                        <div className="as-loading-line"><Spinner /> Finding the closest historical weather match...</div>
                     ) : result ? (
                         <div className="as-sim-result">
                             <div className="as-sim-header">
@@ -1771,24 +1771,24 @@ function ClimateSimulatorSection({ district, crop, season }) {
 
                             <div className="as-sim-hero-stat">
                                 <div className="as-stat-box">
-                                    <small>Baseline Yield</small>
+                                    <small>Historical Average</small>
                                     <span>{fmt(result.baseline_yield_kg_ha, 0)} kg/ha</span>
                                 </div>
                                 <div className="as-sim-arrow">&rarr;</div>
                                 <div className="as-stat-box is-projected">
-                                    <small>Projected Yield</small>
+                                    <small>Closest Analog ({result.analog_year})</small>
                                     <span style={{ color: result.status_color }}>
                                         {fmt(result.simulated_yield_kg_ha, 0)} kg/ha
                                     </span>
                                 </div>
-                                <div className="as-sim-shift" style={{ color: result.percent_change >= 0 ? "#2f6b45" : "#b93434" }}>
+                                <div className="as-sim-shift" style={{ color: result.yield_change_kg_ha >= 0 ? "#2f6b45" : "#b93434" }}>
                                     <b>{result.percent_change > 0 ? `+${result.percent_change}%` : `${result.percent_change}%`}</b>
-                                    <small>({result.yield_change_kg_ha > 0 ? `+${fmt(result.yield_change_kg_ha, 0)}` : fmt(result.yield_change_kg_ha, 0)} kg/ha)</small>
+                                    <small>vs historical average</small>
                                 </div>
                             </div>
 
                             <div className="as-mitigation-box">
-                                <strong>Recommended Action & Risk Mitigation:</strong>
+                                <strong>Historical Analog & Field Guidance:</strong>
                                 <p>{result.mitigation_advice}</p>
                             </div>
                         </div>
@@ -2115,25 +2115,27 @@ function SkeletonGrid({ count }) {
 }
 
 function InsightCard({ item, number }) {
+    const value = typeof item === "string" ? { title: "Insight", data: item } : (item ?? {});
+    const title = clean(value.title) || "Insight";
+    const fact = clean(value.data ?? value.body ?? value.insight);
+    const meaning = clean(value.meaning);
     return (
         <article className="as-ai-card">
             <div className="as-ai-head">
-                <span className="as-ai-num" aria-hidden="true">
-                    #{number}
-                </span>
-                <span className="as-ai-badge">{item.title}</span>
+                <span className="as-ai-num" aria-hidden="true">#{number}</span>
+                <span className="as-ai-badge">{title}</span>
             </div>
             <div className="as-ai-part as-ai-data">
                 <span className="as-ai-sublabel">Data Fact:</span>
-                <p>{item.data}</p>
+                <p>{fact || "No insight text was returned. Regenerate the insights to try again."}</p>
             </div>
-            {item.meaning && (
+            {meaning && (
                 <div className="as-ai-part as-ai-meaning">
                     <span className="as-ai-sublabel">Practical Meaning:</span>
-                    <p>{item.meaning}</p>
+                    <p>{meaning}</p>
                 </div>
             )}
-            {item.figures_check === "unverified" && (
+            {value.figures_check === "unverified" && (
                 <p className="as-warn">Please verify figures against historical data tables.</p>
             )}
         </article>
@@ -2141,28 +2143,29 @@ function InsightCard({ item, number }) {
 }
 
 function SuggestionCard({ item, number }) {
+    const value = typeof item === "string" ? { title: "Suggestion", action: item } : (item ?? {});
+    const title = clean(value.title) || "Suggestion";
+    const action = clean(value.action ?? value.recommendation ?? value.text);
+    const why = clean(value.why);
     return (
         <article className="as-ai-card">
             <div className="as-ai-head">
-                <span className="as-ai-num" aria-hidden="true">
-                    #{number}
-                </span>
-                <span className="as-ai-badge as-ai-badge-action">{item.title}</span>
+                <span className="as-ai-num" aria-hidden="true">#{number}</span>
+                <span className="as-ai-badge as-ai-badge-action">{title}</span>
             </div>
             <div className="as-ai-part as-ai-data">
                 <span className="as-ai-sublabel">Recommended Action:</span>
-                <p className="as-ai-action">{item.action}</p>
+                <p className="as-ai-action">{action || "No suggestion text was returned. Regenerate the suggestions to try again."}</p>
             </div>
-            {item.why && (
+            {why && (
                 <div className="as-ai-part as-ai-meaning">
                     <span className="as-ai-sublabel">Why this helps:</span>
-                    <p>{item.why}</p>
+                    <p>{why}</p>
                 </div>
             )}
         </article>
     );
 }
-
 function AiState({ status, error, onGenerate, canGenerate, idleText, count }) {
     if (status === "loading") {
         return (

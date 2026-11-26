@@ -21,17 +21,16 @@ def test_year_before_test_window_is_rejected():
         assert "2011-2014" in str(exc)
 
 
-def test_supplied_lags_make_prediction():
+def test_rice_path_c_prediction_lookup():
     service = PredictionService()
     result = service.predict(
-        "Anantapuram",
+        "Guntur",
         "Rice",
         "Kharif",
         2014,
-        supplied_lags={"yield_lag1": 2.0, "yield_lag2": 1.9, "yield_roll3": 2.1},
     )
     assert result["predicted_yield_t_ha"] >= 0
-    assert result["feature_order"] == ["yield_lag1", "yield_lag2", "yield_roll3"]
+    assert result["feature_order"] == ["yield_lag1", "yield_roll3", "gee_evi_lag1", "pre_weather_rainfall_mm_sum_early"]
     assert result["training_through_year"] == 2013
     assert result["prediction_type"] == "walk_forward_preseason_test"
 
