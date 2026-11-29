@@ -4,7 +4,7 @@
 
 The pipeline reads, but never changes, these prepared files:
 
-- `data/processed/preseason_variants/kaggle_only_1997_2014_preseason_all_features.csv`
+- `data/processed/current/current_rice_chilli_data.csv`
 - `data/processed/preseason_variants/kaggle_plus_des_1997_2021_preseason_all_features.csv`
 
 The Kaggle-only file has 885 target rows, with Kaggle targets from 1997 through

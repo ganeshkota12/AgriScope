@@ -4,15 +4,13 @@ from pathlib import Path
 import joblib
 import pandas as pd
 from sklearn.base import clone
-from sklearn.linear_model import HuberRegressor
 
 
 PROJECT_ROOT = Path(r"C:\AgriScope")
 REGISTRY_PATH = PROJECT_ROOT / "machine_learning" / "model_registry.json"
-DATA_PATH = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "kaggle_only_1997_2014_preseason_all_features.csv"
-RICE_4DIST_PATH = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "rice_4district_gee_area_lag_preseason_1997_2014.csv"
+DATA_PATH = PROJECT_ROOT / "data" / "processed" / "current" / "current_rice_chilli_data.csv"
+RICE_4DIST_PATH = PROJECT_ROOT / "data" / "processed" / "mask_rice" / "mask_rice_data.csv"
 RICE_DISTRICTS = ["East Godavari", "Guntur", "Krishna", "Kurnool"]
-RICE_PATH_C_PREDICTIONS = PROJECT_ROOT / "data" / "processed" / "preseason_variants" / "rice_gee_model_output" / "rice_4district_path_c_test_predictions_2011_2014.csv"
 
 
 class PredictionValidationError(ValueError):
@@ -24,11 +22,22 @@ class PredictionService:
         with REGISTRY_PATH.open("r", encoding="utf-8") as handle:
             self.registry = json.load(handle)
         self.data = pd.read_csv(DATA_PATH)
-        self.rice_path_c_predictions = pd.read_csv(RICE_PATH_C_PREDICTIONS)
-        if RICE_4DIST_PATH.is_file():
-            self.rice_4dist_data = pd.read_csv(RICE_4DIST_PATH)
-        else:
-            self.rice_4dist_data = self.data[self.data["crop"].str.lower() == "rice"].copy()
+        rice_gee = pd.read_csv(RICE_4DIST_PATH)
+        rice_weather = self.data[
+            self.data["crop"].astype(str).str.lower().eq("rice")
+            & self.data["district_key"].isin(RICE_DISTRICTS)
+        ].copy()
+        weather_cols = [
+            c for c in rice_weather.columns
+            if c.startswith("pre_weather_") and not c.startswith("prior_year_")
+        ]
+        join_cols = ["district_key", "season", "year_start"]
+        self.rice_4dist_data = rice_gee.merge(
+            rice_weather[join_cols + weather_cols],
+            on=join_cols,
+            how="inner",
+            validate="one_to_one",
+        )
         self.models = {}
         self._load_models()
 
@@ -117,20 +126,14 @@ class PredictionService:
                 "approach": model["config"]["approach"],
                 "feature_order": model["config"]["feature_order"],
                 "selected": model["config"]["metrics"],
+                "prediction_scope_backtest": model["config"].get("prediction_scope_backtest"),
+                "metrics_scope": (
+                    "Statewide Rice test: 13 districts, 104 rows (2011-2014)"
+                    if key == "rice"
+                    else "Dry Chillies test records (2011-2014)"
+                ),
                 "previous_year_baseline": model["config"].get("baseline"),
             }
-        result["models"]["rice"] = {
-            "model_name": "Path C Huber anomaly model, separate by season",
-            "approach": "walk_forward_preseason_test",
-            "feature_order": [
-                "yield_lag1",
-                "yield_roll3",
-                "gee_evi_lag1",
-                "pre_weather_rainfall_mm_sum_early",
-            ],
-            "selected": {"n": 32, "mae": 0.3832, "rmse": 0.4667, "r2": 0.5189},
-            "previous_year_baseline": None,
-        }
         result["kharif_rabi"] = self.registry["kharif_rabi"]
         return result
 
@@ -200,44 +203,47 @@ class PredictionService:
             return self._predict_dry_chillies(district, season, year, supplied_lags)
 
     def _predict_rice(self, district, season, year, supplied_lags=None):
-        rows = self.rice_path_c_predictions[
-            self.rice_path_c_predictions["district_key"].str.lower().eq(district.lower())
-            & self.rice_path_c_predictions["season"].str.lower().eq(season.lower())
-            & self.rice_path_c_predictions["year_start"].eq(year)
+        """Use the saved statewide Ridge artifact; serve Rice only in four districts."""
+        feature_order = self.registry["models"]["rice"]["feature_order"]
+        test_exists = self.data[
+            self.data["crop"].astype(str).str.casefold().eq("rice")
+            & self.data["district_key"].astype(str).str.casefold().eq(district.casefold())
+            & self.data["season"].astype(str).str.casefold().eq(season.casefold())
+            & pd.to_numeric(self.data["year_start"], errors="coerce").eq(year)
         ]
-        if rows.empty:
-            raise PredictionValidationError(
-                "No Path C walk-forward prediction exists for this Rice selection."
-            )
+        if test_exists.empty:
+            raise PredictionValidationError("No observed Rice record exists for this selection.")
 
-        prediction = float(rows.iloc[0]["predicted_yield_t_ha"])
-        features = [
-            "yield_lag1",
-            "yield_roll3",
-            "gee_evi_lag1",
-            "pre_weather_rainfall_mm_sum_early",
-        ]
+        lag_inputs = self._exact_history_lags(district, "rice", season, year)
+        if supplied_lags:
+            for name in feature_order:
+                value = supplied_lags.get(name)
+                if value is not None:
+                    lag_inputs[name] = float(value)
+
+        model = self.models["rice"]["payload"]["estimators"][season]["Ridge_a10"]
+        input_frame = pd.DataFrame([lag_inputs], columns=feature_order)
+        prediction = max(0.0, float(model.predict(input_frame)[0]))
+
         return {
             "district": district,
             "crop": "Rice",
             "season": season,
             "year": year,
-            "training_through_year": year - 1,
-            "prediction_type": "walk_forward_preseason_test",
-            "predicted_yield_t_ha": round(max(0.0, prediction), 3),
-            "predicted_yield_kg_ha": round(max(0.0, prediction) * 1000.0, 1),
-            "model_name": "Path C Huber anomaly model, separate by season",
-            "feature_order": features,
-            "all_features": features,
-            "source": "Rice-mask Landsat EVI, preseason rainfall, and historical yield",
+            "training_through_year": None,
+            "prediction_type": "saved_statewide_ridge_artifact",
+            "predicted_yield_t_ha": round(prediction, 3),
+            "predicted_yield_kg_ha": round(prediction * 1000.0, 1),
+            "model_name": "Ridge alpha=10, separate Kharif/Rabi models (trained on statewide Rice records)",
+            "feature_order": feature_order,
+            "all_features": feature_order,
+            "training_district_count": 13,
+            "prediction_scope": "Rice options remain limited to East Godavari, Guntur, Krishna, and Kurnool.",
+            "source": "Kaggle Rice yields across Andhra Pradesh districts; exact prior-yield lags.",
             "backtest_period": "2011-2014",
-            "backtest_metrics": {
-                "rows": 32,
-                "r2": 0.5189,
-                "mae_t_ha": 0.3832,
-                "rmse_t_ha": 0.4667,
-            },
-            "note": "Historical walk-forward test prediction. Soil and other GEE indices are not model inputs.",
+            "backtest_metrics": self.registry["models"]["rice"]["metrics"],
+            "backtest_metrics_scope": "Statewide Rice test: 13 districts, 104 rows; this is not a four-district-only score.",
+            "note": "Uses the saved Ridge alpha=10 artifact trained on statewide Rice data. The Rice prediction options remain limited to the four Rice-mask districts.",
         }
 
     def _predict_dry_chillies(self, district, season, year, supplied_lags=None):

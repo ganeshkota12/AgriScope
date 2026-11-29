@@ -21,7 +21,7 @@ def test_year_before_test_window_is_rejected():
         assert "2011-2014" in str(exc)
 
 
-def test_rice_path_c_prediction_lookup():
+def test_rice_uses_saved_statewide_ridge_and_serves_only_mask_districts():
     service = PredictionService()
     result = service.predict(
         "Guntur",
@@ -30,9 +30,23 @@ def test_rice_path_c_prediction_lookup():
         2014,
     )
     assert result["predicted_yield_t_ha"] >= 0
-    assert result["feature_order"] == ["yield_lag1", "yield_roll3", "gee_evi_lag1", "pre_weather_rainfall_mm_sum_early"]
-    assert result["training_through_year"] == 2013
-    assert result["prediction_type"] == "walk_forward_preseason_test"
+    assert result["feature_order"] == ["yield_lag1", "yield_lag2", "yield_roll3"]
+    assert result["training_through_year"] is None
+    assert result["prediction_type"] == "saved_statewide_ridge_artifact"
+    assert result["training_district_count"] == 13
+    assert result["backtest_metrics"]["r2"] == 0.752
+    assert result["backtest_metrics_scope"].startswith("Statewide Rice test")
+    assert service.options("Rice")["districts"] == ["East Godavari", "Guntur", "Krishna", "Kurnool"]
+
+
+def test_saved_rice_artifact_predicts_for_all_four_available_districts():
+    service = PredictionService()
+    expected = ["East Godavari", "Guntur", "Krishna", "Kurnool"]
+    assert service.options("Rice")["districts"] == expected
+    for district in expected:
+        result = service.predict(district, "Rice", "Kharif", 2014)
+        assert result["prediction_type"] == "saved_statewide_ridge_artifact"
+        assert result["predicted_yield_t_ha"] >= 0
 
 
 def test_invalid_crop_is_rejected():

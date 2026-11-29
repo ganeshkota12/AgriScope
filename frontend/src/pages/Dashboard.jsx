@@ -61,7 +61,6 @@ const ALLOWED_SEASONS = ["kharif", "rabi"];
 const CHAT_STORAGE_KEY = "agriscope-dashboard-chat";
 // Only the analyzed selection is stored; its data is re-read from the server.
 const ANALYSIS_STORAGE_KEY = "agriscope-dashboard-analysis";
-const INSIGHTS_STORAGE_KEY = "agriscope-dashboard-insights-v2";
 const CHAT_HISTORY_TURNS = 6;
 const CHAT_HISTORY_CHARS = 2000;
 const CHAT_STORED_MESSAGES = 40;
@@ -76,7 +75,6 @@ const STARTER_QUESTIONS = [
 const PENDING_LABELS = {
     chat: "Thinking",
     explain: "Explaining the results",
-    insights: "Looking for patterns and suggestions",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -291,24 +289,6 @@ function saveStoredSelection(selection) {
     }
 }
 
-function loadStoredInsights() {
-    try {
-        const stored = JSON.parse(sessionStorage.getItem(INSIGHTS_STORAGE_KEY) || "null");
-        return stored && stored.key && stored.data ? stored : null;
-    } catch {
-        return null;
-    }
-}
-
-function saveStoredInsights(value) {
-    try {
-        if (value) sessionStorage.setItem(INSIGHTS_STORAGE_KEY, JSON.stringify(value));
-        else sessionStorage.removeItem(INSIGHTS_STORAGE_KEY);
-    } catch {
-        // Not critical: insights are simply generated again.
-    }
-}
-
 async function apiRequest(path, { method = "GET", body, timeoutMs = 30000 } = {}) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -425,6 +405,10 @@ function buildComparison(data, period) {
         trendData,
         weather,
         hasTrend: mapA.size > 0 || mapB.size > 0,
+        measures: {
+            a: data?.measurements?.[nameA] ?? {},
+            b: data?.measurements?.[nameB] ?? {},
+        },
         quality: data?.data_quality ?? {},
     };
 }
@@ -1284,7 +1268,6 @@ function ShareBar({ title, a, b, unit, labelA, labelB }) {
 function ScalePanel({ view }) {
     const [, productionM, areaM] = view.metrics;
     const usable = [productionM.a, productionM.b, areaM.a, areaM.b].every((v) => v !== null && v > 0);
-
     let answer = null;
     let takeaway = null;
     if (usable) {
@@ -1294,20 +1277,19 @@ function ScalePanel({ view }) {
         const areaShare = bigIsA ? areaShareA : 100 - areaShareA;
         const prodShare = bigIsA ? prodShareA : 100 - prodShareA;
         const bigName = bigIsA ? view.labelA : view.labelB;
-        answer = `${bigName} grows more: ${fmt(areaShare, 0)}% of the land and ${fmt(prodShare, 0)}% of the harvest, out of the two districts together.`;
-        takeaway =
-            prodShare > areaShare + 0.5
-                ? `${bigName} gets more harvest from each hectare.`
-                : prodShare < areaShare - 0.5
-                    ? `${bigName} gets less harvest from each hectare.`
-                    : "Both districts get about the same harvest from each hectare.";
+        answer = `${bigName} planted more land (${fmt(areaShare, 0)}%) and produced ${fmt(prodShare, 0)}% of the two districts' harvest.`;
+        takeaway = prodShare > areaShare + 0.5
+            ? `${bigName} produced more harvest per hectare.`
+            : prodShare < areaShare - 0.5
+                ? `${bigName} produced less harvest per hectare.`
+                : 'Both districts produced about the same harvest per hectare.';
     }
 
     return (
         <Panel
-            title="Which district grows more?"
+            title="Land planted and total harvest"
             answer={answer}
-            hint={`Harvest and land in ${view.year}, as a share of the two districts together`}
+            hint={`Compare total land planted with total harvest in ${view.year}`}
             takeaway={takeaway}
         >
             {usable ? (
@@ -1316,12 +1298,11 @@ function ScalePanel({ view }) {
                     <ShareBar title="Land planted" a={areaM.a} b={areaM.b} unit="ha" labelA={view.labelA} labelB={view.labelB} />
                 </div>
             ) : (
-                <p className="as-small as-muted">Both districts need a record for {view.year} to compare how much they grow.</p>
+                <p className="as-small as-muted">Production and land totals are not available for both districts in this selection.</p>
             )}
         </Panel>
     );
 }
-
 function ReliabilityPanel({ view }) {
     const { trendData, labelA, labelB } = view;
     const sa = seriesStats(trendData, "a");
@@ -1518,136 +1499,87 @@ function ComparisonSection({ view, ahead }) {
             <p className="as-cmp-guide">
                 Each box starts with its answer in one sentence. The chart under it shows where the answer comes from.
             </p>
-            <LeadPanel view={view} ahead={ahead} />
-            <div className="as-cmp-2">
-                <ScalePanel view={view} />
-                <ReliabilityPanel view={view} />
-            </div>
+            <ScalePanel view={view} />
             <ConditionsPanel view={view} />
         </div>
     );
 }
 
-/* -------------------------------------------------------------------------- */
-/*  Feature 1: Crop Decision Advisor (Rice vs Chilli)                         */
-/* -------------------------------------------------------------------------- */
-
-function CropAdvisorSection({ district, season }) {
+function InsightsSuggestionsSection({ selection }) {
     const [data, setData] = useState(null);
+    const [error, setError] = useState("");
     const [loading, setLoading] = useState(false);
-    const [err, setErr] = useState("");
+    const dataMatchesSelection = data?.selection
+        && data.selection.crop === selection.crop
+        && data.selection.season === selection.season
+        && Number(data.selection.year) === Number(selection.year)
+        && data.selection.district_a === selection.district_a
+        && data.selection.district_b === selection.district_b;
 
-    const targetDistrict = district || "GUNTUR";
-    const targetSeason = season || "Kharif";
-
-    useEffect(() => {
-        let active = true;
+    async function generate() {
+        setData(null);
+        setError("");
         setLoading(true);
-        setErr("");
-        fetch(`${API_URL}/dashboard/crop-advisor?district=${encodeURIComponent(targetDistrict)}&season=${encodeURIComponent(targetSeason)}`)
-            .then((res) => {
-                if (!res.ok) throw new Error("Could not load crop advisor data.");
-                return res.json();
-            })
-            .then((json) => {
-                if (active) {
-                    setData(json);
-                    setLoading(false);
-                }
-            })
-            .catch((e) => {
-                if (active) {
-                    setErr(e.message);
-                    setLoading(false);
-                }
+        try {
+            const result = await apiRequest("/dashboard/insights", {
+                method: "POST",
+                timeoutMs: 90000,
+                body: selection,
             });
-        return () => { active = false; };
-    }, [targetDistrict, targetSeason]);
+            setData(result);
+        } catch (requestError) {
+            setError(requestError.message);
+        } finally {
+            setLoading(false);
+        }
+    }
 
     return (
-        <section className="as-block as-advisor-block" aria-labelledby="as-crop-advisor">
-            <div className="as-sec-head">
-                <div>
-                    <span className="as-pill as-pill-green">Farmer Decision Support</span>
-                    <h2 id="as-crop-advisor">Should You Grow Rice or Dry Chilli?</h2>
-                    <p className="as-sec-sub">
-                        Agronomic suitability, water requirements & expected returns for <strong>{displayDistrict(targetDistrict)}</strong> ({targetSeason} season).
-                    </p>
+        <section className="as-block" aria-labelledby="as-insights-title" aria-busy={loading}>
+            <SectionHead
+                id="as-insights-title"
+                title="Insights & suggestions"
+                subtitle="Ask AI to read this comparison and suggest practical next steps"
+                action={(
+                    <button type="button" className="as-btn as-btn-primary" onClick={generate} disabled={loading}>
+                        {loading ? <><Spinner /> Generating</> : "Generate insights & suggestions"}
+                    </button>
+                )}
+            />
+            {error ? (
+                <Alert title="Insights could not be prepared.">{error}</Alert>
+            ) : dataMatchesSelection ? (
+                <div className="as-insight-grid">
+                    <article className="as-card as-insight-card">
+                        <h3>Insights</h3>
+                        <div className="as-insight-items">
+                            {data.insights.map((item, index) => (
+                                <div key={`insight-${index}`}>
+                                    <h4>{item.heading}</h4>
+                                    <p>{item.detail}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </article>
+                    <article className="as-card as-insight-card">
+                        <h3>Suggestions</h3>
+                        <div className="as-insight-items">
+                            {data.suggestions.map((item, index) => (
+                                <div key={`suggestion-${index}`}>
+                                    <h4>{item.heading}</h4>
+                                    <p>{item.detail}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </article>
                 </div>
-            </div>
-
-            {loading ? (
-                <div className="as-card as-loading-line"><Spinner /> Calculating district crop suitability...</div>
-            ) : err ? (
-                <Alert title="Crop Advisor Unavailable">{err}</Alert>
-            ) : data ? (
-                <div className="as-advisor-container">
-                    <div className="as-advisor-verdict-box">
-                        <div className="as-verdict-header">
-                            <span className="as-verdict-badge">Optimal Pick: {data.recommended_crop}</span>
-                            <span className="as-zone-tag">{data.agro_zone} ({data.irrigation_security_pct}% Assured Irrigation)</span>
-                        </div>
-                        <p className="as-verdict-desc">{data.advisory_summary}</p>
-                        <div className="as-soil-summary">
-                            <strong>Regional Soil Characteristics:</strong> {data.soil_profile}
-                        </div>
-                    </div>
-
-                    <div className="as-advisor-grid">
-                        <div className={`as-advisor-card ${data.recommended_crop === "Rice" ? "is-recommended" : ""}`}>
-                            <div className="as-card-crop-head">
-                                <h3>🌾 Rice (Paddy)</h3>
-                                {data.recommended_crop === "Rice" && <span className="as-badge-rec">Recommended</span>}
-                            </div>
-                            <div className="as-metric-row">
-                                <span>Expected Yield:</span>
-                                <b>{fmt(data.rice.average_yield_kg_ha, 0)} kg/ha</b>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Water Need:</small>
-                                <p>{data.rice.water_requirement}</p>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Market & Risk:</small>
-                                <p>{data.rice.risk_profile}</p>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Recommended Sowing:</small>
-                                <p>{data.rice.best_sowing_window}</p>
-                            </div>
-                        </div>
-
-                        <div className={`as-advisor-card ${data.recommended_crop === "Dry chillies" ? "is-recommended" : ""}`}>
-                            <div className="as-card-crop-head">
-                                <h3>🌶️ Dry Chilli</h3>
-                                {data.recommended_crop === "Dry chillies" && <span className="as-badge-rec">Recommended</span>}
-                            </div>
-                            <div className="as-metric-row">
-                                <span>Expected Yield:</span>
-                                <b>{fmt(data.dry_chillies.average_yield_kg_ha, 0)} kg/ha</b>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Water Need:</small>
-                                <p>{data.dry_chillies.water_requirement}</p>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Market & Risk:</small>
-                                <p>{data.dry_chillies.risk_profile}</p>
-                            </div>
-                            <div className="as-info-item">
-                                <small>Recommended Sowing:</small>
-                                <p>{data.dry_chillies.best_sowing_window}</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            ) : null}
+            ) : <p className="as-small as-muted">Click Generate to get insights for this crop, district pair, season, and year.</p>}
         </section>
     );
 }
 
 /* -------------------------------------------------------------------------- */
-/*  Feature 2: Climate Risk & What-If Simulator                               */
+/*  Climate Risk & What-If Simulator                                         */
 /* -------------------------------------------------------------------------- */
 
 function ClimateSimulatorSection({ district, crop, season }) {
@@ -1790,6 +1722,7 @@ function ClimateSimulatorSection({ district, crop, season }) {
                             <div className="as-mitigation-box">
                                 <strong>Historical Analog & Field Guidance:</strong>
                                 <p>{result.mitigation_advice}</p>
+                                <p>Matched records used: {result.historical_pairs}. This is a historical example, not a yield forecast.</p>
                             </div>
                         </div>
                     ) : null}
@@ -2051,8 +1984,7 @@ function StartPanel({ defaultDistrict, defaultSeason }) {
             </span>
             <h2>Pick two districts to compare</h2>
             <p>
-                Nothing is chosen for you. Select what you want to look at, then click Analyze. Your dashboard,
-                comparison, insights and suggestions will appear here.
+                Nothing is chosen for you. Select what you want to look at, then click Analyze to see your comparison.
             </p>
             <ol className="as-start-steps">
                 <li>
@@ -2073,208 +2005,127 @@ function StartPanel({ defaultDistrict, defaultSeason }) {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  AI insights and suggestions                                               */
-/* -------------------------------------------------------------------------- */
-
-function GenerateButton({ status, hasData, onGenerate, disabled }) {
-    const loading = status === "loading";
-    return (
-        <button
-            type="button"
-            className={hasData ? "as-btn as-btn-secondary" : "as-btn as-btn-primary as-btn-inline"}
-            onClick={onGenerate}
-            disabled={loading || disabled}
-        >
-            {loading ? (
-                <>
-                    <Spinner label="Generating" /> Generating
-                </>
-            ) : (
-                <>
-                    <Icon name={hasData ? "refresh" : "sparkle"} size={15} />
-                    {hasData ? "Regenerate" : "Generate with AI"}
-                </>
-            )}
-        </button>
-    );
-}
-
-function SkeletonGrid({ count }) {
-    return (
-        <div className="as-ai-grid" aria-hidden="true">
-            {Array.from({ length: count }).map((_, index) => (
-                <div className="as-ai-card as-skel" key={index}>
-                    <span className="as-skel-line as-skel-tag" />
-                    <span className="as-skel-line as-skel-title" />
-                    <span className="as-skel-line" />
-                    <span className="as-skel-line as-skel-short" />
-                </div>
-            ))}
-        </div>
-    );
-}
-
-function InsightCard({ item, number }) {
-    const value = typeof item === "string" ? { title: "Insight", data: item } : (item ?? {});
-    const title = clean(value.title) || "Insight";
-    const fact = clean(value.data ?? value.body ?? value.insight);
-    const meaning = clean(value.meaning);
-    return (
-        <article className="as-ai-card">
-            <div className="as-ai-head">
-                <span className="as-ai-num" aria-hidden="true">#{number}</span>
-                <span className="as-ai-badge">{title}</span>
-            </div>
-            <div className="as-ai-part as-ai-data">
-                <span className="as-ai-sublabel">Data Fact:</span>
-                <p>{fact || "No insight text was returned. Regenerate the insights to try again."}</p>
-            </div>
-            {meaning && (
-                <div className="as-ai-part as-ai-meaning">
-                    <span className="as-ai-sublabel">Practical Meaning:</span>
-                    <p>{meaning}</p>
-                </div>
-            )}
-            {value.figures_check === "unverified" && (
-                <p className="as-warn">Please verify figures against historical data tables.</p>
-            )}
-        </article>
-    );
-}
-
-function SuggestionCard({ item, number }) {
-    const value = typeof item === "string" ? { title: "Suggestion", action: item } : (item ?? {});
-    const title = clean(value.title) || "Suggestion";
-    const action = clean(value.action ?? value.recommendation ?? value.text);
-    const why = clean(value.why);
-    return (
-        <article className="as-ai-card">
-            <div className="as-ai-head">
-                <span className="as-ai-num" aria-hidden="true">#{number}</span>
-                <span className="as-ai-badge as-ai-badge-action">{title}</span>
-            </div>
-            <div className="as-ai-part as-ai-data">
-                <span className="as-ai-sublabel">Recommended Action:</span>
-                <p className="as-ai-action">{action || "No suggestion text was returned. Regenerate the suggestions to try again."}</p>
-            </div>
-            {why && (
-                <div className="as-ai-part as-ai-meaning">
-                    <span className="as-ai-sublabel">Why this helps:</span>
-                    <p>{why}</p>
-                </div>
-            )}
-        </article>
-    );
-}
-function AiState({ status, error, onGenerate, canGenerate, idleText, count }) {
-    if (status === "loading") {
-        return (
-            <>
-                <p className="as-loading-line as-small">
-                    <Spinner /> Reading your data and preparing the insights{SYM.ellipsis}
-                </p>
-                <SkeletonGrid count={count} />
-            </>
-        );
-    }
-    if (status === "error") {
-        return (
-            <Alert
-                title="We could not finish this."
-                action={
-                    <button type="button" className="as-btn as-btn-secondary" onClick={onGenerate} disabled={!canGenerate}>
-                        <Icon name="refresh" size={15} /> Try again
-                    </button>
-                }
-            >
-                {error}
-            </Alert>
-        );
-    }
-    return (
-        <div className="as-ai-idle">
-            <Icon name="sparkle" size={22} />
-            <p>{idleText}</p>
-            <button type="button" className="as-btn as-btn-primary as-btn-inline" onClick={onGenerate} disabled={!canGenerate}>
-                <Icon name="sparkle" size={15} /> Generate with AI
-            </button>
-        </div>
-    );
-}
-
-function InsightsSection({ status, error, data, onGenerate, canGenerate, sectionRef }) {
-    return (
-        <section className="as-block" ref={sectionRef} aria-labelledby="as-sec-insights">
-            <SectionHead
-                n={3}
-                id="as-sec-insights"
-                title="Insights"
-                subtitle="What your data says, and what it may mean on the farm"
-                action={
-                    data ? (
-                        <GenerateButton status={status} hasData onGenerate={onGenerate} disabled={!canGenerate} />
-                    ) : null
-                }
-            />
-            {data ? (
-                <>
-                    <div className="as-ai-grid">
-                        {data.insights.map((item, index) => (
-                            <InsightCard item={item} number={index + 1} key={`${item.title}-${index}`} />
-                        ))}
-                    </div>
-                    <p className="as-footnote">
-                        The first part of each insight comes from your data. The second part is general farming
-                        knowledge, so treat it as a likely explanation, not proof.
-                    </p>
-                </>
-            ) : (
-                <AiState
-                    status={status}
-                    error={error}
-                    onGenerate={onGenerate}
-                    canGenerate={canGenerate}
-                    count={4}
-                    idleText="Get four insights and four suggestions that combine your data with general farming knowledge."
-                />
-            )}
-        </section>
-    );
-}
-
-function SuggestionsSection({ status, data }) {
-    return (
-        <section className="as-block" aria-labelledby="as-sec-suggestions">
-            <SectionHead
-                n={4}
-                id="as-sec-suggestions"
-                title="Suggestions"
-                subtitle="Practical things to try, based on this comparison"
-            />
-            {data ? (
-                <>
-                    <div className="as-ai-grid">
-                        {data.recommendations.map((item, index) => (
-                            <SuggestionCard item={item} number={index + 1} key={`${item.title}-${index}`} />
-                        ))}
-                    </div>
-                    <p className="as-footnote">
-                        These combine your data with general farming practice. Check what suits your own field with
-                        your local agriculture office or Krishi Vigyan Kendra.
-                    </p>
-                </>
-            ) : status === "loading" ? (
-                <SkeletonGrid count={4} />
-            ) : (
-                <p className="as-small as-muted">Suggestions appear here together with the insights above.</p>
-            )}
-        </section>
-    );
-}
-
-/* -------------------------------------------------------------------------- */
 /*  Report (shown only after Analyze)                                         */
 /* -------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*  Side-by-side comparison table shown at the top of the report             */
+/* -------------------------------------------------------------------------- */
+
+function ComparisonTable({ view }) {
+    const { labelA, labelB, year, crop, season, recordA, recordB, measures } = view;
+    if (!recordA && !recordB) return null;
+
+    const usual = (key) => {
+        const values = view.trendData.map((p) => p[key]).filter((v) => v !== null);
+        return values.length
+            ? { value: values.reduce((s, v) => s + v, 0) / values.length, n: values.length }
+            : null;
+    };
+    const usualA = usual("a");
+    const usualB = usual("b");
+
+    const rows = (crop.toLowerCase() === "rice" ? [
+        { group: "Harvest" },
+        { label: `Yield in ${year}`, hint: "Rice harvested from each hectare", unit: "kg/ha", digits: 0, a: toNumber(recordA?.Yield_kg_ha), b: toNumber(recordB?.Yield_kg_ha) },
+        { group: "Weather last year" },
+        { label: "Rain early in the season", hint: "Rain measured for the previous year", unit: "mm", digits: 0, key: "rain_early" },
+        { label: "Rain while the crop was growing", hint: "Rain measured for the previous year", unit: "mm", digits: 0, key: "rain_leafy" },
+        { label: "Average air temperature", hint: "Early-season reading from the previous year", unit: "°C", digits: 1, key: "temp" },
+        { label: "Sunlight early in the season", hint: "Measured for the previous year", unit: " MJ/m²", digits: 0, key: "solar_early" },
+        { label: "Sunlight while the crop was growing", hint: "Measured for the previous year", unit: " MJ/m²", digits: 0, key: "solar_leafy" },
+        { group: "Satellite view of rice areas, previous year" },
+        { label: "Crop greenness", hint: "Rice-mask greenness score (0 to 1)", unit: "", digits: 2, key: "greenness" },
+        { label: "Crop growth from satellite", hint: "Estimate from rice-growing areas", unit: "", digits: 2, key: "evi" },
+        { label: "Water in crop areas", hint: "Satellite estimate, not a field measurement", unit: "", digits: 2, key: "lswi" },
+        { group: "Soil estimates" },
+        { label: "Natural carbon in soil", hint: "District-level estimate", unit: "g/kg", digits: 1, key: "carbon" },
+        { label: "Soil texture", hint: "District-level estimate", unit: "%", digits: 1, key: "clay" },
+        { label: "Soil acidity", hint: "District-level estimate", unit: "", digits: 1, key: "ph" },
+    ] : [
+        { group: "Harvest" },
+        { label: `Yield in ${year}`, hint: "Crop harvested from one hectare", unit: "kg/ha", digits: 0, a: toNumber(recordA?.Yield_kg_ha), b: toNumber(recordB?.Yield_kg_ha) },
+        {
+            label: "Usual harvest per hectare",
+            hint: `Based on all available recorded years`,
+            unit: "kg/ha", digits: 0, a: usualA?.value ?? null, b: usualB?.value ?? null,
+        },
+        { label: `Total harvest in ${year}`, hint: "All the crop harvested in the district", unit: "t", digits: 0, a: toNumber(recordA?.Production), b: toNumber(recordB?.Production) },
+        { label: `Land planted in ${year}`, hint: "Hectares planted with this crop", unit: "ha", digits: 0, a: toNumber(recordA?.Area), b: toNumber(recordB?.Area) },
+        { group: "Weather" },
+        { label: "Rain early in the season", hint: "Total rain in the first growing stage", unit: "mm", digits: 0, key: "rain_early" },
+        { label: "Rain while leaves were growing", hint: "Total rain in the leafy growing stage", unit: "mm", digits: 0, key: "rain_leafy" },
+        { label: "Air temperature early in the season", hint: "Average, in degrees Celsius", unit: "°C", digits: 1, key: "temp" },
+        { group: "Satellite" },
+        { label: "Crop greenness", hint: "From satellite. 0 to 1.", unit: "", digits: 2, key: "greenness" },
+        { group: "Soil estimates" },
+        { label: "Soil carbon", hint: "District-level estimate", unit: "g/kg", digits: 1, key: "carbon" },
+        { label: "Soil clay", hint: "District-level estimate", unit: "%", digits: 0, key: "clay" },
+        { label: "Soil acidity", hint: "District-level estimate", unit: "", digits: 1, key: "ph" },
+    ]).map((row) =>
+        row.key
+            ? { ...row, a: toNumber(measures?.a?.[row.key]), b: toNumber(measures?.b?.[row.key]) }
+            : row
+    )
+        .filter((row) => row.group || row.a !== null || row.b !== null)
+        .filter((row, i, all) => !row.group || (all[i + 1] && !all[i + 1].group));
+
+    const diffText = (row) => {
+        if (row.a === null || row.b === null) return "Not available";
+        if (isLevel(row.a, row.b)) return "About the same";
+        const winner = row.a > row.b ? labelA : labelB;
+        return `${winner} higher by ${fixed(Math.abs(row.a - row.b), row.digits)}${row.unit ? ` ${row.unit}` : ""}`;
+    };
+    const valueText = (v, row) =>
+        v === null ? <span style={{ color: "#8a968c" }}>Not available</span> : `${fixed(v, row.digits)}${row.unit ? ` ${row.unit}` : ""}`;
+
+    const th = { padding: "10px 14px", textAlign: "left", fontWeight: 700, fontSize: "13px", borderBottom: "2px solid #d0ddd0", background: "#f0f5ee", color: "#2a4a30" };
+    const td = { padding: "9px 14px", fontSize: "14px", borderBottom: "1px solid #e8ede5", verticalAlign: "top" };
+
+    return (
+        <div style={{ marginBottom: "20px" }}>
+            <div style={{ overflowX: "auto", borderRadius: "10px", border: "1px solid #d8e4d5", boxShadow: "0 1px 4px rgba(0,0,0,0.06)" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", background: "#fff" }}>
+                    <thead>
+                        <tr>
+                            <th style={th}>{crop}, {season}, {year}</th>
+                            <th style={{ ...th, color: COLOR.aText }}>{labelA}</th>
+                            <th style={{ ...th, color: COLOR.bText }}>{labelB}</th>
+                            <th style={th}>Difference</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {rows.map((row, i) =>
+                            row.group ? (
+                                <tr key={`g${i}`}>
+                                    <td colSpan={4} style={{ ...td, background: "#f7faf5", fontWeight: 700, fontSize: "12px", color: COLOR.a, textTransform: "uppercase" }}>
+                                        {row.group}
+                                    </td>
+                                </tr>
+                            ) : (
+                                <tr key={row.label}>
+                                    <td style={td}>
+                                        <div style={{ fontWeight: 600 }}>{row.label}</div>
+                                        <div style={{ fontSize: "12px", color: COLOR.muted }}>{row.hint}</div>
+                                    </td>
+                                    <td style={td}>{valueText(row.a, row)}</td>
+                                    <td style={td}>{valueText(row.b, row)}</td>
+                                    <td style={{ ...td, color: COLOR.muted }}>{diffText(row)}</td>
+                                </tr>
+                            )
+                        )}
+                    </tbody>
+                </table>
+            </div>
+            <p className="as-footnote" style={{ marginTop: "8px" }}>
+                {crop.toLowerCase() === "rice"
+                    ? "Rice weather and satellite readings are from the previous year. Soil values are district estimates. Differences do not show what caused a yield change."
+                    : "Only rows with records are shown. A missing value means there is no record for that year. Differences do not show what caused a yield change."}
+            </p>
+        </div>
+    );
+}
+
 
 function Verdict({ view }) {
     const [yieldM] = view.metrics;
@@ -2336,7 +2187,7 @@ function Verdict({ view }) {
     );
 }
 
-function Report({ view, status, error, overview, overviewStatus, ai, save }) {
+function Report({ view, status, error, overview, overviewStatus, save }) {
     const loading = status === "loading";
     const ahead = yearsAhead(view);
     const notes = qualityNotes(view);
@@ -2381,6 +2232,8 @@ function Report({ view, status, error, overview, overviewStatus, ai, save }) {
                         {save.message}
                     </p>
                 )}
+
+                <ComparisonTable view={view} />
 
                 {notes.length > 0 && (
                     <Alert tone="info" title="About these records">
@@ -2444,24 +2297,19 @@ function Report({ view, status, error, overview, overviewStatus, ai, save }) {
                         n={2}
                         id="as-sec-comparison"
                         title="Comparison"
-                        subtitle="Four questions answered, beyond the numbers in the dashboard"
+                        subtitle="Compare the districts’ yield, harvest, weather, and soil readings"
                     />
                     <ComparisonSection view={view} ahead={ahead} />
                 </section>
             )}
 
-            <InsightsSection
-                status={ai.status}
-                error={ai.error}
-                data={ai.data}
-                onGenerate={ai.onGenerate}
-                canGenerate={ai.canGenerate}
-                sectionRef={ai.sectionRef}
-            />
-            <SuggestionsSection status={ai.status} data={ai.data} />
-
-            {/* Practical Decision Features: Crop Advisor & Climate Risk Simulator */}
-            <CropAdvisorSection district={view.nameA} season={view.season} />
+            <InsightsSuggestionsSection selection={{
+                crop: view.crop,
+                season: view.season,
+                year: view.year,
+                district_a: view.nameA,
+                district_b: view.nameB,
+            }} />
             <ClimateSimulatorSection district={view.nameA} crop={view.crop} season={view.season} />
 
             <p className="as-footnote">
@@ -2542,17 +2390,15 @@ function ChatPanel({
     onInput,
     onSend,
     onExplain,
-    onInsights,
     onRetry,
     onNewChat,
     resultsReady,
-    lock = false,
     resultsHint,
     currentKey,
 }) {
     const logRef = useRef(null);
     const busy = pending !== null;
-    const locked = busy || lock;
+    const locked = busy;
     const lastId = messages.length ? messages[messages.length - 1].id : null;
 
     useEffect(() => {
@@ -2595,15 +2441,8 @@ function ChatPanel({
                 <button type="button" className="as-ai-btn" onClick={onExplain} disabled={!resultsReady || locked}>
                     <Icon name="explain" size={18} />
                     <span>
-                        <strong>Explain results</strong>
-                        <small>What the numbers and charts mean</small>
-                    </span>
-                </button>
-                <button type="button" className="as-ai-btn" onClick={onInsights} disabled={!resultsReady || locked}>
-                    <Icon name="sparkle" size={18} />
-                    <span>
                         <strong>Insights &amp; suggestions</strong>
-                        <small>Patterns, possible reasons, next steps</small>
+                        <small>Two reasons from your data and one next step</small>
                     </span>
                 </button>
                 {!resultsReady && <p className="as-chat-hint">{resultsHint}</p>}
@@ -2625,8 +2464,7 @@ function ChatPanel({
                             </button>
                         ))}
                         <p className="as-small as-muted as-chat-limits">
-                            AgriScope AI cannot see live weather, market prices or advisories. Confirm pest and
-                            treatment advice locally.
+                            I can search the web for current information when available. Confirm field treatments with a local expert.
                         </p>
                     </div>
                 )}
@@ -2635,7 +2473,7 @@ function ChatPanel({
                         key={message.id}
                         message={message}
                         currentKey={currentKey}
-                        canRetry={!busy && message.id === lastId}
+                        canRetry={!busy && message.id === lastId && message.retry === "explain"}
                         onRetry={onRetry}
                     />
                 ))}
@@ -2825,12 +2663,6 @@ export default function Dashboard() {
     const [restoreSelection, setRestoreSelection] = useState(null);
     const analysisKeyRef = useRef("");
 
-    // AI insights and suggestions for the analyzed comparison.
-    const [aiData, setAiData] = useState(null);
-    const [aiStatus, setAiStatus] = useState("idle");
-    const [aiError, setAiError] = useState("");
-    const insightsRef = useRef(null);
-
     const [messages, setMessages] = useState(loadStoredChat);
     const [aiLanguage, setAiLanguage] = useAiLanguage();
     const [pending, setPending] = useState(null);
@@ -2876,12 +2708,13 @@ export default function Dashboard() {
             // ran earlier in this browser session comes back, so results never
             // appear on their own. Clear starts again from an empty page.
             const stored = loadStoredSelection();
+            const storedDistricts = unique(data.districts_by_crop?.[stored?.crop] ?? districts);
             const storedValid =
                 stored &&
                 crops.includes(stored.crop) &&
                 seasons.includes(stored.season) &&
-                districts.includes(stored.district_a) &&
-                districts.includes(stored.district_b) &&
+                storedDistricts.includes(stored.district_a) &&
+                storedDistricts.includes(stored.district_b) &&
                 stored.district_a !== stored.district_b &&
                 toNumber(stored.year) !== null;
 
@@ -2934,11 +2767,11 @@ export default function Dashboard() {
         return {
             crops: unique(summary.crops ?? []),
             seasons: unique(summary.seasons ?? []).filter((s) => ALLOWED_SEASONS.includes(s.toLowerCase())),
-            districts: unique(summary.districts ?? []),
+            districts: unique(summary.districts_by_crop?.[filters.crop] ?? summary.districts ?? []),
             years,
             coverage,
         };
-    }, [summary]);
+    }, [summary, filters.crop]);
 
     const yearHasData = useCallback(
         (crop, season, year) => {
@@ -2965,6 +2798,10 @@ export default function Dashboard() {
 
     function changeFilter(field, value) {
         const next = { ...filters, [field]: value };
+        if (field === "crop") {
+            next.districtA = "";
+            next.districtB = "";
+        }
         setFilters(next);
         // Keep an earlier message only while it still applies.
         if (validation) setValidation(validateFilters(next));
@@ -2999,18 +2836,6 @@ export default function Dashboard() {
             setAnalysis({ selection, key, data });
             setAnalysisStatus("ready");
             saveStoredSelection(selection);
-
-            // New comparison: earlier AI text no longer applies, unless the
-            // same comparison was generated before in this session.
-            const storedInsights = loadStoredInsights();
-            if (storedInsights && storedInsights.key === key) {
-                setAiData(storedInsights.data);
-                setAiStatus("ready");
-            } else {
-                setAiData(null);
-                setAiStatus("idle");
-            }
-            setAiError("");
 
             const overviewOk =
                 overviewFor &&
@@ -3070,14 +2895,10 @@ export default function Dashboard() {
 
     function clearAnalysis() {
         saveStoredSelection(null);
-        saveStoredInsights(null);
         analysisRequest.current += 1;
         setAnalysis(null);
         setAnalysisStatus("idle");
         setAnalysisError("");
-        setAiData(null);
-        setAiStatus("idle");
-        setAiError("");
         setValidation("");
         setFilters(EMPTY_FILTERS);
     }
@@ -3090,13 +2911,11 @@ export default function Dashboard() {
     const filtersChanged =
         Boolean(analysis) && filters.year !== "" && selectionKey(selectionFromFilters(filters)) !== analysis.key;
 
-    /* ----- AI insights and suggestions ----- */
-
     const busy = pending !== null;
     const resultsReady =
         Boolean(view) && analysisStatus !== "loading" && Boolean(view.recordA || view.recordB || view.hasTrend);
     const resultsHint = !analysis
-        ? "Analyze a comparison to use these buttons."
+        ? "Analyze a comparison to explain its results."
         : analysisStatus === "loading"
             ? "Waiting for the new comparison."
             : "This comparison has no records to explain.";
@@ -3105,7 +2924,6 @@ export default function Dashboard() {
         setMessages((previous) => [...previous, ...items.map((item) => ({ id: newId(), ...item }))]);
     }
 
-    // Retrying replaces the failed attempt instead of stacking a second one.
     function dropLastFailure() {
         setMessages((previous) => {
             const next = [...previous];
@@ -3113,66 +2931,6 @@ export default function Dashboard() {
             if (next[next.length - 1]?.type === "action") next.pop();
             return next;
         });
-    }
-
-    function scrollToInsights() {
-        requestAnimationFrame(() => {
-            const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
-            insightsRef.current?.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
-        });
-    }
-
-    async function generateInsights({ fromChat = false, isRetry = false } = {}) {
-        if (!resultsReady || aiStatus === "loading") return;
-        if (fromChat && busy) return;
-        if (isRetry) dropLastFailure();
-
-        const snapshot = analysis;
-        const about = { key: snapshot.key, label: describeSelection(snapshot.selection) };
-        if (fromChat) {
-            addMessages({ role: "user", type: "action", content: "Insights & suggestions" });
-            setPending("insights");
-        }
-        setAiStatus("loading");
-        setAiError("");
-
-        try {
-            const data = await apiRequest("/dashboard/insights", {
-                method: "POST",
-                timeoutMs: 90000,
-                body: { ...snapshot.selection, language: aiLanguage },
-            });
-            // The user may have analyzed something else while this was running.
-            if (analysisKeyRef.current !== snapshot.key) {
-                setAiStatus("idle");
-                return;
-            }
-            setAiData(data);
-            setAiStatus("ready");
-            saveStoredInsights({ key: snapshot.key, data });
-            if (fromChat) {
-                addMessages({
-                    role: "assistant",
-                    type: "text",
-                    content:
-                        "Your insights and suggestions are ready. You will find them in sections 3 and 4 of the dashboard.",
-                    about,
-                });
-                scrollToInsights();
-            }
-        } catch (error) {
-            if (analysisKeyRef.current !== snapshot.key) {
-                setAiStatus("idle");
-                return;
-            }
-            setAiStatus("error");
-            setAiError(error.message);
-            if (fromChat) {
-                addMessages({ role: "assistant", type: "error", content: error.message, retry: "insights" });
-            }
-        } finally {
-            if (fromChat) setPending(null);
-        }
     }
 
     /* ----- chat ----- */
@@ -3210,7 +2968,7 @@ export default function Dashboard() {
     }
 
     async function explainResults(isRetry = false) {
-        if (!resultsReady || busy || aiStatus === "loading") return;
+        if (!resultsReady || busy) return;
         if (isRetry === true) dropLastFailure();
         const snapshot = analysis;
         const about = { key: snapshot.key, label: describeSelection(snapshot.selection) };
@@ -3222,7 +2980,7 @@ export default function Dashboard() {
                 method: "POST",
                 timeoutMs: 60000,
                 body: {
-                    question: "Explain the comparison currently shown on my dashboard.",
+                    question: "Give exactly two clear insights and two practical suggestions based on the current comparison data. Use simple English and say when the data is not enough.",
                     mode: "explain",
                     language: aiLanguage,
                     history: [],
@@ -3245,7 +3003,6 @@ export default function Dashboard() {
 
     function retry(kind) {
         if (kind === "explain") explainResults(true);
-        else if (kind === "insights") generateInsights({ fromChat: true, isRetry: true });
     }
 
     function newChat() {
@@ -3256,15 +3013,6 @@ export default function Dashboard() {
     /* ----- render ----- */
 
     const period = summary?.period;
-    const ai = {
-        status: aiStatus,
-        error: aiError,
-        data: aiData,
-        onGenerate: () => generateInsights(),
-        canGenerate: resultsReady && !busy,
-        sectionRef: insightsRef,
-    };
-
     return (
         <div className="as-dash">
             <style>{DASHBOARD_CSS}</style>
@@ -3317,7 +3065,6 @@ export default function Dashboard() {
                                     error={analysisError}
                                     overview={overview}
                                     overviewStatus={overviewStatus}
-                                    ai={ai}
                                     save={{ state: saveState, message: saveMessage, onSave: saveComparison }}
                                 />
                             ) : (
@@ -3332,8 +3079,6 @@ export default function Dashboard() {
                                     ) : (
                                         <>
                                             <StartPanel />
-                                            {/* Immediate decision support available on load even before picking comparison */}
-                                            <CropAdvisorSection district={filters.districtA || "GUNTUR"} season={filters.season || "Kharif"} />
                                             <ClimateSimulatorSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
                                             <SowingAdvisorSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
                                             <FertilizerSaverSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} />
@@ -3356,11 +3101,9 @@ export default function Dashboard() {
                     onInput={setInput}
                     onSend={sendChat}
                     onExplain={() => explainResults()}
-                    onInsights={() => generateInsights({ fromChat: true })}
                     onRetry={retry}
                     onNewChat={newChat}
                     resultsReady={resultsReady}
-                    lock={aiStatus === "loading"}
                     resultsHint={resultsHint}
                     currentKey={analysis?.key ?? ""}
                 />
@@ -3658,6 +3401,13 @@ const DASHBOARD_CSS = `
 /* Comparison */
 .as-cmp { display: grid; gap: 14px; }
 .as-cmp-2 { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+.as-cmp > .as-panel { width: 100%; }
+.as-insight-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.as-insight-card h3 { margin: 0 0 12px; color: ${COLOR.a}; font-size: 16px; }
+.as-insight-items { display: grid; gap: 14px; }
+.as-insight-items > div { border-top: 1px solid ${COLOR.line}; padding-top: 10px; }
+.as-insight-items h4 { margin: 0 0 4px; color: ${COLOR.ink}; font-size: 16px; line-height: 1.4; }
+.as-insight-items p { margin: 0; color: ${COLOR.muted}; line-height: 1.55; }
 .as-vs-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; }
 .as-vs-team { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .as-vs-team > span:not(.as-avatar) { display: grid; min-width: 0; }
@@ -3784,94 +3534,8 @@ const DASHBOARD_CSS = `
 .as-delta { font-size: 12px; color: ${COLOR.muted}; }
 .as-cond-sub { font-size: 12px; font-weight: 700; color: ${COLOR.a}; margin: 16px 0 2px; }
 
-/* AI insights and suggestions */
-.as-ai-grid { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
-.as-ai-card {
-    display: grid;
-    gap: 11px;
-    align-content: start;
-    background: ${COLOR.surface};
-    border: 1px solid #e3eadf;
-    border-radius: 16px;
-    padding: 16px 18px 17px;
-    box-shadow: 0 1px 2px rgba(24, 34, 24, 0.04), 0 6px 18px rgba(24, 34, 24, 0.04);
-    min-width: 0;
-}
-.as-ai-head { display: flex; align-items: center; gap: 10px; }
-.as-ai-num {
-    flex-shrink: 0;
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: #e4f0e2;
-    color: ${COLOR.a};
-    font-size: 12px;
-    font-weight: 750;
-    display: grid;
-    place-items: center;
-}
-.as-ai-badge {
-    display: inline-flex;
-    align-items: center;
-    background: #e8f4ec;
-    color: #1f4d32;
-    border: 1px solid #c2dfcb;
-    font-size: 13.5px;
-    font-weight: 750;
-    padding: 3px 10px;
-    border-radius: 6px;
-    letter-spacing: 0.01em;
-}
-.as-ai-badge-action {
-    background: #fdf5e6;
-    color: #92540e;
-    border-color: #f7d8a7;
-}
-.as-ai-sublabel {
-    font-size: 11px !important;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-weight: 800 !important;
-}
-.as-ai-card h4 { font-size: 15.5px; font-weight: 700; letter-spacing: -0.2px; }
-.as-ai-part { display: grid; gap: 2px; padding-left: 12px; border-left: 3px solid #cfe0cb; }
-.as-ai-part > span { font-size: 11.5px; font-weight: 700; letter-spacing: 0.02em; }
-.as-ai-part p { margin: 0; font-size: 13.5px; color: #2f3d33; }
-.as-ai-data { border-left-color: #5e9c70; }
-.as-ai-data > span { color: #2d6a43; }
-.as-ai-meaning { border-left-color: #a496cf; }
-.as-ai-meaning > span { color: #5a4b8a; }
-.as-ai-action { margin: 0; font-size: 14px; font-weight: 600; color: #1e2a21; }
 .as-save-msg { margin: -6px 0 0; font-size: 13px; color: ${COLOR.a}; font-weight: 600; }
 .as-save-msg.is-error { color: #9b2c1f; }
-.as-ai-idle {
-    display: grid;
-    justify-items: center;
-    gap: 10px;
-    text-align: center;
-    padding: 26px 18px;
-    border: 1.5px dashed #cfdacb;
-    border-radius: 16px;
-    background: #fbfcfa;
-    color: ${COLOR.a};
-}
-.as-ai-idle p { margin: 0; max-width: 52ch; color: ${COLOR.muted}; }
-.as-skel { box-shadow: none; }
-.as-skel-line {
-    display: block;
-    height: 11px;
-    border-radius: 6px;
-    margin: 9px 0;
-    background: linear-gradient(90deg, #eef2ec 25%, #f8faf6 50%, #eef2ec 75%);
-    background-size: 200% 100%;
-    animation: as-shimmer 1.4s linear infinite;
-}
-.as-skel-tag { width: 90px; height: 18px; border-radius: 999px; }
-.as-skel-title { width: 62%; height: 14px; }
-.as-skel-short { width: 45%; }
-@keyframes as-shimmer { to { background-position: -200% 0; } }
-@media (prefers-reduced-motion: reduce) { .as-skel-line { animation: none; } }
-
 .as-empty {
     display: grid;
     justify-items: center;
@@ -4082,11 +3746,10 @@ const DASHBOARD_CSS = `
    dashboard on wide pages and below it on narrow ones. */
 @container (min-width: 700px) and (max-width: 939px) {
     .as-grid-2, .as-cmp-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .as-ai-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .as-ai-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @container (max-width: 640px) {
     .as-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .as-insight-grid { grid-template-columns: 1fr; }
     .as-fb-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .as-hero-line { font-size: 20px; }
     .as-vs-bar { padding: 12px 14px; }
@@ -4112,8 +3775,6 @@ const DASHBOARD_CSS = `
 }
 @container (min-width: 1000px) {
     .as-grid-2, .as-cmp-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .as-ai-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .as-ai-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* Feature 1: Crop Advisor Styles */

@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "processed" / "preseason_variants"
 
 # Path C's two source tables: rice-mask-derived features and preseason weather.
-gee = pd.read_csv(DATA / "rice_4district_gee_weather_soil_preseason_1997_2014.csv")
-all_features = pd.read_csv(DATA / "kaggle_only_1997_2014_preseason_all_features.csv")
+gee = pd.read_csv(DATA.parent / "mask_rice" / "mask_rice_data.csv")
+all_features = pd.read_csv(DATA.parent / "current" / "current_rice_chilli_data.csv")
 
 districts = ["East Godavari", "Guntur", "Krishna", "Kurnool"]
 keys = ["district_key", "season", "year_start"]

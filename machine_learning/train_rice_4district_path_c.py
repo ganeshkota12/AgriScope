@@ -17,8 +17,8 @@ OUT_DIR = DATA_DIR / "rice_gee_model_output"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # 1. Load Mask GEE Dataset and Pre-Weather Data
-f1 = pd.read_csv(DATA_DIR / "rice_4district_gee_weather_soil_preseason_1997_2014.csv")
-f2 = pd.read_csv(DATA_DIR / "kaggle_only_1997_2014_preseason_all_features.csv")
+f1 = pd.read_csv(DATA_DIR.parent / "mask_rice" / "mask_rice_data.csv")
+f2 = pd.read_csv(DATA_DIR.parent / "current" / "current_rice_chilli_data.csv")
 f2_four = f2[
     (f2["crop"] == "Rice")
     & (f2["district_key"].isin(["East Godavari", "Guntur", "Krishna", "Kurnool"]))

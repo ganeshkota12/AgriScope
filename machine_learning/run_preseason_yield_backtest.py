@@ -27,8 +27,8 @@ DATASETS = {
     "kaggle_only": ROOT
     / "data"
     / "processed"
-    / "preseason_variants"
-    / "kaggle_only_1997_2014_preseason_all_features.csv",
+    / "current"
+    / "current_rice_chilli_data.csv",
     "kaggle_plus_des": ROOT
     / "data"
     / "processed"

@@ -24,8 +24,7 @@ import YieldPrediction from "./pages/YieldPrediction";
 const navigation = [
     { label: "Yield Prediction", path: "/yield-prediction", icon: "sprout" },
     { label: "Dashboard", path: "/dashboard", icon: "chart" },
-    { label: "Field Conditions", path: "/field-conditions", icon: "cloud" },
-    { label: "Satellite / NDVI", path: "/satellite", icon: "satellite" },
+    // Field and Satellite routes remain available but are hidden from navigation for now.
 ];
 
 const PAGE_NAMES = {

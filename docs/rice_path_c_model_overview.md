@@ -1,5 +1,7 @@
-﻿# Rice Path C Preseason Model
+# Rice Path C Preseason Model
 
+## Current deployment note (2026-11-29)
+The app loads the existing statewide Ridge alpha=10, separate-season model artifact from `machine_learning/model_registry.json`; prediction requests use that saved estimator and do not train a model. Rice options and requests remain limited to East Godavari, Guntur, Krishna, and Kurnool. The reported R² of 0.752 is the statewide 2011–2014 backtest (104 records across 13 districts), not a four-district-only score. Path C below is retained as a separate four-district model experiment, not the currently deployed Rice predictor.
 ## Purpose and scope
 Rice yield prediction for East Godavari, Guntur, Krishna, and Kurnool, for Kharif and Rabi. The test period is 2011–2014.
 
@@ -25,7 +27,7 @@ Rice selection is limited to the four mask districts. For 2011–2014, the API r
 
 ## Reproducibility and checks
 - Training script: machine_learning/train_rice_4district_path_c.py
-- Input dataset: data/processed/preseason_variants/rice_4district_gee_weather_soil_preseason_1997_2014.csv
+- Input dataset: data/processed/mask_rice/mask_rice_data.csv
 - Mask-derived indices: data/processed/preseason_variants/rice_landsat_indices_1997_2014_all.csv
 - Test predictions and metrics: data/processed/preseason_variants/rice_gee_model_output/
 - Backend tests: 5 passed

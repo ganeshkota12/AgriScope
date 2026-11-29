@@ -1,7 +1,7 @@
 {
   "mode": "full",
   "datasets": {
-    "kaggle_only": "C:\\AgriScope\\data\\processed\\preseason_variants\\kaggle_only_1997_2014_preseason_all_features.csv",
+    "kaggle_only": "C:\\AgriScope\\data\\processed\\current\\current_rice_chilli_data.csv",
     "kaggle_plus_des": "C:\\AgriScope\\data\\processed\\preseason_variants\\kaggle_plus_des_1997_2021_preseason_all_features.csv"
   },
   "weather_source": "C:\\AgriScope\\data\\processed\\weather_stage_features.csv",

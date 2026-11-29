@@ -9,6 +9,9 @@
       "artifact": "C:\\AgriScope\\machine_learning\\artifacts\\rice_ridge_a10_separate_seasons_kaggle_only.joblib",
       "model_name": "Ridge alpha=10 (separate Kharif/Rabi models)",
       "approach": "separate_seasons",
+      "training_scope": "Saved Rice model artifact trained on records across 13 Andhra Pradesh districts",
+      "prediction_scope": ["East Godavari", "Guntur", "Krishna", "Kurnool"],
+      "inference": "Uses the saved Ridge alpha=10 estimator for the selected season; Rice options are limited to four districts",
       "feature_order": ["yield_lag1", "yield_lag2", "yield_roll3"],
       "metrics": {
         "n": 104,
