@@ -1266,36 +1266,92 @@ function ShareBar({ title, a, b, unit, labelA, labelB }) {
 }
 
 function ScalePanel({ view }) {
-    const [, productionM, areaM] = view.metrics;
+    const [yieldM, productionM, areaM] = view.metrics;
     const usable = [productionM.a, productionM.b, areaM.a, areaM.b].every((v) => v !== null && v > 0);
-    let answer = null;
-    let takeaway = null;
-    if (usable) {
-        const areaShareA = (areaM.a / (areaM.a + areaM.b)) * 100;
-        const prodShareA = (productionM.a / (productionM.a + productionM.b)) * 100;
-        const bigIsA = areaShareA >= 50;
-        const areaShare = bigIsA ? areaShareA : 100 - areaShareA;
-        const prodShare = bigIsA ? prodShareA : 100 - prodShareA;
-        const bigName = bigIsA ? view.labelA : view.labelB;
-        answer = `${bigName} planted more land (${fmt(areaShare, 0)}%) and produced ${fmt(prodShare, 0)}% of the two districts' harvest.`;
-        takeaway = prodShare > areaShare + 0.5
-            ? `${bigName} produced more harvest per hectare.`
-            : prodShare < areaShare - 0.5
-                ? `${bigName} produced less harvest per hectare.`
-                : 'Both districts produced about the same harvest per hectare.';
+
+    const areaA = areaM.a;
+    const areaB = areaM.b;
+    const prodA = productionM.a;
+    const prodB = productionM.b;
+    const yieldA = yieldM.a;
+    const yieldB = yieldM.b;
+
+    let bestDistrict = null;
+    let bestReason = null;
+    if (usable && yieldA !== null && yieldB !== null) {
+        if (yieldA > yieldB) {
+            bestDistrict = view.labelA;
+            bestReason = `${view.labelA} was more productive, getting ${fmt(yieldA, 0)} kg per hectare compared to ${fmt(yieldB, 0)} kg in ${view.labelB}.`;
+        } else if (yieldB > yieldA) {
+            bestDistrict = view.labelB;
+            bestReason = `${view.labelB} was more productive, getting ${fmt(yieldB, 0)} kg per hectare compared to ${fmt(yieldA, 0)} kg in ${view.labelA}.`;
+        } else {
+            bestDistrict = "Both equal";
+            bestReason = `Both districts had the exact same yield of ${fmt(yieldA, 0)} kg per hectare.`;
+        }
     }
 
     return (
         <Panel
-            title="Land planted and total harvest"
-            answer={answer}
-            hint={`Compare total land planted with total harvest in ${view.year}`}
-            takeaway={takeaway}
+            title="Land planted vs harvest produced"
+            hint={`Clear comparison of farmed area and final harvest in ${view.year}`}
         >
             {usable ? (
-                <div className="as-share-list">
-                    <ShareBar title="Total harvest (production)" a={productionM.a} b={productionM.b} unit="t" labelA={view.labelA} labelB={view.labelB} />
-                    <ShareBar title="Land planted" a={areaM.a} b={areaM.b} unit="ha" labelA={view.labelA} labelB={view.labelB} />
+                <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
+                    {/* Simple summary cards for each district */}
+                    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
+                        <div style={{
+                            background: "#f9fbf9",
+                            border: "1px solid #c8d8c8",
+                            borderRadius: "8px",
+                            padding: "12px 14px",
+                            borderLeft: "4px solid #1a6b3a"
+                        }}>
+                            <div style={{ fontWeight: 700, fontSize: "15px", color: "#1a6b3a", marginBottom: "6px" }}>
+                                {view.labelA}
+                            </div>
+                            <div style={{ fontSize: "13px", color: "#334155", lineHeight: 1.6 }}>
+                                <div><strong>Land Planted:</strong> {fmt(areaA, 0)} hectares</div>
+                                <div><strong>Total Harvest:</strong> {fmt(prodA, 0)} tonnes</div>
+                                <div style={{ marginTop: "4px", fontWeight: 600, color: "#1a6b3a" }}>
+                                    Yield: {fmt(yieldA, 0)} kg/ha
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style={{
+                            background: "#fffbf5",
+                            border: "1px solid #e8d8b8",
+                            borderRadius: "8px",
+                            padding: "12px 14px",
+                            borderLeft: "4px solid #b45309"
+                        }}>
+                            <div style={{ fontWeight: 700, fontSize: "15px", color: "#b45309", marginBottom: "6px" }}>
+                                {view.labelB}
+                            </div>
+                            <div style={{ fontSize: "13px", color: "#334155", lineHeight: 1.6 }}>
+                                <div><strong>Land Planted:</strong> {fmt(areaB, 0)} hectares</div>
+                                <div><strong>Total Harvest:</strong> {fmt(prodB, 0)} tonnes</div>
+                                <div style={{ marginTop: "4px", fontWeight: 600, color: "#b45309" }}>
+                                    Yield: {fmt(yieldB, 0)} kg/ha
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Best District verdict banner */}
+                    {bestDistrict && (
+                        <div style={{
+                            background: "#eef6ee",
+                            border: "1px solid #b8dab8",
+                            borderRadius: "8px",
+                            padding: "10px 14px",
+                            fontSize: "13px",
+                            color: "#1e3a24"
+                        }}>
+                            <strong>Best Performer: </strong> {bestReason}
+                        </div>
+                    )}
                 </div>
             ) : (
                 <p className="as-small as-muted">Production and land totals are not available for both districts in this selection.</p>
@@ -1496,9 +1552,7 @@ function ComparisonSection({ view, ahead }) {
     return (
         <div className="as-cmp">
             <VersusBar view={view} />
-            <p className="as-cmp-guide">
-                Each box starts with its answer in one sentence. The chart under it shows where the answer comes from.
-            </p>
+            
             <ScalePanel view={view} />
             <ConditionsPanel view={view} />
         </div>
@@ -1509,6 +1563,8 @@ function InsightsSuggestionsSection({ selection }) {
     const [data, setData] = useState(null);
     const [error, setError] = useState("");
     const [loading, setLoading] = useState(false);
+    const requestId = useRef(0);
+    const selectionKey = `${selection.crop}|${selection.season}|${selection.year}|${selection.district_a}|${selection.district_b}`;
     const dataMatchesSelection = data?.selection
         && data.selection.crop === selection.crop
         && data.selection.season === selection.season
@@ -1516,7 +1572,15 @@ function InsightsSuggestionsSection({ selection }) {
         && data.selection.district_a === selection.district_a
         && data.selection.district_b === selection.district_b;
 
+    useEffect(() => {
+        requestId.current += 1;
+        setData(null);
+        setError("");
+        setLoading(false);
+    }, [selectionKey]);
+
     async function generate() {
+        const currentRequest = ++requestId.current;
         setData(null);
         setError("");
         setLoading(true);
@@ -1526,11 +1590,11 @@ function InsightsSuggestionsSection({ selection }) {
                 timeoutMs: 90000,
                 body: selection,
             });
-            setData(result);
+            if (currentRequest === requestId.current) setData(result);
         } catch (requestError) {
-            setError(requestError.message);
+            if (currentRequest === requestId.current) setError(requestError.message);
         } finally {
-            setLoading(false);
+            if (currentRequest === requestId.current) setLoading(false);
         }
     }
 
@@ -1581,6 +1645,280 @@ function InsightsSuggestionsSection({ selection }) {
 /* -------------------------------------------------------------------------- */
 /*  Climate Risk & What-If Simulator                                         */
 /* -------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*  Feature: Soil & Climate Stress Radar                                      */
+/* -------------------------------------------------------------------------- */
+
+function StressRadarSection({ district, crop, season }) {
+    const [data, setData] = useState(null);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState("");
+
+    const targetDistrict = district || "GUNTUR";
+    const targetCrop = crop || "Rice";
+    const targetSeason = season || "Kharif";
+
+    useEffect(() => {
+        let active = true;
+        setLoading(true);
+        setData(null);
+        setError("");
+        const params = new URLSearchParams({
+            district: targetDistrict,
+            crop: targetCrop,
+            season: targetSeason,
+        });
+        fetch(`${API_URL}/dashboard/stress-radar?${params.toString()}`)
+            .then(async (res) => {
+                const body = await res.json();
+                if (!res.ok) throw new Error(body.detail || "Soil readings are not available for this selection.");
+                return body;
+            })
+            .then((resData) => {
+                if (active) {
+                    setData(resData);
+                    setLoading(false);
+                }
+            })
+            .catch(() => {
+                if (active) {
+                    setLoading(false);
+                    setError("Soil readings are not available for this selection.");
+                }
+            });
+        return () => { active = false; };
+    }, [targetDistrict, targetCrop, targetSeason]);
+
+    if (loading && !data) {
+        return (
+            <section className="as-block">
+                <div className="as-loading-line"><Spinner /> Calculating soil and weather stress risks...</div>
+            </section>
+        );
+    }
+
+    if (error) {
+        return <section className="as-block"><div className="as-loading-line">{error}</div></section>;
+    }
+    if (!data || !data.radar) return null;
+
+    return (
+        <section className="as-block" aria-labelledby="as-stress-radar-heading">
+            <SectionHead
+                id="as-stress-radar-heading"
+                title="Soil Readings & Field Checks"
+                subtitle={`District-level readings for ${displayDistrict(targetDistrict)} (${targetCrop}, ${targetSeason})`}
+            />
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "16px", marginTop: "14px" }}>
+                {data.radar.map((item) => {
+                    return (
+                        <div key={item.id} style={{
+                            background: "#fff",
+                            border: "1px solid #d8e4d5",
+                            borderRadius: "10px",
+                            padding: "16px",
+                            boxShadow: "0 1px 3px rgba(0,0,0,0.05)"
+                        }}>
+                            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "8px" }}>
+                                <span style={{ fontWeight: 600, fontSize: "15px", color: "#2C3E2D" }}>{item.name}</span>
+                                <span style={{
+                                    fontSize: "12px",
+                                    fontWeight: 700,
+                                    padding: "3px 8px",
+                                    borderRadius: "12px",
+                                    color: "#245236",
+                                    background: "#e8f5e9"
+                                }}>{item.level}</span>
+                            </div>
+                            <p style={{ margin: 0, fontSize: "13px", color: "#4a5a4a", lineHeight: 1.5 }}>
+                                {item.advice}
+                            </p>
+                        </div>
+                    );
+                })}
+            </div>
+        </section>
+    );
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Feature: What-If Yield Scenario Explorer                                  */
+/* -------------------------------------------------------------------------- */
+
+function WhatIfPlannerSection({ district, crop, season }) {
+    const [rain, setRain] = useState("normal");
+    const [temp, setTemp] = useState("normal");
+    const [result, setResult] = useState(null);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState("");
+
+    const targetDistrict = district || "GUNTUR";
+    const targetCrop = crop || "Rice";
+    const targetSeason = season || "Kharif";
+
+    useEffect(() => {
+        let active = true;
+        setLoading(true);
+        setResult(null);
+        setError("");
+        fetch(`${API_URL}/dashboard/what-if-planner`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                district: targetDistrict,
+                crop: targetCrop,
+                season: targetSeason,
+                rain_condition: rain,
+                temp_condition: temp,
+            }),
+        })
+            .then(async (res) => {
+                const body = await res.json();
+                if (!res.ok) throw new Error(body.detail || "Historical weather matches are not available.");
+                return body;
+            })
+            .then((resData) => {
+                if (active) {
+                    setResult(resData);
+                    setLoading(false);
+                }
+            })
+            .catch(() => {
+                if (active) {
+                    setLoading(false);
+                    setError("Historical weather matches are not available for this selection.");
+                }
+            });
+        return () => { active = false; };
+    }, [targetDistrict, targetCrop, targetSeason, rain, temp]);
+
+    return (
+        <section className="as-block" aria-labelledby="as-whatif-heading">
+            <SectionHead
+                id="as-whatif-heading"
+                title="What-If Yield Scenario Explorer"
+                subtitle={`Compare this outlook with similar recorded seasons in ${displayDistrict(targetDistrict)}`}
+            />
+            <div style={{
+                background: "#fff",
+                border: "1px solid #d8e4d5",
+                borderRadius: "10px",
+                padding: "18px",
+                marginTop: "14px",
+                boxShadow: "0 1px 4px rgba(0,0,0,0.05)"
+            }}>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "20px", marginBottom: "18px" }}>
+                    <div>
+                        <span style={{ display: "block", fontSize: "13px", fontWeight: 600, color: "#2C3E2D", marginBottom: "6px" }}>
+                            Rainfall Outlook:
+                        </span>
+                        <div style={{ display: "inline-flex", borderRadius: "6px", overflow: "hidden", border: "1px solid #cbd5e1" }}>
+                            {[
+                                { key: "dry", label: "Drier than usual" },
+                                { key: "normal", label: "Typical rain" },
+                                { key: "wet", label: "Wetter than usual" },
+                            ].map((opt) => (
+                                <button
+                                    key={opt.key}
+                                    type="button"
+                                    onClick={() => setRain(opt.key)}
+                                    style={{
+                                        padding: "7px 12px",
+                                        fontSize: "13px",
+                                        fontWeight: 600,
+                                        border: "none",
+                                        cursor: "pointer",
+                                        background: rain === opt.key ? "#2e7d32" : "#f8fafc",
+                                        color: rain === opt.key ? "#fff" : "#334155",
+                                    }}
+                                >
+                                    {opt.label}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
+
+                    <div>
+                        <span style={{ display: "block", fontSize: "13px", fontWeight: 600, color: "#2C3E2D", marginBottom: "6px" }}>
+                            Temperature Outlook:
+                        </span>
+                        <div style={{ display: "inline-flex", borderRadius: "6px", overflow: "hidden", border: "1px solid #cbd5e1" }}>
+                            {[
+                                { key: "cooler", label: "Cooler than usual" },
+                                { key: "normal", label: "Typical temperature" },
+                                { key: "hot", label: "Hotter than usual" },
+                            ].map((opt) => (
+                                <button
+                                    key={opt.key}
+                                    type="button"
+                                    onClick={() => setTemp(opt.key)}
+                                    style={{
+                                        padding: "7px 12px",
+                                        fontSize: "13px",
+                                        fontWeight: 600,
+                                        border: "none",
+                                        cursor: "pointer",
+                                        background: temp === opt.key ? "#2e7d32" : "#f8fafc",
+                                        color: temp === opt.key ? "#fff" : "#334155",
+                                    }}
+                                >
+                                    {opt.label}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+
+                {loading && !result ? (
+                    <div className="as-loading-line"><Spinner /> Finding similar past seasons...</div>
+                ) : error ? (
+                    <div className="as-loading-line">{error}</div>
+                ) : result ? (
+                    <div>
+                        <div style={{
+                            display: "grid",
+                            gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+                            gap: "12px",
+                            padding: "14px",
+                            background: "#f4f8f4",
+                            borderRadius: "8px",
+                            marginBottom: "12px"
+                        }}>
+                            <div>
+                                <small style={{ color: "#64748b", fontSize: "12px" }}>District average across recorded years</small>
+                                <div style={{ fontSize: "18px", fontWeight: 700, color: "#334155" }}>
+                                    {result.district_average_yield_kg_ha.toLocaleString()} kg/ha
+                                </div>
+                            </div>
+                            <div>
+                                <small style={{ color: "#64748b", fontSize: "12px" }}>Average in closest past seasons</small>
+                                <div style={{
+                                    fontSize: "18px",
+                                    fontWeight: 700,
+                                    color: "#334155"
+                                }}>
+                                    {result.analog_average_yield_kg_ha.toLocaleString()} kg/ha
+                                    <span style={{ fontSize: "13px", marginLeft: "6px" }}>
+                                        ({result.analog_year_count} years)
+                                    </span>
+                                </div>
+                            </div>
+                            <div>
+                                <small style={{ color: "#64748b", fontSize: "12px" }}>Observed range in those years</small>
+                                <div style={{ fontSize: "14px", fontWeight: 600, color: "#475569" }}>
+                                    {result.analog_range_low_kg_ha.toLocaleString()} - {result.analog_range_high_kg_ha.toLocaleString()} kg/ha
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                ) : null}
+            </div>
+        </section>
+    );
+}
 
 function ClimateSimulatorSection({ district, crop, season }) {
     const [rainDelta, setRainDelta] = useState(0);
@@ -1722,7 +2060,6 @@ function ClimateSimulatorSection({ district, crop, season }) {
                             <div className="as-mitigation-box">
                                 <strong>Historical Analog & Field Guidance:</strong>
                                 <p>{result.mitigation_advice}</p>
-                                <p>Matched records used: {result.historical_pairs}. This is a historical example, not a yield forecast.</p>
                             </div>
                         </div>
                     ) : null}
@@ -2310,11 +2647,9 @@ function Report({ view, status, error, overview, overviewStatus, save }) {
                 district_a: view.nameA,
                 district_b: view.nameB,
             }} />
+            <StressRadarSection district={view.nameA} crop={view.crop} season={view.season} />
+            <WhatIfPlannerSection district={view.nameA} crop={view.crop} season={view.season} />
             <ClimateSimulatorSection district={view.nameA} crop={view.crop} season={view.season} />
-
-            <p className="as-footnote">
-                These are observed differences in the records. They do not show why the districts differ.
-            </p>
         </div>
     );
 }
@@ -3079,6 +3414,8 @@ export default function Dashboard() {
                                     ) : (
                                         <>
                                             <StartPanel />
+                                            <StressRadarSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
+                                            <WhatIfPlannerSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
                                             <ClimateSimulatorSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
                                             <SowingAdvisorSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} season={filters.season || "Kharif"} />
                                             <FertilizerSaverSection district={filters.districtA || "GUNTUR"} crop={filters.crop || "Rice"} />

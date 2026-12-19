@@ -511,7 +511,7 @@ export default function YieldPrediction() {
                             </span>
                             <div>
                                 <h2 id="yp-form-title">What would you like to estimate?</h2>
-                                <p>Estimates cover the past years 2011 to 2014. They are not forecasts for future seasons.</p>
+                                
                             </div>
                         </header>
 
@@ -679,10 +679,7 @@ export default function YieldPrediction() {
                                         {question}
                                     </button>
                                 ))}
-                                <small>
-                                    AgriScope AI cannot see live weather, market prices or advisories. Confirm pest and
-                                    treatment advice locally.
-                                </small>
+                                
                             </div>
                         )}
 

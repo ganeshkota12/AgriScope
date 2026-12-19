@@ -1,0 +1,328 @@
+\setlength{\emergencystretch}{3em}
+\chapter{RESULTS AND ANALYSIS}
+
+\section{Introduction}
+This chapter presents the results produced by AgriScope, a crop yield analysis and decision support application for Andhra Pradesh.
+The application brings together historical crop yield, weather, soil, and satellite information.
+It provides crop yield estimates, district comparisons, historical trends, and simple actions based on the selected data.
+The results in this chapter are reported for Rice and Dry Chillies.
+
+The dashboard is designed to let a user select a crop, district, season, and year.
+The comparison page then shows recorded yield and related observations for the selected districts.
+The prediction page presents an estimated yield alongside the observed value when that record is available.
+
+\section{Data Used in the Analysis}
+The analysis uses crop yield records together with environmental features prepared for the model experiments.
+The Rice model experiment used masked satellite observations, weather features, soil features, and crop yield information.
+The Dry Chillies model experiment used district summarized satellite information, weather features, soil features, and crop yield information.
+The two crop experiments used different satellite feature preparation methods.
+
+\begin{table}[H]
+\centering
+\caption{Summary of crop datasets and satellite feature preparation}
+\label{tab:crop-dataset-summary}
+\begin{tabularx}{\textwidth}{|l|X|X|}
+\hline
+\textbf{Crop} & \textbf{Data groups} & \textbf{Satellite data used} \\
+\hline
+Rice & Crop yield, weather, soil, and satellite data & Masked satellite data \\
+\hline
+Dry Chillies & Crop yield, weather, soil, and satellite data & District summarized satellite data \\
+\hline
+\end{tabularx}
+\end{table}
+
+The Rice dataset used for the reported experiment contains records for four districts.
+The districts shown by the Rice prediction interface are East Godavari, Guntur, Krishna, and Kurnool.
+The Dry Chillies experiment covers all thirteen districts included in its district level dataset.
+
+Weather features describe recorded seasonal conditions such as rainfall and temperature.
+Soil features describe available district or spatial soil measurements.
+Satellite features summarize crop or vegetation observations prepared for the relevant dataset.
+Crop yield is the target value used to train and evaluate the regression models.
+
+\section{Model Evaluation}
+The regression models estimate crop yield from the input features available in each crop dataset.
+Model performance is reported using the coefficient of determination, written as $R^2$.
+An $R^2$ score measures how much of the variation in the observed target values is explained by the model on the evaluated data.
+A score closer to one indicates a stronger fit on that evaluation set.
+The score must be read together with the crop, districts, period, and feature setup used in the evaluation.
+
+\begin{table}[H]
+\centering
+\caption{Reported crop yield model evaluation results}
+\label{tab:model-results}
+\begin{tabularx}{\textwidth}{|l|l|l|l|X|}
+\hline
+\textbf{Crop} & \textbf{Reported $R^2$} & \textbf{District coverage} & \textbf{Evaluation period} & \textbf{Satellite input} \\
+\hline
+Rice & 0.752 & Four districts & 2011--2014 & Masked satellite data \\
+\hline
+Dry Chillies & 0.70 & Thirteen districts & As evaluated in the project & District summarized satellite data \\
+\hline
+\end{tabularx}
+\end{table}
+
+The Rice result of $R^2=0.752$ is reported for the four district experiment evaluated over 2011--2014.
+Its inputs include masked satellite, weather, soil, and crop yield data.
+The Dry Chillies result of $R^2=0.70$ is reported for the experiment using district summarized satellite, weather, soil, and crop yield data across thirteen districts.
+These are crop specific evaluation results and are not a direct comparison of the crops.
+
+\section{Rice Yield Prediction Results}
+The Rice prediction screen allows the user to choose a district, season, and year from the supported Rice records.
+After selection, AgriScope displays the estimated yield in kilograms per hectare.
+When the selected year also has an observed record, the screen compares the estimate with that recorded yield.
+This helps the user see the prediction and the historical value together.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{Chapters/Images/rice-yield-prediction-krishna-2014.png}
+\caption{Rice yield estimate and recorded yield for Krishna in Kharif 2014}
+\label{fig:rice-yield-prediction}
+\end{figure}
+
+Figure~\ref{fig:rice-yield-prediction} shows the Rice prediction interface for Krishna in Kharif 2014.
+The display includes the estimated yield and the recorded yield for the selected case.
+The interface also states the difference between the estimate and the observed value in simple terms.
+
+The Rice experiment is limited to the four districts used in the masked satellite model setup.
+The prediction interface uses the connected Rice model and returns a result for the selected supported district and year.
+The displayed estimate is an application output from the trained model and the selected input row.
+
+\begin{table}[H]
+\centering
+\caption{Information shown with the Rice yield estimate}
+\label{tab:rice-prediction-fields}
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Output field} & \textbf{Meaning} \\
+\hline
+Selected crop & Rice (Paddy), the crop being estimated \\
+\hline
+Selected district & The district associated with the selected input record \\
+\hline
+Season and year & The period used to retrieve the model input values \\
+\hline
+Estimated yield & Model output expressed in kilograms per hectare \\
+\hline
+Recorded yield & Historical yield value, when a matching record is available \\
+\hline
+Estimate comparison & A plain language comparison of the estimate and recorded yield \\
+\hline
+\end{tabularx}
+\end{table}
+
+\section{District Comparison Results}
+AgriScope provides a district comparison view for inspecting crop performance and related conditions.
+The user selects a crop, season, year, and two districts before running the analysis.
+The results include yield, total harvest, planted area, and available weather, soil, and satellite measurements.
+The comparison reports the recorded values for each selected district.
+
+The comparison view helps show how yield per hectare differs from total harvested production.
+A district can produce more total harvest because it planted more area, even when its yield per hectare is lower.
+For this reason, the dashboard reports both land planted and total harvest alongside yield.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth]{Chapters/Images/district-comparison-insights.png}
+\caption{District comparison with generated data based insights and suggestions}
+\label{fig:district-comparison-insights}
+\end{figure}
+
+Figure~\ref{fig:district-comparison-insights} presents a district comparison and the generated insights and suggestions.
+The values and text on the screenshot correspond to the selections visible in the application when it was captured.
+The AI generated summary is intended to explain the selected comparison in direct language.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth]{Chapters/Images/dry-chilli-detailed-comparison.png}
+\caption{Detailed Dry Chillies district comparison with yield, area, weather, satellite, and soil values}
+\label{fig:chilli-detailed-comparison}
+\end{figure}
+
+The detailed comparison separates information into harvest, weather, satellite, and soil groups.
+This layout makes it possible to inspect the recorded values side by side.
+The dashboard reports measurements as observations and does not treat a difference as proof of cause.
+
+\section{District Yield Overview}
+The district yield overview places the selected districts in the context of the available records.
+It includes the selected year values, historical average yield, yield trend, and district ranking where the data supports those summaries.
+The view provides a wider context than a single year comparison.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth]{Chapters/Images/district-yield-overview.png}
+\caption{Historical yield trends and district ranking for a selected comparison}
+\label{fig:district-yield-overview}
+\end{figure}
+
+Figure~\ref{fig:district-yield-overview} shows the selected districts against their historical yield records.
+The line chart presents the recorded yield over time, while the ranking panel shows their relative position in the selected year.
+Gaps in a line indicate years for which the selected district has no matching record.
+
+\begin{table}[H]
+\centering
+\caption{Main measures available in the district comparison}
+\label{tab:comparison-measures}
+\begin{tabularx}{\textwidth}{|l|X|X|}
+\hline
+\textbf{Measure} & \textbf{Unit or form} & \textbf{Use in the comparison} \\
+\hline
+Yield & Kilograms per hectare & Compares crop productivity per unit of land \\
+\hline
+Total harvest & Tonnes & Shows recorded total crop production \\
+\hline
+Land planted & Hectares & Shows the area planted with the selected crop \\
+\hline
+Rainfall & Millimetres & Compares recorded seasonal rain where available \\
+\hline
+Temperature & Degrees Celsius & Compares the available seasonal temperature reading \\
+\hline
+Satellite greenness & Index value & Summarizes a satellite vegetation measurement \\
+\hline
+Soil measurements & Dataset units & Shows the available district or spatial soil values \\
+\hline
+\end{tabularx}
+\end{table}
+
+\section{Insights and Suggestions}
+The insights and suggestions feature is generated for the currently selected crop, district pair, season, and year.
+The user activates the generation button after running a comparison.
+The selected comparison data is sent to the application service, which prepares direct observations and practical next steps.
+The returned result is displayed under separate Insights and Suggestions headings.
+
+The insight statements can compare yield, rainfall, soil readings, temperature, or satellite greenness when those values are available.
+Suggestions are framed as checks or actions that a farmer can consider using the comparison as context.
+They should not state that one observed condition caused a yield difference unless a suitable causal study supports that conclusion.
+
+\begin{table}[H]
+\centering
+\caption{How comparison data supports the insight and suggestion feature}
+\label{tab:insight-data}
+\begin{tabularx}{\textwidth}{|l|X|X|}
+\hline
+\textbf{Available data} & \textbf{Example observation} & \textbf{Practical next step} \\
+\hline
+Yield & One district recorded a higher yield per hectare & Review the yield gap and the farm conditions \\
+\hline
+Rainfall & Early or growing stage rain differs between districts & Check field moisture or drainage conditions \\
+\hline
+Soil & Soil readings differ between the districts & Use a field soil test before changing inputs \\
+\hline
+Satellite & Crop greenness differs between the districts & Scout the field for crop stress before treatment \\
+\hline
+\end{tabularx}
+\end{table}
+
+The advice is kept simple and tied to the comparison where the underlying measurement is available.
+A district level measurement is not a substitute for a test from an individual farm plot.
+Farmers can use the suggestions as prompts for field inspection and local follow up.
+
+\section{What If Yield Scenario Explorer}
+The What If Yield Scenario Explorer allows a user to compare a selected weather outlook with similar recorded seasons.
+The available controls include rainfall outlook and temperature outlook.
+The application reports the district average, the average yield across the closest recorded seasons, and the observed range for those seasons.
+It also presents a short action tip related to the selected outlook.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\textwidth]{Chapters/Images/what-if-yield-scenario.png}
+\caption{What If Yield Scenario Explorer with rainfall and temperature outlook selections}
+\label{fig:what-if-scenario}
+\end{figure}
+
+Figure~\ref{fig:what-if-scenario} shows the selected rainfall and temperature outlook and the historical season comparison.
+The output is based on recorded seasons that are similar to the selected conditions.
+It provides a historical reference for discussion and planning.
+
+\begin{table}[H]
+\centering
+\caption{What If scenario output fields}
+\label{tab:what-if-fields}
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Output} & \textbf{Description} \\
+\hline
+District average & Mean yield across the recorded years available for the selected district and crop \\
+\hline
+Closest season average & Average observed yield for the historical seasons closest to the selected outlook \\
+\hline
+Observed range & Lowest and highest recorded yield in the matched historical seasons \\
+\hline
+Action tip & Short field check or planning step associated with the selected outlook \\
+\hline
+\end{tabularx}
+\end{table}
+
+\section{Application Workflow}
+The main application workflow connects data selection, model inference, comparison, and explanation.
+The user selects the crop and the relevant location or comparison settings.
+The application retrieves the matching input features and sends them to the corresponding prediction or comparison service.
+The result is rendered in the dashboard for the user to inspect.
+
+\begin{table}[H]
+\centering
+\caption{AgriScope result workflow}
+\label{tab:result-workflow}
+\begin{tabularx}{\textwidth}{|c|l|X|}
+\hline
+\textbf{Step} & \textbf{Stage} & \textbf{Description} \\
+\hline
+1 & Select & Choose crop, district, season, year, or district pair \\
+\hline
+2 & Retrieve & Load the matching crop and environmental features \\
+\hline
+3 & Estimate & Generate a yield estimate when the prediction service is requested \\
+\hline
+4 & Compare & Display observed yield, harvest, area, and available conditions \\
+\hline
+5 & Explain & Generate short insights and suggestions from the current comparison \\
+\hline
+6 & Review & Use the outputs as information for further field level checking \\
+\hline
+\end{tabularx}
+\end{table}
+
+\section{User Interface Results}
+The user interface organizes the result around a small number of clear tasks.
+The prediction view presents the selected inputs and the yield estimate.
+The comparison view presents two districts using consistent units and labels.
+The insight section separates observations from recommended next steps.
+The scenario explorer presents a historical comparison for a selected weather outlook.
+
+The screenshots in this chapter were captured from the running AgriScope application.
+They document the visible outputs and provide examples of how a user interacts with the system.
+The screenshots are included from the project Images folder.
+
+\section{Discussion}
+The reported model scores summarize performance on their stated evaluation sets.
+Rice and Dry Chillies use different satellite summaries and different district coverage.
+Their scores therefore describe their respective experiments and should not be interpreted as a controlled head to head comparison.
+
+The application combines model estimates with historical records and observed environmental measurements.
+A prediction is an estimate based on the inputs and model used by the system.
+A comparison is a summary of recorded values for the chosen selection.
+These outputs support review but do not replace field measurements or professional agronomic advice.
+
+A central design goal is to make the values understandable to farmers and project reviewers.
+For this reason, the interface uses familiar labels, clear units, district names, and short explanations.
+Comparison insights are generated only after a user requests them for the current selection.
+
+\section{Limitations}
+The quality of an output depends on the coverage and quality of the source records.
+Some district, season, year, or measurement combinations may not have a matching value.
+A missing record should not be interpreted as a zero measurement.
+District level soil values may not represent variation within an individual farm.
+Satellite readings can be affected by spatial resolution, clouds, and the timing of image observations.
+
+Historical weather matches describe similar recorded conditions and are not future weather forecasts.
+The What If explorer reports historical analog results and should not be treated as a guaranteed future yield.
+Likewise, an observed association between a weather or soil value and yield does not prove a causal relationship.
+Farm level decisions should consider local observations and current conditions.
+
+\section{Chapter Summary}
+This chapter presented the crop datasets, model evaluation results, and main outputs of AgriScope.
+The Rice model result is reported as $R^2=0.752$ for four districts over 2011--2014 using masked satellite, weather, soil, and crop yield data.
+The Dry Chillies result is reported as $R^2=0.70$ for thirteen districts using district summarized satellite, weather, soil, and crop yield data.
+The application provides yield estimates, side by side district comparisons, AI generated insights and suggestions, and a historical What If scenario view.
+The screenshots and tables document these results in the application.

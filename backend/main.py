@@ -361,6 +361,162 @@ def delete_saved(item_id: str, authorization: str | None = Header(default=None))
     raise HTTPException(status_code=404, detail="Saved comparison not found.")
 
 
+@app.get("/dashboard/stress-radar")
+def stress_radar(district: str, crop: str, season: str):
+    """Return simple soil screening indicators from measured district-level data."""
+    dist_norm = district.strip().title()
+    crop_key = crop.strip().casefold()
+    crop_clean = "Rice" if crop_key == "rice" else "Dry chillies" if crop_key == "dry chillies" else None
+    season_clean = season.strip().title()
+    if crop_clean is None:
+        raise HTTPException(status_code=422, detail="Crop must be Rice or Dry chillies.")
+    if season_clean not in {"Kharif", "Rabi"}:
+        raise HTTPException(status_code=422, detail="Season must be Kharif or Rabi.")
+    if crop_clean == "Rice" and district.casefold() not in {name.casefold() for name in RICE_DASHBOARD_DISTRICTS}:
+        raise HTTPException(status_code=422, detail="Rice soil data is available for East Godavari, Guntur, Krishna, and Kurnool.")
+
+    soil_frame = rice_dashboard_data if crop_clean == "Rice" else history
+    soil_match = soil_frame[
+        soil_frame["district_key"].astype(str).str.casefold().eq(district.casefold())
+        & soil_frame["crop"].astype(str).str.casefold().eq(crop_clean.casefold())
+        & soil_frame["season"].astype(str).str.casefold().eq(season_clean.casefold())
+    ]
+    if soil_match.empty:
+        raise HTTPException(status_code=404, detail="No soil readings are available for this district, crop, and season.")
+
+    def measured_median(column):
+        if column not in soil_match:
+            return None
+        values = pd.to_numeric(soil_match[column], errors="coerce").dropna()
+        return float(values.median()) if not values.empty else None
+
+    soc = measured_median("soc_0_5cm_g_kg")
+    ph = measured_median("phh2o_0_5cm_ph")
+    clay = measured_median("clay_0_5cm_pct")
+    if any(value is None for value in (soc, ph, clay)):
+        raise HTTPException(status_code=404, detail="Measured soil readings are incomplete for this selection.")
+
+    return {
+        "district": dist_norm,
+        "crop": crop_clean,
+        "season": season_clean,
+        "basis": "District-level soil readings. Check your own field before changing farm inputs.",
+        "radar": [
+            {
+                "id": "moisture",
+                "name": "Clay in topsoil",
+                "level": f"{clay:.1f}%",
+                "advice": "Use this clay reading together with field moisture and drainage checks when planning water use.",
+            },
+            {
+                "id": "leaching",
+                "name": "Soil organic carbon",
+                "level": f"{soc:.1f} g/kg",
+                "advice": "Use a field soil test and local crop advice before choosing manure or fertilizer amounts.",
+            },
+            {
+                "id": "ph",
+                "name": "Soil pH",
+                "level": f"{ph:.1f}",
+                "advice": "Check your field pH with a soil test before applying lime, gypsum, or another soil amendment.",
+            }
+        ]
+    }
+
+
+class WhatIfScenarioRequest(BaseModel):
+    district: str
+    crop: str
+    season: str
+    rain_condition: str = "normal"  # dry, normal, wet
+    temp_condition: str = "normal"  # cooler, normal, hot
+
+
+@app.post("/dashboard/what-if-planner")
+def what_if_planner(request: WhatIfScenarioRequest):
+    """Summarize observed yields in the closest historical weather analog seasons."""
+    district = request.district.strip()
+    crop_key = request.crop.strip().casefold()
+    crop = "Rice" if crop_key == "rice" else "Dry chillies" if crop_key == "dry chillies" else None
+    season = request.season.strip().title()
+    if crop is None:
+        raise HTTPException(status_code=422, detail="Crop must be Rice or Dry chillies.")
+    if season not in {"Kharif", "Rabi"}:
+        raise HTTPException(status_code=422, detail="Season must be Kharif or Rabi.")
+    if request.rain_condition not in {"dry", "normal", "wet"}:
+        raise HTTPException(status_code=422, detail="Rain condition must be dry, normal, or wet.")
+    if request.temp_condition not in {"cooler", "normal", "hot"}:
+        raise HTTPException(status_code=422, detail="Temperature condition must be cooler, normal, or hot.")
+    if crop == "Rice" and district.casefold() not in {name.casefold() for name in RICE_DASHBOARD_DISTRICTS}:
+        raise HTTPException(status_code=422, detail="Rice scenarios are available for East Godavari, Guntur, Krishna, and Kurnool.")
+
+    weather_columns = [
+        "pre_weather_rainfall_mm_sum_early",
+        "pre_weather_rainfall_mm_sum_vegetative",
+        "pre_weather_t2m_mean_c_early",
+        "pre_weather_t2m_mean_c_vegetative",
+    ]
+    selection = history[
+        history["district_key"].astype(str).str.casefold().eq(district.casefold())
+        & history["crop"].astype(str).str.casefold().eq(crop.casefold())
+        & history["season"].astype(str).str.casefold().eq(season.casefold())
+    ].copy()
+    if selection.empty:
+        raise HTTPException(status_code=404, detail="No historical records match this district, crop, and season.")
+    if any(column not in selection for column in weather_columns):
+        raise HTTPException(status_code=404, detail="Historical weather readings are not available for this selection.")
+
+    selection["yield_t_ha"] = pd.to_numeric(selection["yield_t_ha"], errors="coerce")
+    selection["rain_total_mm"] = selection[weather_columns[:2]].apply(pd.to_numeric, errors="coerce").sum(axis=1, min_count=2)
+    selection["temperature_c"] = selection[weather_columns[2:]].apply(pd.to_numeric, errors="coerce").mean(axis=1)
+    selection = selection.dropna(subset=["yield_t_ha", "rain_total_mm", "temperature_c"])
+    if selection.empty:
+        raise HTTPException(status_code=404, detail="There are not enough matching historical yield and weather readings for this scenario.")
+
+    rain_target_quantile = {"dry": 0.2, "normal": 0.5, "wet": 0.8}[request.rain_condition]
+    temp_target_quantile = {"cooler": 0.2, "normal": 0.5, "hot": 0.8}[request.temp_condition]
+    rain_target = float(selection["rain_total_mm"].quantile(rain_target_quantile))
+    temp_target = float(selection["temperature_c"].quantile(temp_target_quantile))
+    rain_scale = max(float(selection["rain_total_mm"].std()), 1.0)
+    temp_scale = max(float(selection["temperature_c"].std()), 0.1)
+    selection["analog_distance"] = (
+        ((selection["rain_total_mm"] - rain_target) / rain_scale) ** 2
+        + ((selection["temperature_c"] - temp_target) / temp_scale) ** 2
+    ) ** 0.5
+    analogs = selection.nsmallest(min(5, len(selection)), "analog_distance")
+    baseline_kg = float(selection["yield_t_ha"].mean() * 1000.0)
+    analog_yields = analogs["yield_t_ha"] * 1000.0
+    analog_average_kg = float(analog_yields.mean())
+    difference_kg = analog_average_kg - baseline_kg
+
+    if request.rain_condition == "dry":
+        farmer_tip = "For a drier-than-usual season, check field moisture and plan irrigation around the crop stage and available water."
+    elif request.rain_condition == "wet":
+        farmer_tip = "For a wetter-than-usual season, check field drains and local rain updates, especially after heavy rain."
+    else:
+        farmer_tip = "Use the local weather outlook and field conditions to plan irrigation and crop work."
+    if request.temp_condition == "hot":
+        farmer_tip += " Watch for heat stress and follow local crop advisories."
+
+    return {
+        "district": district.title(),
+        "crop": crop,
+        "season": season,
+        "district_average_yield_kg_ha": round(baseline_kg),
+        "analog_average_yield_kg_ha": round(analog_average_kg),
+        "difference_from_district_average_kg_ha": round(difference_kg),
+        "analog_range_low_kg_ha": round(float(analog_yields.min())),
+        "analog_range_high_kg_ha": round(float(analog_yields.max())),
+        "analog_year_count": int(len(analogs)),
+        "rainfall_target_percentile": int(rain_target_quantile * 100),
+        "temperature_target_percentile": int(temp_target_quantile * 100),
+        "note": "Past yield records from this district's closest rainfall and temperature matches.",
+        "farmer_tip": farmer_tip,
+        "rain_selected": request.rain_condition,
+        "temp_selected": request.temp_condition,
+    }
+
+
 @app.get("/dashboard/crop-advisor")
 def crop_advisor(district: str, season: str):
     rice_rows = rice_dashboard_data[
@@ -769,14 +925,74 @@ def dashboard_insights(request: ComparisonInsightsRequest):
     comparison_data = dashboard_compare(
         request.district_a, request.district_b, request.crop, request.season, request.year
     )
-    prompt = f"""You are AgriScope AI. Write in simple, clear {request.language}.
-Use the exact crop, districts, season, and year from the supplied comparison. Use its yield data and the weather, satellite, and soil readings that are available. Do not replace these with another dataset.
-Return valid JSON with exactly these keys: insights and suggestions. Each key must contain exactly two objects.
-Each insight object must have a short, clear heading and one short detail sentence with the supporting numbers. Focus on the strongest real patterns, such as which district had higher yield and how its measured rain, temperature, greenness, or soil reading compared. Describe patterns; do not claim they prove a cause. Never use an insight to say data is missing.
-Each suggestion object must have a short action heading and one direct action sentence. Make suggestions useful for the selected crop and tied to the observed readings or widely accepted crop care. Examples of heading style: 'Plan irrigation', 'Use split nitrogen', 'Keep drainage clear', 'Scout for pests'. Do not recommend an action that does not fit this crop. Do not claim a pest or boron deficiency because these are not measured; never prescribe pesticide or nutrient amounts. Keep each detail to one sentence and skip theory.
-Do not mention missing data, unavailable fields, data collection, or limitations in the four items. If there are not two strong measured patterns, use another measured yield comparison or trend. Avoid invented facts and technical language.
-Comparison data: {json.dumps(comparison_data, ensure_ascii=False, default=str)[:16000]}
-"""
+
+    # Extract clean numbers to feed Groq directly
+    rec_a = comparison_data.get("records", {}).get(request.district_a, {})
+    rec_b = comparison_data.get("records", {}).get(request.district_b, {})
+    meas_a = comparison_data.get("measurements", {}).get(request.district_a, {})
+    meas_b = comparison_data.get("measurements", {}).get(request.district_b, {})
+
+    summary_for_ai = {
+        "crop": request.crop,
+        "season": request.season,
+        "year": request.year,
+        "district_A": {
+            "name": request.district_a,
+            "yield_kg_ha": rec_a.get("Yield_kg_ha"),
+            "rain_early_mm": meas_a.get("rain_early"),
+            "rain_growing_mm": meas_a.get("rain_leafy"),
+            "soil_richness_carbon": meas_a.get("carbon"),
+            "soil_clay_pct": meas_a.get("clay"),
+            "soil_ph": meas_a.get("ph"),
+            "crop_greenness_ndvi": meas_a.get("greenness"),
+        },
+        "district_B": {
+            "name": request.district_b,
+            "yield_kg_ha": rec_b.get("Yield_kg_ha"),
+            "rain_early_mm": meas_b.get("rain_early"),
+            "rain_growing_mm": meas_b.get("rain_leafy"),
+            "soil_richness_carbon": meas_b.get("carbon"),
+            "soil_clay_pct": meas_b.get("clay"),
+            "soil_ph": meas_b.get("ph"),
+            "crop_greenness_ndvi": meas_b.get("greenness"),
+        }
+    }
+
+    prompt = f"""You are an agricultural advisor talking directly to local Indian farmers and field officers.
+Write in very simple English. Use only the numbers and facts included in the data.
+
+Here is the real field and harvest data for {request.crop} in {request.season} {request.year}:
+{json.dumps(summary_for_ai, indent=2, ensure_ascii=False, default=str)}
+
+Task:
+Return a JSON object with exactly two keys: "insights" (array of exactly 4 direct items) and "suggestions" (array of exactly 4 direct items).
+
+1. INSIGHTS RULES:
+- Return four different observations. Use the recorded yield and any available rain, soil, temperature, or satellite readings.
+- Compare numbers directly. Do not say weather or soil caused a yield difference.
+- Do not invent numbers or repeat a generic statement. If a measurement is unavailable, use another real yield-history fact in the comparison data.
+
+2. SUGGESTIONS RULES:
+- Return four different, short, practical actions that fit {request.crop} and the available readings.
+- Tie each action to one named district and a specific reading or comparison fact from the data. For example, if early rain is lower in one district, tell the farmer there to check field moisture before irrigating. Do not repeat the same generic suggestions for every pair.
+- Prefer checking field moisture when early rain is lower, checking drainage after higher growing-stage rain, checking soil before changing fertilizer when soil readings differ, and field scouting when satellite greenness is lower.
+- Do not give fertilizer or manure quantities, irrigation schedules, pesticides, or soil treatments. The supplied data has no field-specific NPK tests or pest counts.
+
+Return ONLY valid JSON like:
+{{
+  "insights": [
+    {{"heading": "Short Title", "detail": "One simple direct sentence using real numbers."}},
+    {{"heading": "Short Title", "detail": "One simple direct sentence using real numbers."}},
+    {{"heading": "Short Title", "detail": "One simple direct sentence using real numbers."}},
+    {{"heading": "Short Title", "detail": "One simple direct sentence using real numbers."}}
+  ],
+  "suggestions": [
+    {{"heading": "Short Action Title", "detail": "One practical action sentence for the farmer."}},
+    {{"heading": "Short Action Title", "detail": "One practical action sentence for the farmer."}},
+    {{"heading": "Short Action Title", "detail": "One practical action sentence for the farmer."}},
+    {{"heading": "Short Action Title", "detail": "One practical action sentence for the farmer."}}
+  ]
+}}"""
     try:
         raw = generate_grok_answer(prompt, json_mode=True)
         result = json.loads(raw)
@@ -796,62 +1012,209 @@ Comparison data: {json.dumps(comparison_data, ensure_ascii=False, default=str)[:
     def normalize_items(items):
         if isinstance(items, dict):
             items = list(items.values())
-        if not isinstance(items, list) or len(items) < 2:
+        if not isinstance(items, list) or len(items) < 4:
             return None
         normalized = []
-        for item in items[:2]:
+        for item in items[:4]:
             if isinstance(item, str):
                 text = item.strip()
                 if not text:
-                    return None
+                    continue
                 heading, separator, detail = text.partition(":")
                 if not separator:
                     words = text.split()
-                    heading = " ".join(words[:6]).rstrip(".,;:")
+                    heading = " ".join(words[:5]).rstrip(".,;:")
                     detail = text
                 normalized.append({"heading": heading.strip(), "detail": detail.strip() or text})
                 continue
             if not isinstance(item, dict):
-                return None
+                continue
             heading = item.get("heading") or item.get("title") or item.get("action") or item.get("name")
             detail = item.get("detail") or item.get("reason") or item.get("explanation") or item.get("why") or item.get("description")
             if not isinstance(heading, str) or not heading.strip() or not isinstance(detail, str) or not detail.strip():
-                return None
+                continue
             normalized.append({"heading": heading.strip(), "detail": detail.strip()})
-        return normalized
+        unique_details = {item["detail"].strip().casefold() for item in normalized}
+        return normalized if len(normalized) == 4 and len(unique_details) == 4 else None
 
     insights = normalize_items(insights)
     suggestions = normalize_items(suggestions)
+    if insights and suggestions:
+        insight_text = " ".join(f"{item['heading']} {item['detail']}" for item in insights)
+        suggestion_text = " ".join(f"{item['heading']} {item['detail']}" for item in suggestions)
+        makes_causal_claim = re.search(
+            r"\b(caus(?:e|ed|es|ing)|boost(?:ed|s)?|resulted in|led to|improved yield|lowered yield)\b",
+            insight_text,
+            flags=re.IGNORECASE,
+        )
+        unsupported_treatment = re.search(
+            r"\b(urea|nitrogen|neem|pesticide|gypsum|lime|micronutrient|biofertiliz)\b|\b\d+(?:\.\d+)?\s*(?:t/ha|tonnes?/ha|kg/ha|days?|weeks?)\b|\b(?:apply|add|use|spray)\b.{0,50}\b(?:fertili[sz]er|manure|compost|lime|gypsum|pesticide)\b",
+            suggestion_text,
+            flags=re.IGNORECASE,
+        )
+        allowed_numbers = {float(request.year)}
+
+        def collect_numeric_values(value):
+            if isinstance(value, dict):
+                for nested in value.values():
+                    collect_numeric_values(nested)
+            elif isinstance(value, list):
+                for nested in value:
+                    collect_numeric_values(nested)
+            elif isinstance(value, (int, float)) and not isinstance(value, bool):
+                for number in (float(value), float(value) * 1000.0):
+                    allowed_numbers.update(round(number, digits) for digits in (0, 1, 2))
+
+        collect_numeric_values(summary_for_ai)
+        response_numbers = re.findall(r"(?<![\w.])\d[\d,]*(?:\.\d+)?", insight_text + " " + suggestion_text)
+        invented_number = any(
+            not any(abs(float(token.replace(",", "")) - known) < 0.011 for known in allowed_numbers)
+            for token in response_numbers
+        )
+        if makes_causal_claim or unsupported_treatment or invented_number:
+            insights = suggestions = None
+
     if not insights or not suggestions:
-        text_prompt = f"""You are AgriScope AI. Use simple English and the exact selected districts, crop, season, year, yield, and available weather readings below.
-Write exactly four lines and nothing else, using this format:
-INSIGHT: short heading | one short data-based sentence
-INSIGHT: short heading | one short data-based sentence
-SUGGESTION: short action heading | one direct action sentence
-SUGGESTION: short action heading | one direct action sentence
-Use real values from the data. Do not mention missing data, claim a cause, invent a pest or nutrient problem, or give pesticide/fertilizer amounts. Make actions suitable for this crop.
-Selected comparison data: {json.dumps(comparison_data, ensure_ascii=False, default=str)[:16000]}
-"""
-        plain = generate_grok_answer(text_prompt)
-        parsed = {"insights": [], "suggestions": []}
-        for line in plain.splitlines():
-            label, separator, content = line.strip().partition(":")
-            category = label.strip().casefold().lstrip("0123456789.- ")
-            if not separator or not (category.startswith("insight") or category.startswith("suggestion")):
+        # Use concrete comparison facts when the AI is unavailable or returns weak JSON.
+        y_a = rec_a.get("Yield_kg_ha")
+        y_b = rec_b.get("Yield_kg_ha")
+        fallback_insights = []
+        if y_a is not None and y_b is not None:
+            leader, other = (request.district_a, request.district_b) if y_a >= y_b else (request.district_b, request.district_a)
+            leader_yield, other_yield = (y_a, y_b) if y_a >= y_b else (y_b, y_a)
+            fallback_insights.append({
+                "heading": f"Higher yield: {leader}",
+                "detail": f"In {request.year}, {leader} recorded {leader_yield:,.0f} kg/ha and {other} recorded {other_yield:,.0f} kg/ha.",
+            })
+
+        trend_a = {item["year"]: item["observed_yield"] for item in comparison_data.get("historical_trends", {}).get(request.district_a, [])}
+        trend_b = {item["year"]: item["observed_yield"] for item in comparison_data.get("historical_trends", {}).get(request.district_b, [])}
+        shared_years = sorted(set(trend_a) & set(trend_b))
+        if shared_years:
+            avg_a = sum(trend_a[year] for year in shared_years) / len(shared_years)
+            avg_b = sum(trend_b[year] for year in shared_years) / len(shared_years)
+            fallback_insights.append({
+                "heading": "Average across recorded years",
+                "detail": f"Across {len(shared_years)} shared years, average yield was {avg_a:,.0f} kg/ha in {request.district_a} and {avg_b:,.0f} kg/ha in {request.district_b}.",
+            })
+
+        measurement_labels = (
+            ("rain_early", "Early-season rainfall", "mm"),
+            ("rain_leafy", "Growing-stage rainfall", "mm"),
+            ("carbon", "Soil organic carbon", "g/kg"),
+            ("clay", "Topsoil clay", "%"),
+            ("ph", "Soil pH", ""),
+            ("temp", "Early-season temperature", "°C"),
+            ("greenness", "Satellite greenness", ""),
+        )
+        for key, label, unit in measurement_labels:
+            value_a, value_b = meas_a.get(key), meas_b.get(key)
+            if value_a is None or value_b is None:
                 continue
-            heading, divider, detail = content.strip().partition("|")
-            if not divider:
-                heading = " ".join(content.strip().split()[:6]).rstrip(".,;:")
-                detail = content.strip()
-            if heading.strip() and detail.strip():
-                group = "insights" if category.startswith("insight") else "suggestions"
-                parsed[group].append(
-                    {"heading": heading.strip(), "detail": detail.strip()}
-                )
-        insights = normalize_items(parsed["insights"])
-        suggestions = normalize_items(parsed["suggestions"])
-    if not insights or not suggestions:
-        raise HTTPException(status_code=502, detail="Grok returned an unreadable response. Please try generating again.")
+            suffix = f" {unit}" if unit else ""
+            fallback_insights.append({
+                "heading": label,
+                "detail": f"{request.district_a} recorded {value_a:g}{suffix}; {request.district_b} recorded {value_b:g}{suffix}.",
+            })
+            if len(fallback_insights) >= 4:
+                break
+
+        if len(fallback_insights) < 4 and shared_years:
+            for district_name, trend in ((request.district_a, trend_a), (request.district_b, trend_b)):
+                low_year = min(shared_years, key=lambda year: trend[year])
+                high_year = max(shared_years, key=lambda year: trend[year])
+                fallback_insights.append({
+                    "heading": f"Yield range: {district_name}",
+                    "detail": f"Across the shared years, recorded yield ranged from {trend[low_year]:,.0f} kg/ha in {low_year} to {trend[high_year]:,.0f} kg/ha in {high_year}.",
+                })
+                if len(fallback_insights) >= 4:
+                    break
+        insights = fallback_insights[:4]
+
+        rain_a, rain_b = meas_a.get("rain_early"), meas_b.get("rain_early")
+        if rain_a is not None and rain_b is not None and rain_a != rain_b:
+            lower_rain_d = request.district_a if rain_a < rain_b else request.district_b
+            water_detail = f"The linked early-rain reading is lower in {lower_rain_d} ({min(rain_a, rain_b):g} mm). Check field moisture and water access before deciding whether to irrigate."
+        else:
+            water_detail = "Check field moisture and water access before deciding whether to irrigate."
+
+        carbon_a, carbon_b = meas_a.get("carbon"), meas_b.get("carbon")
+        if carbon_a is not None and carbon_b is not None and carbon_a != carbon_b:
+            lower_carbon_d = request.district_a if carbon_a < carbon_b else request.district_b
+            nutrient_detail = f"The soil-carbon reading is lower in {lower_carbon_d}. Use a field soil test and local advice to set nutrient rates."
+        else:
+            nutrient_detail = "Use a field soil test and local crop advice to set fertilizer amounts."
+
+        rain_grow_a, rain_grow_b = meas_a.get("rain_leafy"), meas_b.get("rain_leafy")
+        if rain_grow_a is not None and rain_grow_b is not None and rain_grow_a != rain_grow_b:
+            higher_rain_d = request.district_a if rain_grow_a > rain_grow_b else request.district_b
+            drain_detail = f"The linked growing-stage rain reading is higher in {higher_rain_d}. Check field drains after heavy rain."
+        else:
+            drain_detail = "Check field drains after heavy rain to prevent standing water."
+
+        green_a, green_b = meas_a.get("greenness"), meas_b.get("greenness")
+        if green_a is not None and green_b is not None and green_a != green_b:
+            lower_green_d = request.district_a if green_a < green_b else request.district_b
+            scouting_detail = f"Satellite greenness is lower in {lower_green_d}. Check the crop in the field for stress before choosing a treatment."
+        else:
+            scouting_detail = "Walk the field and check for pests or crop stress before spraying or treating plants."
+
+        # Keep fallback advice tied to actual comparison values so it changes
+        # with the selected pair instead of showing the same generic cards.
+        fallback_suggestions = []
+        if rain_a is not None and rain_b is not None and rain_a != rain_b:
+            lower_district = request.district_a if rain_a < rain_b else request.district_b
+            lower_value = min(rain_a, rain_b)
+            fallback_suggestions.append({
+                "heading": f"Check water in {lower_district}",
+                "detail": f"Early-season rain was lower in {lower_district} ({lower_value:g} mm). Check soil moisture before deciding to irrigate.",
+            })
+        if rain_grow_a is not None and rain_grow_b is not None and rain_grow_a != rain_grow_b:
+            higher_district = request.district_a if rain_grow_a > rain_grow_b else request.district_b
+            higher_value = max(rain_grow_a, rain_grow_b)
+            fallback_suggestions.append({
+                "heading": f"Check drainage in {higher_district}",
+                "detail": f"Growing-stage rain was higher in {higher_district} ({higher_value:g} mm). Check the field for standing water after rain.",
+            })
+        if carbon_a is not None and carbon_b is not None and carbon_a != carbon_b:
+            lower_district = request.district_a if carbon_a < carbon_b else request.district_b
+            lower_value = min(carbon_a, carbon_b)
+            fallback_suggestions.append({
+                "heading": f"Test soil in {lower_district}",
+                "detail": f"Soil carbon was lower in {lower_district} ({lower_value:g} g/kg). Use a soil test before changing fertilizer amounts.",
+            })
+        if green_a is not None and green_b is not None and green_a != green_b:
+            lower_district = request.district_a if green_a < green_b else request.district_b
+            lower_value = min(green_a, green_b)
+            fallback_suggestions.append({
+                "heading": f"Scout crops in {lower_district}",
+                "detail": f"Satellite greenness was lower in {lower_district} ({lower_value:g}). Check plants for stress or pests before choosing a treatment.",
+            })
+
+        # Fill only when this comparison lacks a distinct measurement to guide
+        # an action; keep those cards specific to the selected districts.
+        for district_name, readings in ((request.district_a, meas_a), (request.district_b, meas_b)):
+            if len(fallback_suggestions) >= 4:
+                break
+            if readings.get("ph") is not None and readings.get("ph") > 7:
+                candidate = {
+                    "heading": f"Review soil pH in {district_name}",
+                    "detail": f"The recorded soil pH in {district_name} was {readings['ph']:g}. Check a field soil test before selecting a nutrient treatment.",
+                }
+            elif readings.get("clay") is not None:
+                candidate = {
+                    "heading": f"Check soil after rain in {district_name}",
+                    "detail": f"The recorded topsoil clay in {district_name} was {readings['clay']:g}%. Check field drainage and moisture before irrigation.",
+                }
+            else:
+                candidate = {
+                    "heading": f"Scout the field in {district_name}",
+                    "detail": f"Check the {request.crop} field in {district_name} for moisture stress and pests before changing inputs.",
+                }
+            if candidate["detail"] not in {item["detail"] for item in fallback_suggestions}:
+                fallback_suggestions.append(candidate)
+        suggestions = fallback_suggestions[:4]
+
     return {
         "insights": insights,
         "suggestions": suggestions,
